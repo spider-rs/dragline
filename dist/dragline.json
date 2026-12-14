@@ -34,9 +34,280 @@
    "published": "2026-11-12",
    "read": "2026-12-07",
    "licence": "public report, facts cited with a link"
+  },
+  {
+   "source_id": "malwarebytes-download-studio-2026-08",
+   "url": "https://www.malwarebytes.com/blog/threat-intel/2026/08/41-deceptive-download-sites-show-a-real-link-then-send-you-somewhere-else",
+   "publisher": "Malwarebytes",
+   "published": "2026-08-19",
+   "read": "2026-12-14",
+   "licence": "public report, facts cited with a link"
+  },
+  {
+   "source_id": "malwarebytes-clickfix-verification-2026-07",
+   "url": "https://www.malwarebytes.com/blog/threat-intel/2026/07/fake-google-and-cloudflare-verification-pages-spread-multiple-malware-families",
+   "publisher": "Malwarebytes",
+   "published": "2026-07-02",
+   "read": "2026-12-14",
+   "licence": "public report, facts cited with a link"
+  },
+  {
+   "source_id": "zscaler-armorsteal-2026-10",
+   "url": "https://www.zscaler.com/blogs/security-research/seo-poisoning-campaign-delivers-new-armorsteal-malware",
+   "publisher": "Zscaler ThreatLabz",
+   "published": "2026-10-22",
+   "read": "2026-12-14",
+   "licence": "public report, facts cited with a link"
+  },
+  {
+   "source_id": "checkpoint-brand-phishing-q3-2026-10",
+   "url": "https://blog.checkpoint.com/security/inside-the-q3-2026-brand-phishing-report-microsoft-now-accounts-for-one-in-three-brand-impersonation/",
+   "publisher": "Check Point Research",
+   "published": "2026-10-16",
+   "read": "2026-12-14",
+   "licence": "public report, facts cited with a link"
+  },
+  {
+   "source_id": "microsoft-counterfeit-installers-2026-09",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/09/01/counterfeit-installers-system-compromise-tracking-deceptive-software-download-campaign/",
+   "publisher": "Microsoft Threat Intelligence",
+   "published": "2026-09-01",
+   "read": "2026-12-14",
+   "licence": "public report, facts cited with a link"
+  },
+  {
+   "source_id": "microsoft-ai-search-extension-2026-06",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/06/29/chromium-extension-uses-airelated-branding-redirect-browser-search/",
+   "publisher": "Microsoft Threat Intelligence",
+   "published": "2026-06-29",
+   "read": "2026-12-14",
+   "licence": "public report, facts cited with a link"
+  },
+  {
+   "source_id": "domaintools-silverfox-part5-2026-08",
+   "url": "https://dti.domaintools.com/research/chinese-malware-delivery-domains-part-v",
+   "publisher": "DomainTools Investigations",
+   "published": "2026-08-19",
+   "read": "2026-12-14",
+   "licence": "public report, facts cited with a link"
+  },
+  {
+   "source_id": "infoblox-gate-kit-2026-12",
+   "url": "https://www.infoblox.com/blog/threat-intelligence/2026/12/one-gate-many-payloads-a-dual-use-kit-for-phishing-and-remote-access",
+   "publisher": "Infoblox Threat Intel",
+   "published": "2026-12-01",
+   "read": "2026-12-14",
+   "licence": "public report, facts cited with a link"
+  },
+  {
+   "source_id": "infoblox-ultra-trail-2026-10",
+   "url": "https://www.infoblox.com/blog/threat-intelligence/2026/10/the-ultra-trail-from-viewer-to-mailer",
+   "publisher": "Infoblox Threat Intel",
+   "published": "2026-10-29",
+   "read": "2026-12-14",
+   "licence": "public report, facts cited with a link"
+  },
+  {
+   "source_id": "sophos-fake-ai-2026-08",
+   "url": "https://www.sophos.com/en-us/blog/fake-ai-real-malware-attackers-impersonating-ai-brands",
+   "publisher": "Sophos X-Ops",
+   "published": "2026-08-19",
+   "read": "2026-12-14",
+   "licence": "public report, facts cited with a link"
+  },
+  {
+   "source_id": "koi-reddirection-2025-07",
+   "url": "https://www.paloaltonetworks.com/blog/security-operations/red-direction-browser-extensions-campaign/",
+   "publisher": "Koi Security (Palo Alto Networks blog)",
+   "published": "2025-07-08",
+   "read": "2026-12-14",
+   "licence": "public report, facts cited with a link"
+  },
+  {
+   "source_id": "gitlab-ti-browser-ext-2025-02",
+   "url": "https://gitlab-com.gitlab.io/gl-security/security-tech-notes/threat-intelligence-tech-notes/malicious-browser-extensions-feb-2025/",
+   "publisher": "GitLab Threat Intelligence",
+   "published": "2025-02-13",
+   "read": "2026-12-14",
+   "licence": "public report, facts cited with a link"
+  },
+  {
+   "source_id": "layerx-ghostposter-2026-01",
+   "url": "https://www.akamai.com/blog/security-research/browser-extensions-gone-rogue-the-full-scope-of-the-ghostposter-campaign",
+   "publisher": "LayerX (now Akamai)",
+   "published": "2026-01-15",
+   "read": "2026-12-14",
+   "licence": "public report, facts cited with a link"
+  },
+  {
+   "source_id": "layerx-40-phishing-ext-2025-05",
+   "url": "https://www.akamai.com/blog/security/2025/may/layerx-reveals-40malicious-browser-extensions",
+   "publisher": "LayerX (now Akamai)",
+   "published": "2025-05-22",
+   "read": "2026-12-14",
+   "licence": "public report, facts cited with a link"
+  },
+  {
+   "source_id": "secureannex-cyberhaven-2024-12",
+   "url": "https://secureannex.com/blog/cyberhaven-extension-compromise/",
+   "publisher": "Secure Annex",
+   "published": "2024-12-26",
+   "read": "2026-12-14",
+   "licence": "public report, facts cited with a link"
+  },
+  {
+   "source_id": "socket-wallet-drainer-2026-08",
+   "url": "https://socket.dev/blog/chrome-edge-extension-wallet-drainer",
+   "publisher": "Socket",
+   "published": "2026-08-27",
+   "read": "2026-12-14",
+   "licence": "public report, facts cited with a link"
+  },
+  {
+   "source_id": "socket-cloudapi-108-2026-04",
+   "url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "publisher": "Socket",
+   "published": "2026-04-13",
+   "read": "2026-12-14",
+   "licence": "public report, facts cited with a link"
   }
  ],
  "hosts": [
+  {
+   "identifier": "4kvideodownloader.ru",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "malwarebytes-download-studio-2026-08",
+   "source_url": "https://www.malwarebytes.com/blog/threat-intel/2026/08/41-deceptive-download-sites-show-a-real-link-then-send-you-somewhere-else",
+   "date": "2026-08-19",
+   "expiry": "2027-02-15"
+  },
+  {
+   "identifier": "a11.click",
+   "kind": "host",
+   "category": "scam",
+   "source_id": "island-typoprompting-2026-11",
+   "source_url": "https://www.island.io/blog/typoprompting-from-ai-typos-to-malware",
+   "date": "2026-11-12",
+   "expiry": "2027-05-11"
+  },
+  {
+   "identifier": "account-notif.com",
+   "kind": "host",
+   "category": "phishing",
+   "source_id": "checkpoint-brand-phishing-q3-2026-10",
+   "source_url": "https://blog.checkpoint.com/security/inside-the-q3-2026-brand-phishing-report-microsoft-now-accounts-for-one-in-three-brand-impersonation/",
+   "date": "2026-10-16",
+   "expiry": "2027-04-14"
+  },
+  {
+   "identifier": "acronisportal.ru",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "malwarebytes-download-studio-2026-08",
+   "source_url": "https://www.malwarebytes.com/blog/threat-intel/2026/08/41-deceptive-download-sites-show-a-real-link-then-send-you-somewhere-else",
+   "date": "2026-08-19",
+   "expiry": "2027-02-15"
+  },
+  {
+   "identifier": "ai-deepseekapp.com.cn",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "domaintools-silverfox-part5-2026-08",
+   "source_url": "https://dti.domaintools.com/research/chinese-malware-delivery-domains-part-v",
+   "date": "2026-08-19",
+   "expiry": "2027-02-15"
+  },
+  {
+   "identifier": "antibotv3.com",
+   "kind": "host",
+   "category": "fake-update",
+   "source_id": "malwarebytes-clickfix-verification-2026-07",
+   "source_url": "https://www.malwarebytes.com/blog/threat-intel/2026/07/fake-google-and-cloudflare-verification-pages-spread-multiple-malware-families",
+   "date": "2026-07-02",
+   "expiry": "2026-12-29"
+  },
+  {
+   "identifier": "antigravity-ide-google.com",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "checkpoint-brand-phishing-q3-2026-10",
+   "source_url": "https://blog.checkpoint.com/security/inside-the-q3-2026-brand-phishing-report-microsoft-now-accounts-for-one-in-three-brand-impersonation/",
+   "date": "2026-10-16",
+   "expiry": "2027-04-14"
+  },
+  {
+   "identifier": "app-microsoft-edge.com.cn",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "microsoft-counterfeit-installers-2026-09",
+   "source_url": "https://www.microsoft.com/en-us/security/blog/2026/09/01/counterfeit-installers-system-compromise-tracking-deceptive-software-download-campaign/",
+   "date": "2026-09-01",
+   "expiry": "2027-02-28"
+  },
+  {
+   "identifier": "apple-support.today",
+   "kind": "host",
+   "category": "scam",
+   "source_id": "checkpoint-brand-phishing-q3-2026-10",
+   "source_url": "https://blog.checkpoint.com/security/inside-the-q3-2026-brand-phishing-report-microsoft-now-accounts-for-one-in-three-brand-impersonation/",
+   "date": "2026-10-16",
+   "expiry": "2027-04-14"
+  },
+  {
+   "identifier": "baidu-pan.com.cn",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "microsoft-counterfeit-installers-2026-09",
+   "source_url": "https://www.microsoft.com/en-us/security/blog/2026/09/01/counterfeit-installers-system-compromise-tracking-deceptive-software-download-campaign/",
+   "date": "2026-09-01",
+   "expiry": "2027-02-28"
+  },
+  {
+   "identifier": "bigflaredefence.com",
+   "kind": "host",
+   "category": "fake-update",
+   "source_id": "malwarebytes-clickfix-verification-2026-07",
+   "source_url": "https://www.malwarebytes.com/blog/threat-intel/2026/07/fake-google-and-cloudflare-verification-pages-spread-multiple-malware-families",
+   "date": "2026-07-02",
+   "expiry": "2026-12-29"
+  },
+  {
+   "identifier": "biomimicrydevtech.buzz",
+   "kind": "host",
+   "category": "fake-update",
+   "source_id": "island-typoprompting-2026-11",
+   "source_url": "https://www.island.io/blog/typoprompting-from-ai-typos-to-malware",
+   "date": "2026-11-12",
+   "expiry": "2027-05-11"
+  },
+  {
+   "identifier": "blockchainfuturedev.buzz",
+   "kind": "host",
+   "category": "fake-update",
+   "source_id": "island-typoprompting-2026-11",
+   "source_url": "https://www.island.io/blog/typoprompting-from-ai-typos-to-malware",
+   "date": "2026-11-12",
+   "expiry": "2027-05-11"
+  },
+  {
+   "identifier": "brivano.vu",
+   "kind": "host",
+   "category": "phishing",
+   "source_id": "infoblox-gate-kit-2026-12",
+   "source_url": "https://www.infoblox.com/blog/threat-intelligence/2026/12/one-gate-many-payloads-a-dual-use-kit-for-phishing-and-remote-access",
+   "date": "2026-12-01",
+   "expiry": "2027-05-30"
+  },
+  {
+   "identifier": "calibre-ebook.com.cn",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "microsoft-counterfeit-installers-2026-09",
+   "source_url": "https://www.microsoft.com/en-us/security/blog/2026/09/01/counterfeit-installers-system-compromise-tracking-deceptive-software-download-campaign/",
+   "date": "2026-09-01",
+   "expiry": "2027-02-28"
+  },
   {
    "identifier": "caude.ai",
    "kind": "host",
@@ -45,6 +316,42 @@
    "source_url": "https://www.island.io/blog/typoprompting-from-ai-typos-to-malware",
    "date": "2026-11-12",
    "expiry": "2027-05-01"
+  },
+  {
+   "identifier": "cc8ttkv35b.com",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "microsoft-counterfeit-installers-2026-09",
+   "source_url": "https://www.microsoft.com/en-us/security/blog/2026/09/01/counterfeit-installers-system-compromise-tracking-deceptive-software-download-campaign/",
+   "date": "2026-09-01",
+   "expiry": "2027-02-28"
+  },
+  {
+   "identifier": "chataigpt.pro",
+   "kind": "host",
+   "category": "scam",
+   "source_id": "sophos-fake-ai-2026-08",
+   "source_url": "https://www.sophos.com/en-us/blog/fake-ai-real-malware-attackers-impersonating-ai-brands",
+   "date": "2026-08-19",
+   "expiry": "2027-02-15"
+  },
+  {
+   "identifier": "chatgptbuddy.com",
+   "kind": "host",
+   "category": "scam",
+   "source_id": "sophos-fake-ai-2026-08",
+   "source_url": "https://www.sophos.com/en-us/blog/fake-ai-real-malware-attackers-impersonating-ai-brands",
+   "date": "2026-08-19",
+   "expiry": "2027-02-15"
+  },
+  {
+   "identifier": "chatgptsidebar.pro",
+   "kind": "host",
+   "category": "scam",
+   "source_id": "sophos-fake-ai-2026-08",
+   "source_url": "https://www.sophos.com/en-us/blog/fake-ai-real-malware-attackers-impersonating-ai-brands",
+   "date": "2026-08-19",
+   "expiry": "2027-02-15"
   },
   {
    "identifier": "chatlgpt.com",
@@ -56,6 +363,24 @@
    "expiry": "2027-05-01"
   },
   {
+   "identifier": "chatsaigpt.com",
+   "kind": "host",
+   "category": "scam",
+   "source_id": "sophos-fake-ai-2026-08",
+   "source_url": "https://www.sophos.com/en-us/blog/fake-ai-real-malware-attackers-impersonating-ai-brands",
+   "date": "2026-08-19",
+   "expiry": "2027-02-15"
+  },
+  {
+   "identifier": "choclatey.org",
+   "kind": "host",
+   "category": "typosquat",
+   "source_id": "zscaler-armorsteal-2026-10",
+   "source_url": "https://www.zscaler.com/blogs/security-research/seo-poisoning-campaign-delivers-new-armorsteal-malware",
+   "date": "2026-10-22",
+   "expiry": "2027-04-20"
+  },
+  {
    "identifier": "ckaude.ai",
    "kind": "host",
    "category": "typosquat",
@@ -65,6 +390,33 @@
    "expiry": "2027-05-01"
   },
   {
+   "identifier": "claude-pro.com",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "sophos-fake-ai-2026-08",
+   "source_url": "https://www.sophos.com/en-us/blog/fake-ai-real-malware-attackers-impersonating-ai-brands",
+   "date": "2026-08-19",
+   "expiry": "2027-02-15"
+  },
+  {
+   "identifier": "claude-setup.com",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "sophos-fake-ai-2026-08",
+   "source_url": "https://www.sophos.com/en-us/blog/fake-ai-real-malware-attackers-impersonating-ai-brands",
+   "date": "2026-08-19",
+   "expiry": "2027-02-15"
+  },
+  {
+   "identifier": "claudefos.com",
+   "kind": "host",
+   "category": "fake-update",
+   "source_id": "sophos-fake-ai-2026-08",
+   "source_url": "https://www.sophos.com/en-us/blog/fake-ai-real-malware-attackers-impersonating-ai-brands",
+   "date": "2026-08-19",
+   "expiry": "2027-02-15"
+  },
+  {
    "identifier": "claudie.ai",
    "kind": "host",
    "category": "typosquat",
@@ -72,6 +424,15 @@
    "source_url": "https://www.island.io/blog/typoprompting-from-ai-typos-to-malware",
    "date": "2026-11-12",
    "expiry": "2027-05-01"
+  },
+  {
+   "identifier": "claudverification-id.beer",
+   "kind": "host",
+   "category": "fake-update",
+   "source_id": "sophos-fake-ai-2026-08",
+   "source_url": "https://www.sophos.com/en-us/blog/fake-ai-real-malware-attackers-impersonating-ai-brands",
+   "date": "2026-08-19",
+   "expiry": "2027-02-15"
   },
   {
    "identifier": "cloude.ai",
@@ -101,6 +462,24 @@
    "expiry": "2027-05-01"
   },
   {
+   "identifier": "cn-drawio.com.cn",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "microsoft-counterfeit-installers-2026-09",
+   "source_url": "https://www.microsoft.com/en-us/security/blog/2026/09/01/counterfeit-installers-system-compromise-tracking-deceptive-software-download-campaign/",
+   "date": "2026-09-01",
+   "expiry": "2027-02-28"
+  },
+  {
+   "identifier": "code.verification-claude-cdn.beer",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "sophos-fake-ai-2026-08",
+   "source_url": "https://www.sophos.com/en-us/blog/fake-ai-real-malware-attackers-impersonating-ai-brands",
+   "date": "2026-08-19",
+   "expiry": "2027-02-15"
+  },
+  {
    "identifier": "copiot.com",
    "kind": "host",
    "category": "typosquat",
@@ -108,6 +487,60 @@
    "source_url": "https://www.island.io/blog/typoprompting-from-ai-typos-to-malware",
    "date": "2026-11-12",
    "expiry": "2027-05-01"
+  },
+  {
+   "identifier": "cristalixmine.ru",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "malwarebytes-download-studio-2026-08",
+   "source_url": "https://www.malwarebytes.com/blog/threat-intel/2026/08/41-deceptive-download-sites-show-a-real-link-then-send-you-somewhere-else",
+   "date": "2026-08-19",
+   "expiry": "2027-02-15"
+  },
+  {
+   "identifier": "crystaldisk24.ru",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "malwarebytes-download-studio-2026-08",
+   "source_url": "https://www.malwarebytes.com/blog/threat-intel/2026/08/41-deceptive-download-sites-show-a-real-link-then-send-you-somewhere-else",
+   "date": "2026-08-19",
+   "expiry": "2027-02-15"
+  },
+  {
+   "identifier": "csgodownload.ru",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "malwarebytes-download-studio-2026-08",
+   "source_url": "https://www.malwarebytes.com/blog/threat-intel/2026/08/41-deceptive-download-sites-show-a-real-link-then-send-you-somewhere-else",
+   "date": "2026-08-19",
+   "expiry": "2027-02-15"
+  },
+  {
+   "identifier": "cupheadplay.ru",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "malwarebytes-download-studio-2026-08",
+   "source_url": "https://www.malwarebytes.com/blog/threat-intel/2026/08/41-deceptive-download-sites-show-a-real-link-then-send-you-somewhere-else",
+   "date": "2026-08-19",
+   "expiry": "2027-02-15"
+  },
+  {
+   "identifier": "dasdasdikasjdas.click",
+   "kind": "host",
+   "category": "fake-update",
+   "source_id": "malwarebytes-clickfix-verification-2026-07",
+   "source_url": "https://www.malwarebytes.com/blog/threat-intel/2026/07/fake-google-and-cloudflare-verification-pages-spread-multiple-malware-families",
+   "date": "2026-07-02",
+   "expiry": "2026-12-29"
+  },
+  {
+   "identifier": "deepaichats.com",
+   "kind": "host",
+   "category": "scam",
+   "source_id": "sophos-fake-ai-2026-08",
+   "source_url": "https://www.sophos.com/en-us/blog/fake-ai-real-malware-attackers-impersonating-ai-brands",
+   "date": "2026-08-19",
+   "expiry": "2027-02-15"
   },
   {
    "identifier": "deepceek.com",
@@ -128,6 +561,96 @@
    "expiry": "2027-05-01"
   },
   {
+   "identifier": "deezyj.com",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "island-typoprompting-2026-11",
+   "source_url": "https://www.island.io/blog/typoprompting-from-ai-typos-to-malware",
+   "date": "2026-11-12",
+   "expiry": "2027-05-11"
+  },
+  {
+   "identifier": "docusigninstalleradmin.help",
+   "kind": "host",
+   "category": "fake-update",
+   "source_id": "checkpoint-brand-phishing-q3-2026-10",
+   "source_url": "https://blog.checkpoint.com/security/inside-the-q3-2026-brand-phishing-report-microsoft-now-accounts-for-one-in-three-brand-impersonation/",
+   "date": "2026-10-16",
+   "expiry": "2027-04-14"
+  },
+  {
+   "identifier": "docusignsinstaller.help",
+   "kind": "host",
+   "category": "fake-update",
+   "source_id": "checkpoint-brand-phishing-q3-2026-10",
+   "source_url": "https://blog.checkpoint.com/security/inside-the-q3-2026-brand-phishing-report-microsoft-now-accounts-for-one-in-three-brand-impersonation/",
+   "date": "2026-10-16",
+   "expiry": "2027-04-14"
+  },
+  {
+   "identifier": "down.app-huorong.cn",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "domaintools-silverfox-part5-2026-08",
+   "source_url": "https://dti.domaintools.com/research/chinese-malware-delivery-domains-part-v",
+   "date": "2026-08-19",
+   "expiry": "2027-02-15"
+  },
+  {
+   "identifier": "download-version.1-5-8.com",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "sophos-fake-ai-2026-08",
+   "source_url": "https://www.sophos.com/en-us/blog/fake-ai-real-malware-attackers-impersonating-ai-brands",
+   "date": "2026-08-19",
+   "expiry": "2027-02-15"
+  },
+  {
+   "identifier": "download-version.1-8-3.com",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "sophos-fake-ai-2026-08",
+   "source_url": "https://www.sophos.com/en-us/blog/fake-ai-real-malware-attackers-impersonating-ai-brands",
+   "date": "2026-08-19",
+   "expiry": "2027-02-15"
+  },
+  {
+   "identifier": "download-version.1-9-18.com",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "sophos-fake-ai-2026-08",
+   "source_url": "https://www.sophos.com/en-us/blog/fake-ai-real-malware-attackers-impersonating-ai-brands",
+   "date": "2026-08-19",
+   "expiry": "2027-02-15"
+  },
+  {
+   "identifier": "download-version.2-1-9.com",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "sophos-fake-ai-2026-08",
+   "source_url": "https://www.sophos.com/en-us/blog/fake-ai-real-malware-attackers-impersonating-ai-brands",
+   "date": "2026-08-19",
+   "expiry": "2027-02-15"
+  },
+  {
+   "identifier": "download.active-version.com",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "sophos-fake-ai-2026-08",
+   "source_url": "https://www.sophos.com/en-us/blog/fake-ai-real-malware-attackers-impersonating-ai-brands",
+   "date": "2026-08-19",
+   "expiry": "2027-02-15"
+  },
+  {
+   "identifier": "dropboxi.com",
+   "kind": "host",
+   "category": "fake-update",
+   "source_id": "malwarebytes-clickfix-verification-2026-07",
+   "source_url": "https://www.malwarebytes.com/blog/threat-intel/2026/07/fake-google-and-cloudflare-verification-pages-spread-multiple-malware-families",
+   "date": "2026-07-02",
+   "expiry": "2026-12-29"
+  },
+  {
    "identifier": "elevenlebs.io",
    "kind": "host",
    "category": "typosquat",
@@ -135,6 +658,240 @@
    "source_url": "https://www.island.io/blog/typoprompting-from-ai-typos-to-malware",
    "date": "2026-11-12",
    "expiry": "2027-05-01"
+  },
+  {
+   "identifier": "eorgke09054909j.com",
+   "kind": "host",
+   "category": "fake-update",
+   "source_id": "malwarebytes-clickfix-verification-2026-07",
+   "source_url": "https://www.malwarebytes.com/blog/threat-intel/2026/07/fake-google-and-cloudflare-verification-pages-spread-multiple-malware-families",
+   "date": "2026-07-02",
+   "expiry": "2026-12-29"
+  },
+  {
+   "identifier": "events.ms709.com",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "sophos-fake-ai-2026-08",
+   "source_url": "https://www.sophos.com/en-us/blog/fake-ai-real-malware-attackers-impersonating-ai-brands",
+   "date": "2026-08-19",
+   "expiry": "2027-02-15"
+  },
+  {
+   "identifier": "fallout24.ru",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "malwarebytes-download-studio-2026-08",
+   "source_url": "https://www.malwarebytes.com/blog/threat-intel/2026/08/41-deceptive-download-sites-show-a-real-link-then-send-you-somewhere-else",
+   "date": "2026-08-19",
+   "expiry": "2027-02-15"
+  },
+  {
+   "identifier": "farcryplay.ru",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "malwarebytes-download-studio-2026-08",
+   "source_url": "https://www.malwarebytes.com/blog/threat-intel/2026/08/41-deceptive-download-sites-show-a-real-link-then-send-you-somewhere-else",
+   "date": "2026-08-19",
+   "expiry": "2027-02-15"
+  },
+  {
+   "identifier": "faststoneportal.ru",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "malwarebytes-download-studio-2026-08",
+   "source_url": "https://www.malwarebytes.com/blog/threat-intel/2026/08/41-deceptive-download-sites-show-a-real-link-then-send-you-somewhere-else",
+   "date": "2026-08-19",
+   "expiry": "2027-02-15"
+  },
+  {
+   "identifier": "find.flashysearches.com",
+   "kind": "host",
+   "category": "scam",
+   "source_id": "island-typoprompting-2026-11",
+   "source_url": "https://www.island.io/blog/typoprompting-from-ai-typos-to-malware",
+   "date": "2026-11-12",
+   "expiry": "2027-05-11"
+  },
+  {
+   "identifier": "finger.claudemo.net",
+   "kind": "host",
+   "category": "scam",
+   "source_id": "sophos-fake-ai-2026-08",
+   "source_url": "https://www.sophos.com/en-us/blog/fake-ai-real-malware-attackers-impersonating-ai-brands",
+   "date": "2026-08-19",
+   "expiry": "2027-02-15"
+  },
+  {
+   "identifier": "formatf.ru",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "malwarebytes-download-studio-2026-08",
+   "source_url": "https://www.malwarebytes.com/blog/threat-intel/2026/08/41-deceptive-download-sites-show-a-real-link-then-send-you-somewhere-else",
+   "date": "2026-08-19",
+   "expiry": "2027-02-15"
+  },
+  {
+   "identifier": "foxitpdf.ru",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "malwarebytes-download-studio-2026-08",
+   "source_url": "https://www.malwarebytes.com/blog/threat-intel/2026/08/41-deceptive-download-sites-show-a-real-link-then-send-you-somewhere-else",
+   "date": "2026-08-19",
+   "expiry": "2027-02-15"
+  },
+  {
+   "identifier": "gehie246.com",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "microsoft-counterfeit-installers-2026-09",
+   "source_url": "https://www.microsoft.com/en-us/security/blog/2026/09/01/counterfeit-installers-system-compromise-tracking-deceptive-software-download-campaign/",
+   "date": "2026-09-01",
+   "expiry": "2027-02-28"
+  },
+  {
+   "identifier": "generator-qrcode.online",
+   "kind": "host",
+   "category": "fake-update",
+   "source_id": "malwarebytes-clickfix-verification-2026-07",
+   "source_url": "https://www.malwarebytes.com/blog/threat-intel/2026/07/fake-google-and-cloudflare-verification-pages-spread-multiple-malware-families",
+   "date": "2026-07-02",
+   "expiry": "2026-12-29"
+  },
+  {
+   "identifier": "get-mactech.com",
+   "kind": "host",
+   "category": "fake-update",
+   "source_id": "sophos-fake-ai-2026-08",
+   "source_url": "https://www.sophos.com/en-us/blog/fake-ai-real-malware-attackers-impersonating-ai-brands",
+   "date": "2026-08-19",
+   "expiry": "2027-02-15"
+  },
+  {
+   "identifier": "get7zip.ru",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "malwarebytes-download-studio-2026-08",
+   "source_url": "https://www.malwarebytes.com/blog/threat-intel/2026/08/41-deceptive-download-sites-show-a-real-link-then-send-you-somewhere-else",
+   "date": "2026-08-19",
+   "expiry": "2027-02-15"
+  },
+  {
+   "identifier": "getaf.ru",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "malwarebytes-download-studio-2026-08",
+   "source_url": "https://www.malwarebytes.com/blog/threat-intel/2026/08/41-deceptive-download-sites-show-a-real-link-then-send-you-somewhere-else",
+   "date": "2026-08-19",
+   "expiry": "2027-02-15"
+  },
+  {
+   "identifier": "getaimp.ru",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "malwarebytes-download-studio-2026-08",
+   "source_url": "https://www.malwarebytes.com/blog/threat-intel/2026/08/41-deceptive-download-sites-show-a-real-link-then-send-you-somewhere-else",
+   "date": "2026-08-19",
+   "expiry": "2027-02-15"
+  },
+  {
+   "identifier": "getavast.ru",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "malwarebytes-download-studio-2026-08",
+   "source_url": "https://www.malwarebytes.com/blog/threat-intel/2026/08/41-deceptive-download-sites-show-a-real-link-then-send-you-somewhere-else",
+   "date": "2026-08-19",
+   "expiry": "2027-02-15"
+  },
+  {
+   "identifier": "getbandicam.ru",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "malwarebytes-download-studio-2026-08",
+   "source_url": "https://www.malwarebytes.com/blog/threat-intel/2026/08/41-deceptive-download-sites-show-a-real-link-then-send-you-somewhere-else",
+   "date": "2026-08-19",
+   "expiry": "2027-02-15"
+  },
+  {
+   "identifier": "getbluestacks.ru",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "malwarebytes-download-studio-2026-08",
+   "source_url": "https://www.malwarebytes.com/blog/threat-intel/2026/08/41-deceptive-download-sites-show-a-real-link-then-send-you-somewhere-else",
+   "date": "2026-08-19",
+   "expiry": "2027-02-15"
+  },
+  {
+   "identifier": "getmovavi.ru",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "malwarebytes-download-studio-2026-08",
+   "source_url": "https://www.malwarebytes.com/blog/threat-intel/2026/08/41-deceptive-download-sites-show-a-real-link-then-send-you-somewhere-else",
+   "date": "2026-08-19",
+   "expiry": "2027-02-15"
+  },
+  {
+   "identifier": "getrecuva.ru",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "malwarebytes-download-studio-2026-08",
+   "source_url": "https://www.malwarebytes.com/blog/threat-intel/2026/08/41-deceptive-download-sites-show-a-real-link-then-send-you-somewhere-else",
+   "date": "2026-08-19",
+   "expiry": "2027-02-15"
+  },
+  {
+   "identifier": "getultraiso.ru",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "malwarebytes-download-studio-2026-08",
+   "source_url": "https://www.malwarebytes.com/blog/threat-intel/2026/08/41-deceptive-download-sites-show-a-real-link-then-send-you-somewhere-else",
+   "date": "2026-08-19",
+   "expiry": "2027-02-15"
+  },
+  {
+   "identifier": "getvmware.ru",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "malwarebytes-download-studio-2026-08",
+   "source_url": "https://www.malwarebytes.com/blog/threat-intel/2026/08/41-deceptive-download-sites-show-a-real-link-then-send-you-somewhere-else",
+   "date": "2026-08-19",
+   "expiry": "2027-02-15"
+  },
+  {
+   "identifier": "getvuescan.ru",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "malwarebytes-download-studio-2026-08",
+   "source_url": "https://www.malwarebytes.com/blog/threat-intel/2026/08/41-deceptive-download-sites-show-a-real-link-then-send-you-somewhere-else",
+   "date": "2026-08-19",
+   "expiry": "2027-02-15"
+  },
+  {
+   "identifier": "gogetter24.ru",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "malwarebytes-download-studio-2026-08",
+   "source_url": "https://www.malwarebytes.com/blog/threat-intel/2026/08/41-deceptive-download-sites-show-a-real-link-then-send-you-somewhere-else",
+   "date": "2026-08-19",
+   "expiry": "2027-02-15"
+  },
+  {
+   "identifier": "gta6-play.ru",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "malwarebytes-download-studio-2026-08",
+   "source_url": "https://www.malwarebytes.com/blog/threat-intel/2026/08/41-deceptive-download-sites-show-a-real-link-then-send-you-somewhere-else",
+   "date": "2026-08-19",
+   "expiry": "2027-02-15"
+  },
+  {
+   "identifier": "gw-sogou.com.cn",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "microsoft-counterfeit-installers-2026-09",
+   "source_url": "https://www.microsoft.com/en-us/security/blog/2026/09/01/counterfeit-installers-system-compromise-tracking-deceptive-software-download-campaign/",
+   "date": "2026-09-01",
+   "expiry": "2027-02-28"
   },
   {
    "identifier": "hailou.ai",
@@ -155,6 +912,24 @@
    "expiry": "2027-05-01"
   },
   {
+   "identifier": "halflife-play.ru",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "malwarebytes-download-studio-2026-08",
+   "source_url": "https://www.malwarebytes.com/blog/threat-intel/2026/08/41-deceptive-download-sites-show-a-real-link-then-send-you-somewhere-else",
+   "date": "2026-08-19",
+   "expiry": "2027-02-15"
+  },
+  {
+   "identifier": "haxen.sbs",
+   "kind": "host",
+   "category": "phishing",
+   "source_id": "infoblox-gate-kit-2026-12",
+   "source_url": "https://www.infoblox.com/blog/threat-intelligence/2026/12/one-gate-many-payloads-a-dual-use-kit-for-phishing-and-remote-access",
+   "date": "2026-12-01",
+   "expiry": "2027-05-30"
+  },
+  {
    "identifier": "hygen.ai",
    "kind": "host",
    "category": "typosquat",
@@ -162,6 +937,24 @@
    "source_url": "https://www.island.io/blog/typoprompting-from-ai-typos-to-malware",
    "date": "2026-11-12",
    "expiry": "2027-05-01"
+  },
+  {
+   "identifier": "invitefordinnerparty.vu",
+   "kind": "host",
+   "category": "phishing",
+   "source_id": "infoblox-gate-kit-2026-12",
+   "source_url": "https://www.infoblox.com/blog/threat-intelligence/2026/12/one-gate-many-payloads-a-dual-use-kit-for-phishing-and-remote-access",
+   "date": "2026-12-01",
+   "expiry": "2027-05-30"
+  },
+  {
+   "identifier": "kaspersky-lab.hl.cn",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "microsoft-counterfeit-installers-2026-09",
+   "source_url": "https://www.microsoft.com/en-us/security/blog/2026/09/01/counterfeit-installers-system-compromise-tracking-deceptive-software-download-campaign/",
+   "date": "2026-09-01",
+   "expiry": "2027-02-28"
   },
   {
    "identifier": "kiling.ai",
@@ -200,6 +993,33 @@
    "expiry": "2027-05-01"
   },
   {
+   "identifier": "maskingofking.xyz",
+   "kind": "host",
+   "category": "fake-update",
+   "source_id": "malwarebytes-clickfix-verification-2026-07",
+   "source_url": "https://www.malwarebytes.com/blog/threat-intel/2026/07/fake-google-and-cloudflare-verification-pages-spread-multiple-malware-families",
+   "date": "2026-07-02",
+   "expiry": "2026-12-29"
+  },
+  {
+   "identifier": "massgravel.net",
+   "kind": "host",
+   "category": "typosquat",
+   "source_id": "zscaler-armorsteal-2026-10",
+   "source_url": "https://www.zscaler.com/blogs/security-research/seo-poisoning-campaign-delivers-new-armorsteal-malware",
+   "date": "2026-10-22",
+   "expiry": "2027-04-20"
+  },
+  {
+   "identifier": "memuemulator.ru",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "malwarebytes-download-studio-2026-08",
+   "source_url": "https://www.malwarebytes.com/blog/threat-intel/2026/08/41-deceptive-download-sites-show-a-real-link-then-send-you-somewhere-else",
+   "date": "2026-08-19",
+   "expiry": "2027-02-15"
+  },
+  {
    "identifier": "midj0urney.org",
    "kind": "host",
    "category": "typosquat",
@@ -209,6 +1029,123 @@
    "expiry": "2027-05-01"
   },
   {
+   "identifier": "mindmoster.com.cn",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "microsoft-counterfeit-installers-2026-09",
+   "source_url": "https://www.microsoft.com/en-us/security/blog/2026/09/01/counterfeit-installers-system-compromise-tracking-deceptive-software-download-campaign/",
+   "date": "2026-09-01",
+   "expiry": "2027-02-28"
+  },
+  {
+   "identifier": "mymachub.com",
+   "kind": "host",
+   "category": "fake-update",
+   "source_id": "sophos-fake-ai-2026-08",
+   "source_url": "https://www.sophos.com/en-us/blog/fake-ai-real-malware-attackers-impersonating-ai-brands",
+   "date": "2026-08-19",
+   "expiry": "2027-02-15"
+  },
+  {
+   "identifier": "n7b8t85zsg.com",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "microsoft-counterfeit-installers-2026-09",
+   "source_url": "https://www.microsoft.com/en-us/security/blog/2026/09/01/counterfeit-installers-system-compromise-tracking-deceptive-software-download-campaign/",
+   "date": "2026-09-01",
+   "expiry": "2027-02-28"
+  },
+  {
+   "identifier": "netguardprotect.com",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "island-typoprompting-2026-11",
+   "source_url": "https://www.island.io/blog/typoprompting-from-ai-typos-to-malware",
+   "date": "2026-11-12",
+   "expiry": "2027-05-11"
+  },
+  {
+   "identifier": "netguardsite.com",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "island-typoprompting-2026-11",
+   "source_url": "https://www.island.io/blog/typoprompting-from-ai-typos-to-malware",
+   "date": "2026-11-12",
+   "expiry": "2027-05-11"
+  },
+  {
+   "identifier": "ocam-pc.com.cn",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "microsoft-counterfeit-installers-2026-09",
+   "source_url": "https://www.microsoft.com/en-us/security/blog/2026/09/01/counterfeit-installers-system-compromise-tracking-deceptive-software-download-campaign/",
+   "date": "2026-09-01",
+   "expiry": "2027-02-28"
+  },
+  {
+   "identifier": "opencnwl.com.cn",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "domaintools-silverfox-part5-2026-08",
+   "source_url": "https://dti.domaintools.com/research/chinese-malware-delivery-domains-part-v",
+   "date": "2026-08-19",
+   "expiry": "2027-02-15"
+  },
+  {
+   "identifier": "openew.app",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "sophos-fake-ai-2026-08",
+   "source_url": "https://www.sophos.com/en-us/blog/fake-ai-real-malware-attackers-impersonating-ai-brands",
+   "date": "2026-08-19",
+   "expiry": "2027-02-15"
+  },
+  {
+   "identifier": "osnenfae.xyz",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "domaintools-silverfox-part5-2026-08",
+   "source_url": "https://dti.domaintools.com/research/chinese-malware-delivery-domains-part-v",
+   "date": "2026-08-19",
+   "expiry": "2027-02-15"
+  },
+  {
+   "identifier": "paintdotnet.ru",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "malwarebytes-download-studio-2026-08",
+   "source_url": "https://www.malwarebytes.com/blog/threat-intel/2026/08/41-deceptive-download-sites-show-a-real-link-then-send-you-somewhere-else",
+   "date": "2026-08-19",
+   "expiry": "2027-02-15"
+  },
+  {
+   "identifier": "paperlessinvitations.vu",
+   "kind": "host",
+   "category": "phishing",
+   "source_id": "infoblox-gate-kit-2026-12",
+   "source_url": "https://www.infoblox.com/blog/threat-intelligence/2026/12/one-gate-many-payloads-a-dual-use-kit-for-phishing-and-remote-access",
+   "date": "2026-12-01",
+   "expiry": "2027-05-30"
+  },
+  {
+   "identifier": "pc-razerzone.com.cn",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "microsoft-counterfeit-installers-2026-09",
+   "source_url": "https://www.microsoft.com/en-us/security/blog/2026/09/01/counterfeit-installers-system-compromise-tracking-deceptive-software-download-campaign/",
+   "date": "2026-09-01",
+   "expiry": "2027-02-28"
+  },
+  {
+   "identifier": "pdfxchange.ru",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "malwarebytes-download-studio-2026-08",
+   "source_url": "https://www.malwarebytes.com/blog/threat-intel/2026/08/41-deceptive-download-sites-show-a-real-link-then-send-you-somewhere-else",
+   "date": "2026-08-19",
+   "expiry": "2027-02-15"
+  },
+  {
    "identifier": "perplecity.ai",
    "kind": "host",
    "category": "typosquat",
@@ -216,6 +1153,15 @@
    "source_url": "https://www.island.io/blog/typoprompting-from-ai-typos-to-malware",
    "date": "2026-11-12",
    "expiry": "2027-05-01"
+  },
+  {
+   "identifier": "perplexity-ai.online",
+   "kind": "host",
+   "category": "typosquat",
+   "source_id": "microsoft-ai-search-extension-2026-06",
+   "source_url": "https://www.microsoft.com/en-us/security/blog/2026/06/29/chromium-extension-uses-airelated-branding-redirect-browser-search/",
+   "date": "2026-06-29",
+   "expiry": "2026-12-26"
   },
   {
    "identifier": "perplexty.ai",
@@ -236,6 +1182,15 @@
    "expiry": "2027-05-01"
   },
   {
+   "identifier": "poppyplaytimeplay.ru",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "malwarebytes-download-studio-2026-08",
+   "source_url": "https://www.malwarebytes.com/blog/threat-intel/2026/08/41-deceptive-download-sites-show-a-real-link-then-send-you-somewhere-else",
+   "date": "2026-08-19",
+   "expiry": "2027-02-15"
+  },
+  {
    "identifier": "preplexity.ai",
    "kind": "host",
    "category": "typosquat",
@@ -243,6 +1198,195 @@
    "source_url": "https://www.island.io/blog/typoprompting-from-ai-typos-to-malware",
    "date": "2026-11-12",
    "expiry": "2027-05-01"
+  },
+  {
+   "identifier": "pubgplay.ru",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "malwarebytes-download-studio-2026-08",
+   "source_url": "https://www.malwarebytes.com/blog/threat-intel/2026/08/41-deceptive-download-sites-show-a-real-link-then-send-you-somewhere-else",
+   "date": "2026-08-19",
+   "expiry": "2027-02-15"
+  },
+  {
+   "identifier": "qbcares.com",
+   "kind": "host",
+   "category": "phishing",
+   "source_id": "infoblox-ultra-trail-2026-10",
+   "source_url": "https://www.infoblox.com/blog/threat-intelligence/2026/10/the-ultra-trail-from-viewer-to-mailer",
+   "date": "2026-10-29",
+   "expiry": "2027-04-27"
+  },
+  {
+   "identifier": "quickflashtool.com",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "island-typoprompting-2026-11",
+   "source_url": "https://www.island.io/blog/typoprompting-from-ai-typos-to-malware",
+   "date": "2026-11-12",
+   "expiry": "2027-05-11"
+  },
+  {
+   "identifier": "rdrplay.ru",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "malwarebytes-download-studio-2026-08",
+   "source_url": "https://www.malwarebytes.com/blog/threat-intel/2026/08/41-deceptive-download-sites-show-a-real-link-then-send-you-somewhere-else",
+   "date": "2026-08-19",
+   "expiry": "2027-02-15"
+  },
+  {
+   "identifier": "regdev-google.com",
+   "kind": "host",
+   "category": "fake-update",
+   "source_id": "malwarebytes-clickfix-verification-2026-07",
+   "source_url": "https://www.malwarebytes.com/blog/threat-intel/2026/07/fake-google-and-cloudflare-verification-pages-spread-multiple-malware-families",
+   "date": "2026-07-02",
+   "expiry": "2026-12-29"
+  },
+  {
+   "identifier": "regorganize.ru",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "malwarebytes-download-studio-2026-08",
+   "source_url": "https://www.malwarebytes.com/blog/threat-intel/2026/08/41-deceptive-download-sites-show-a-real-link-then-send-you-somewhere-else",
+   "date": "2026-08-19",
+   "expiry": "2027-02-15"
+  },
+  {
+   "identifier": "roblox-play.ru",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "malwarebytes-download-studio-2026-08",
+   "source_url": "https://www.malwarebytes.com/blog/threat-intel/2026/08/41-deceptive-download-sites-show-a-real-link-then-send-you-somewhere-else",
+   "date": "2026-08-19",
+   "expiry": "2027-02-15"
+  },
+  {
+   "identifier": "roundcube.cfd",
+   "kind": "host",
+   "category": "phishing",
+   "source_id": "infoblox-gate-kit-2026-12",
+   "source_url": "https://www.infoblox.com/blog/threat-intelligence/2026/12/one-gate-many-payloads-a-dual-use-kit-for-phishing-and-remote-access",
+   "date": "2026-12-01",
+   "expiry": "2027-05-30"
+  },
+  {
+   "identifier": "rust-play.ru",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "malwarebytes-download-studio-2026-08",
+   "source_url": "https://www.malwarebytes.com/blog/threat-intel/2026/08/41-deceptive-download-sites-show-a-real-link-then-send-you-somewhere-else",
+   "date": "2026-08-19",
+   "expiry": "2027-02-15"
+  },
+  {
+   "identifier": "sejda.hl.cn",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "microsoft-counterfeit-installers-2026-09",
+   "source_url": "https://www.microsoft.com/en-us/security/blog/2026/09/01/counterfeit-installers-system-compromise-tracking-deceptive-software-download-campaign/",
+   "date": "2026-09-01",
+   "expiry": "2027-02-28"
+  },
+  {
+   "identifier": "sorviro.vu",
+   "kind": "host",
+   "category": "phishing",
+   "source_id": "infoblox-gate-kit-2026-12",
+   "source_url": "https://www.infoblox.com/blog/threat-intelligence/2026/12/one-gate-many-payloads-a-dual-use-kit-for-phishing-and-remote-access",
+   "date": "2026-12-01",
+   "expiry": "2027-05-30"
+  },
+  {
+   "identifier": "steelseries-cn.com.cn",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "microsoft-counterfeit-installers-2026-09",
+   "source_url": "https://www.microsoft.com/en-us/security/blog/2026/09/01/counterfeit-installers-system-compromise-tracking-deceptive-software-download-campaign/",
+   "date": "2026-09-01",
+   "expiry": "2027-02-28"
+  },
+  {
+   "identifier": "tavor.sbs",
+   "kind": "host",
+   "category": "phishing",
+   "source_id": "infoblox-gate-kit-2026-12",
+   "source_url": "https://www.infoblox.com/blog/threat-intelligence/2026/12/one-gate-many-payloads-a-dual-use-kit-for-phishing-and-remote-access",
+   "date": "2026-12-01",
+   "expiry": "2027-05-30"
+  },
+  {
+   "identifier": "tcommander.ru",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "malwarebytes-download-studio-2026-08",
+   "source_url": "https://www.malwarebytes.com/blog/threat-intel/2026/08/41-deceptive-download-sites-show-a-real-link-then-send-you-somewhere-else",
+   "date": "2026-08-19",
+   "expiry": "2027-02-15"
+  },
+  {
+   "identifier": "tf2play.ru",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "malwarebytes-download-studio-2026-08",
+   "source_url": "https://www.malwarebytes.com/blog/threat-intel/2026/08/41-deceptive-download-sites-show-a-real-link-then-send-you-somewhere-else",
+   "date": "2026-08-19",
+   "expiry": "2027-02-15"
+  },
+  {
+   "identifier": "thewitcherplay.ru",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "malwarebytes-download-studio-2026-08",
+   "source_url": "https://www.malwarebytes.com/blog/threat-intel/2026/08/41-deceptive-download-sites-show-a-real-link-then-send-you-somewhere-else",
+   "date": "2026-08-19",
+   "expiry": "2027-02-15"
+  },
+  {
+   "identifier": "translate-youdao.hl.cn",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "microsoft-counterfeit-installers-2026-09",
+   "source_url": "https://www.microsoft.com/en-us/security/blog/2026/09/01/counterfeit-installers-system-compromise-tracking-deceptive-software-download-campaign/",
+   "date": "2026-09-01",
+   "expiry": "2027-02-28"
+  },
+  {
+   "identifier": "uninstalltooll.ru",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "malwarebytes-download-studio-2026-08",
+   "source_url": "https://www.malwarebytes.com/blog/threat-intel/2026/08/41-deceptive-download-sites-show-a-real-link-then-send-you-somewhere-else",
+   "date": "2026-08-19",
+   "expiry": "2027-02-15"
+  },
+  {
+   "identifier": "unitedstateverif.com",
+   "kind": "host",
+   "category": "fake-update",
+   "source_id": "malwarebytes-clickfix-verification-2026-07",
+   "source_url": "https://www.malwarebytes.com/blog/threat-intel/2026/07/fake-google-and-cloudflare-verification-pages-spread-multiple-malware-families",
+   "date": "2026-07-02",
+   "expiry": "2026-12-29"
+  },
+  {
+   "identifier": "update-crowdstrike.com",
+   "kind": "host",
+   "category": "fake-update",
+   "source_id": "sophos-fake-ai-2026-08",
+   "source_url": "https://www.sophos.com/en-us/blog/fake-ai-real-malware-attackers-impersonating-ai-brands",
+   "date": "2026-08-19",
+   "expiry": "2027-02-15"
+  },
+  {
+   "identifier": "update-sentinelone.com",
+   "kind": "host",
+   "category": "fake-update",
+   "source_id": "sophos-fake-ai-2026-08",
+   "source_url": "https://www.sophos.com/en-us/blog/fake-ai-real-malware-attackers-impersonating-ai-brands",
+   "date": "2026-08-19",
+   "expiry": "2027-02-15"
   },
   {
    "identifier": "viggie.ai",
@@ -254,6 +1398,15 @@
    "expiry": "2027-05-01"
   },
   {
+   "identifier": "vlcmp.ru",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "malwarebytes-download-studio-2026-08",
+   "source_url": "https://www.malwarebytes.com/blog/threat-intel/2026/08/41-deceptive-download-sites-show-a-real-link-then-send-you-somewhere-else",
+   "date": "2026-08-19",
+   "expiry": "2027-02-15"
+  },
+  {
    "identifier": "vocie.ai",
    "kind": "host",
    "category": "typosquat",
@@ -261,9 +1414,94 @@
    "source_url": "https://www.island.io/blog/typoprompting-from-ai-typos-to-malware",
    "date": "2026-11-12",
    "expiry": "2027-05-01"
+  },
+  {
+   "identifier": "vyxnaro.vu",
+   "kind": "host",
+   "category": "phishing",
+   "source_id": "infoblox-gate-kit-2026-12",
+   "source_url": "https://www.infoblox.com/blog/threat-intelligence/2026/12/one-gate-many-payloads-a-dual-use-kit-for-phishing-and-remote-access",
+   "date": "2026-12-01",
+   "expiry": "2027-05-30"
+  },
+  {
+   "identifier": "windowsmp.ru",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "malwarebytes-download-studio-2026-08",
+   "source_url": "https://www.malwarebytes.com/blog/threat-intel/2026/08/41-deceptive-download-sites-show-a-real-link-then-send-you-somewhere-else",
+   "date": "2026-08-19",
+   "expiry": "2027-02-15"
+  },
+  {
+   "identifier": "xml.securetrackingnode.com",
+   "kind": "host",
+   "category": "fake-update",
+   "source_id": "island-typoprompting-2026-11",
+   "source_url": "https://www.island.io/blog/typoprompting-from-ai-typos-to-malware",
+   "date": "2026-11-12",
+   "expiry": "2027-05-11"
+  },
+  {
+   "identifier": "yandereplay.ru",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "malwarebytes-download-studio-2026-08",
+   "source_url": "https://www.malwarebytes.com/blog/threat-intel/2026/08/41-deceptive-download-sites-show-a-real-link-then-send-you-somewhere-else",
+   "date": "2026-08-19",
+   "expiry": "2027-02-15"
+  },
+  {
+   "identifier": "yimxg25tiy.com",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "microsoft-counterfeit-installers-2026-09",
+   "source_url": "https://www.microsoft.com/en-us/security/blog/2026/09/01/counterfeit-installers-system-compromise-tracking-deceptive-software-download-campaign/",
+   "date": "2026-09-01",
+   "expiry": "2027-02-28"
+  },
+  {
+   "identifier": "yornixa.cfd",
+   "kind": "host",
+   "category": "phishing",
+   "source_id": "infoblox-gate-kit-2026-12",
+   "source_url": "https://www.infoblox.com/blog/threat-intelligence/2026/12/one-gate-many-payloads-a-dual-use-kit-for-phishing-and-remote-access",
+   "date": "2026-12-01",
+   "expiry": "2027-05-30"
+  },
+  {
+   "identifier": "zh-diskgenius.com.cn",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "microsoft-counterfeit-installers-2026-09",
+   "source_url": "https://www.microsoft.com/en-us/security/blog/2026/09/01/counterfeit-installers-system-compromise-tracking-deceptive-software-download-campaign/",
+   "date": "2026-09-01",
+   "expiry": "2027-02-28"
   }
  ],
  "extensions": [
+  {
+   "identifier": "chromium:aapdalkmclfaahehnmicbglkohkldhne",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-wallet-drainer-2026-08",
+   "source_url": "https://socket.dev/blog/chrome-edge-extension-wallet-drainer",
+   "date": "2026-08-27",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Website Traffic Checker: MirrorSphere SEO Stats"
+  },
+  {
+   "identifier": "chromium:abbngaojehjekanfdipifimgmppiojpl",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-40-phishing-ext-2025-05",
+   "source_url": "https://www.akamai.com/blog/security/2025/may/layerx-reveals-40malicious-browser-extensions",
+   "date": "2025-05-22",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Clothing Brand Name Generator"
+  },
   {
    "identifier": "chromium:acaeafediijmccnjlokgcdiojiljfpbe",
    "kind": "ext-id",
@@ -274,6 +1512,61 @@
    "expiry": "2027-12-01",
    "versions": "",
    "name": "ChatGPT Translate"
+  },
+  {
+   "identifier": "chromium:acbiaofoeebeinacmcknopaikmecdehl",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "gitlab-ti-browser-ext-2025-02",
+   "source_url": "https://gitlab-com.gitlab.io/gl-security/security-tech-notes/threat-intelligence-tech-notes/malicious-browser-extensions-feb-2025/",
+   "date": "2025-02-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Wistia Video Downloader"
+  },
+  {
+   "identifier": "chromium:acchdggcflgidjdcnhnnkfengdcmldae",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-40-phishing-ext-2025-05",
+   "source_url": "https://www.akamai.com/blog/security/2025/may/layerx-reveals-40malicious-browser-extensions",
+   "date": "2025-05-22",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "CMS Checker"
+  },
+  {
+   "identifier": "chromium:acmiibcdcmaghndcahglamnhnlmcmlng",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-40-phishing-ext-2025-05",
+   "source_url": "https://www.akamai.com/blog/security/2025/may/layerx-reveals-40malicious-browser-extensions",
+   "date": "2025-05-22",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "AML Sector | Free Crypto AML Checker"
+  },
+  {
+   "identifier": "chromium:aecccajigpipkpioaidignbgbeekglkd",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Web Client for Rugby Rush - SideGame"
+  },
+  {
+   "identifier": "chromium:aeibljandkelbcaaemkdnbaacppjdmom",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-40-phishing-ext-2025-05",
+   "source_url": "https://www.akamai.com/blog/security/2025/may/layerx-reveals-40malicious-browser-extensions",
+   "date": "2025-05-22",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Manus AI | Free AI Assistant"
   },
   {
    "identifier": "chromium:afjenpabhpfodjpncbiiahbknnghabdc",
@@ -287,6 +1580,160 @@
    "name": "ChatGPT Timestamp Display - ChatGPT Mods"
   },
   {
+   "identifier": "chromium:ahgccenjociolkbpgbfibmfclcfnlaei",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-40-phishing-ext-2025-05",
+   "source_url": "https://www.akamai.com/blog/security/2025/may/layerx-reveals-40malicious-browser-extensions",
+   "date": "2025-05-22",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "CreativeHunter – Free tool for Facebook"
+  },
+  {
+   "identifier": "chromium:ahpnnnjbnfbhoikhohglpohnoocjcoco",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-wallet-drainer-2026-08",
+   "source_url": "https://socket.dev/blog/chrome-edge-extension-wallet-drainer",
+   "date": "2026-08-27",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Blockfolio: Address Monitor"
+  },
+  {
+   "identifier": "chromium:ajbkmeegjnmaggkhmibgckapjkohajim",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-ghostposter-2026-01",
+   "source_url": "https://www.akamai.com/blog/security-research/browser-extensions-gone-rogue-the-full-scope-of-the-ghostposter-campaign",
+   "date": "2026-01-15",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Cool Cursor"
+  },
+  {
+   "identifier": "chromium:akebbllmckjphjiojeioooidhnddnplj",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Formula Rush Racing Game"
+  },
+  {
+   "identifier": "chromium:akifdnfipbeoonhoeabdicnlcdhghmpn",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Piggy Prizes - Slot Machine"
+  },
+  {
+   "identifier": "chromium:akkkopcadaalekbdgpdikhdablkgjagd",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Slot Arabian"
+  },
+  {
+   "identifier": "chromium:albakpncdngcejcjdahomfbkakbmafgb",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-40-phishing-ext-2025-05",
+   "source_url": "https://www.akamai.com/blog/security/2025/may/layerx-reveals-40malicious-browser-extensions",
+   "date": "2025-05-22",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Hourly to salary calculator"
+  },
+  {
+   "identifier": "chromium:alkfljfjkpiccfgbeocbbjjladigcleg",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Frogtastic"
+  },
+  {
+   "identifier": "chromium:alllblhkgghelnejlggmmgjbkdabidie",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Black Beard Slot Machine"
+  },
+  {
+   "identifier": "chromium:alplpnakfeabeiebipdmaenpmbgknjce",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "gitlab-ti-browser-ext-2025-02",
+   "source_url": "https://gitlab-com.gitlab.io/gl-security/security-tech-notes/threat-intelligence-tech-notes/malicious-browser-extensions-feb-2025/",
+   "date": "2025-02-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Adblocker for Chrome - NoAds"
+  },
+  {
+   "identifier": "chromium:amkkjdjjgiiamenbopfpdmjcleecjjgg",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Indian - Slot Machine"
+  },
+  {
+   "identifier": "chromium:amnaljnjmgajgajelnplfmidgjgbjfhe",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Mahjong Deluxe"
+  },
+  {
+   "identifier": "chromium:aodkjdeghbjiaienipfjkbpcikkacbcp",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-wallet-drainer-2026-08",
+   "source_url": "https://socket.dev/blog/chrome-edge-extension-wallet-drainer",
+   "date": "2026-08-27",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Meta & Facebook Ad Library Spy — Save Ads, Finder, Downloader | FeedX-Ray"
+  },
+  {
+   "identifier": "chromium:aofddmgnidinflambjlfkpboeamdldbd",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-40-phishing-ext-2025-05",
+   "source_url": "https://www.akamai.com/blog/security/2025/may/layerx-reveals-40malicious-browser-extensions",
+   "date": "2025-05-22",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "HTML validator"
+  },
+  {
    "identifier": "chromium:baonbjckakcpgliaafcodddkoednpjgf",
    "kind": "ext-id",
    "category": "bad-extension",
@@ -298,6 +1745,61 @@
    "name": "XAI"
   },
   {
+   "identifier": "chromium:bbjdlbemjklojnbifkgameepcafflmem",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Crazy Freekick"
+  },
+  {
+   "identifier": "chromium:bdnanfggeppmkfhkgmpojkhanoplkacc",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Slot Car Racing"
+  },
+  {
+   "identifier": "chromium:bfoofgelpmalhcmedaaeogahlmbkopfd",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Web Client for Youtube - SideYou"
+  },
+  {
+   "identifier": "chromium:bgdkbjcdecedfoejdfgeafdodjgfohno",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Clear Cache Plus"
+  },
+  {
+   "identifier": "chromium:bhahpmoebdipfoaadcclkcnieeokebnf",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-40-phishing-ext-2025-05",
+   "source_url": "https://www.akamai.com/blog/security/2025/may/layerx-reveals-40malicious-browser-extensions",
+   "date": "2025-05-22",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Bitcoin price live"
+  },
+  {
    "identifier": "chromium:bilfflcophfehljhpnklmcelkoiffapb",
    "kind": "ext-id",
    "category": "bad-extension",
@@ -307,6 +1809,105 @@
    "expiry": "2027-12-01",
    "versions": "",
    "name": "AI For Translation"
+  },
+  {
+   "identifier": "chromium:bmmchpeggdipgcobjbkcjiifgjdaodng",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-ghostposter-2026-01",
+   "source_url": "https://www.akamai.com/blog/security-research/browser-extensions-gone-rogue-the-full-scope-of-the-ghostposter-campaign",
+   "date": "2026-01-15",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Color Enhancer"
+  },
+  {
+   "identifier": "chromium:bnchgibgpgmlickioneccggfobljmhjc",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Galactica Delux - Slot Machine"
+  },
+  {
+   "identifier": "chromium:bpconcjcammlapcogcnnelfmaeghhagj",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "gitlab-ti-browser-ext-2025-02",
+   "source_url": "https://gitlab-com.gitlab.io/gl-security/security-tech-notes/threat-intelligence-tech-notes/malicious-browser-extensions-feb-2025/",
+   "date": "2025-02-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Nimble capture"
+  },
+  {
+   "identifier": "chromium:bpljfbcejldmgeoodnogeefaihjdgbam",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Speed Test for Chrome - WiFi SpeedTest"
+  },
+  {
+   "identifier": "chromium:cbfhnceafaenchbefokkngcbnejached",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Web Client for TikTok"
+  },
+  {
+   "identifier": "chromium:cbnekafldflkmngbgmbnfmchjaelnhem",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Game SkySpeedster"
+  },
+  {
+   "identifier": "chromium:cdpiopekjeonfjeocbfebemgocjciepp",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Master Chess"
+  },
+  {
+   "identifier": "chromium:cehdkmmfadpplgchnbjgdngdcjmhlfcc",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Hockey Shootout"
+  },
+  {
+   "identifier": "chromium:cfpnjdbpojpcongfaefcamjbaolpelcd",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-wallet-drainer-2026-08",
+   "source_url": "https://socket.dev/blog/chrome-edge-extension-wallet-drainer",
+   "date": "2026-08-27",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Creative Library - Ad Spy Tool"
   },
   {
    "identifier": "chromium:cgmmcoandmabammnhfnjcakdeejbfimn",
@@ -331,6 +1932,17 @@
    "name": "AI Cover Letter Generator"
   },
   {
+   "identifier": "chromium:ckcfkaikieiicfdeomgehmnjglnofhde",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-40-phishing-ext-2025-05",
+   "source_url": "https://www.akamai.com/blog/security/2025/may/layerx-reveals-40malicious-browser-extensions",
+   "date": "2025-05-22",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Crypto Whale Alert – Blockchain Transaction Data"
+  },
+  {
    "identifier": "chromium:ckicoadchmmndbakbokhapncehanaeni",
    "kind": "ext-id",
    "category": "bad-extension",
@@ -353,6 +1965,61 @@
    "name": "AI Image Generator Chat GPT"
   },
   {
+   "identifier": "chromium:cknmibbkfbephciofemdjndbgebggnkc",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-40-phishing-ext-2025-05",
+   "source_url": "https://www.akamai.com/blog/security/2025/may/layerx-reveals-40malicious-browser-extensions",
+   "date": "2025-05-22",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Calendly Daily | Free Meeting Scheduling Software"
+  },
+  {
+   "identifier": "chromium:cljengcehefhflhoahaambmkknjekjib",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Odds Of The Gods - Slot Machine"
+  },
+  {
+   "identifier": "chromium:clpgopiimdjcilllcjncdkoeikkkcfbi",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Billiards Pro"
+  },
+  {
+   "identifier": "chromium:cmeoegkmpbpcoabhlklbamfeidebgmdf",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Three Card Poker"
+  },
+  {
+   "identifier": "chromium:cmlbghnlnbjkdgfjlegkbjmadpbmlgjb",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Donuts - Slot Machine"
+  },
+  {
    "identifier": "chromium:cmpmhhjahlioglkleiofbjodhhiejhei",
    "kind": "ext-id",
    "category": "bad-extension",
@@ -362,6 +2029,28 @@
    "expiry": "2027-12-01",
    "versions": "",
    "name": "AI Translator"
+  },
+  {
+   "identifier": "chromium:cnibdhllkgidlgmaoanhkemjeklneolk",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Archer - Slot Machine"
+  },
+  {
+   "identifier": "chromium:cpnfioldnmhaihohppoaebillnambcgn",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Rugby Rush"
   },
   {
    "identifier": "chromium:dbclhjpifdfkofnmjfpheiondafpkoed",
@@ -375,6 +2064,61 @@
    "name": "Ai Wallpaper Generator"
   },
   {
+   "identifier": "chromium:dbohcpohlgnhgjmfkakoniiplglpfhcb",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Bingo"
+  },
+  {
+   "identifier": "chromium:dcamdpfclondppklabgkfaofjccpioil",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Web Client for game Cricket Batter Challenge"
+  },
+  {
+   "identifier": "chromium:dcnjgfafcnopabhpgoekkgckgkkddpjg",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-40-phishing-ext-2025-05",
+   "source_url": "https://www.akamai.com/blog/security/2025/may/layerx-reveals-40malicious-browser-extensions",
+   "date": "2025-05-22",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Youtube Vision"
+  },
+  {
+   "identifier": "chromium:deljjimclpnhngmikaiiodgggdniaooh",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "gitlab-ti-browser-ext-2025-02",
+   "source_url": "https://gitlab-com.gitlab.io/gl-security/security-tech-notes/threat-intelligence-tech-notes/malicious-browser-extensions-feb-2025/",
+   "date": "2025-02-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Themes for Chrome and YouTube™ Picture in Picture"
+  },
+  {
+   "identifier": "chromium:dhnibdhcanplpdkcljgmfhbipehkgdkk",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-ghostposter-2026-01",
+   "source_url": "https://www.akamai.com/blog/security-research/browser-extensions-gone-rogue-the-full-scope-of-the-ghostposter-campaign",
+   "date": "2026-01-15",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Youtube Download"
+  },
+  {
    "identifier": "chromium:djhjckkfgancelbmgcamjimgphaphjdl",
    "kind": "ext-id",
    "category": "bad-extension",
@@ -384,6 +2128,94 @@
    "expiry": "2027-12-01",
    "versions": "",
    "name": "AI Sidebar"
+  },
+  {
+   "identifier": "chromium:dkdadldmiefjldmegbjbnhhfddnkhlhm",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-wallet-drainer-2026-08",
+   "source_url": "https://socket.dev/blog/chrome-edge-extension-wallet-drainer",
+   "date": "2026-08-27",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Site Signal - Website Traffic & SEO Checker"
+  },
+  {
+   "identifier": "chromium:dljlpildgknddpnahppkihgodokfjbnd",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Slot Machine Zeus Treasures"
+  },
+  {
+   "identifier": "chromium:dlpiookhionidajbiopmaajeckifeehn",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Horse Racing"
+  },
+  {
+   "identifier": "chromium:dmaibhbbpmdihedidicfeigilkbobcog",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Aztec - Slot Machine"
+  },
+  {
+   "identifier": "chromium:dohenclhhdfljpjlnpjnephpccbdgmmb",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Straight 4"
+  },
+  {
+   "identifier": "chromium:dohmiglipinohflhapdagfgbldhmoojl",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-40-phishing-ext-2025-05",
+   "source_url": "https://www.akamai.com/blog/security/2025/may/layerx-reveals-40malicious-browser-extensions",
+   "date": "2025-05-22",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "DeBank – Digital Assets"
+  },
+  {
+   "identifier": "chromium:dpdemambcedffmnkfmkephnhhnclmcio",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Slot The Gold Pot"
+  },
+  {
+   "identifier": "chromium:dpdibkjjgbaadnnjhkmmnenkmbnhpobj",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "koi-reddirection-2025-07",
+   "source_url": "https://www.paloaltonetworks.com/blog/security-operations/red-direction-browser-extensions-campaign/",
+   "date": "2025-07-08",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Free Weather Forecast"
   },
   {
    "identifier": "chromium:ebmmjmakencgmgoijdfnbailknaaiffh",
@@ -408,6 +2240,171 @@
    "name": "Ai Picture Generator"
   },
   {
+   "identifier": "chromium:eckokfcjbjbgjifpcbdmengnabecdakp",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "koi-reddirection-2025-07",
+   "source_url": "https://www.paloaltonetworks.com/blog/security-operations/red-direction-browser-extensions-campaign/",
+   "date": "2025-07-08",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Dark Theme — Dark Reader for Chrome"
+  },
+  {
+   "identifier": "chromium:eheagnmidghfknkcaehacggccfiidhik",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-40-phishing-ext-2025-05",
+   "source_url": "https://www.akamai.com/blog/security/2025/may/layerx-reveals-40malicious-browser-extensions",
+   "date": "2025-05-22",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Email checker – verify email address in 1-click"
+  },
+  {
+   "identifier": "chromium:ejlcbfmhjbkgohopdkijfgggbikgbacb",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "American Roulette Royale"
+  },
+  {
+   "identifier": "chromium:elipckbifniceedgalakgnmgeimfdcdi",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-40-phishing-ext-2025-05",
+   "source_url": "https://www.akamai.com/blog/security/2025/may/layerx-reveals-40malicious-browser-extensions",
+   "date": "2025-05-22",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Headline Generator"
+  },
+  {
+   "identifier": "chromium:eljfpgehlncincemdmmnebmnlcmfamhm",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Asia Slot"
+  },
+  {
+   "identifier": "chromium:enmmilgindjmffoljaojkcgloakmloen",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Web Client for game Drive Your Car"
+  },
+  {
+   "identifier": "chromium:eoalbaojjblgndkffciljmiddhgjdldh",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-40-phishing-ext-2025-05",
+   "source_url": "https://www.akamai.com/blog/security/2025/may/layerx-reveals-40malicious-browser-extensions",
+   "date": "2025-05-22",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Madgicx Plus – The SuperApp for Meta Advertisers"
+  },
+  {
+   "identifier": "chromium:eokjikchkppnkdipbiggnmlkahcdkikp",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "koi-reddirection-2025-07",
+   "source_url": "https://www.paloaltonetworks.com/blog/security-operations/red-direction-browser-extensions-campaign/",
+   "date": "2025-07-08",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Color Picker, Eyedropper — Geco colorpick"
+  },
+  {
+   "identifier": "chromium:eoklnfefipnjfeknpmigmogeeepddcch",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Jurassic Giants - Slot Machine"
+  },
+  {
+   "identifier": "chromium:fbcgkphadgmbalmlklhbdagcicajenei",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "gitlab-ti-browser-ext-2025-02",
+   "source_url": "https://gitlab-com.gitlab.io/gl-security/security-tech-notes/threat-intelligence-tech-notes/malicious-browser-extensions-feb-2025/",
+   "date": "2025-02-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Emoji keyboard emojis for chrome"
+  },
+  {
+   "identifier": "chromium:fbobegkkdmmcnmoplkgdmfhdlkjfelnb",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-ghostposter-2026-01",
+   "source_url": "https://www.akamai.com/blog/security-research/browser-extensions-gone-rogue-the-full-scope-of-the-ghostposter-campaign",
+   "date": "2026-01-15",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Ads Block Ultimate"
+  },
+  {
+   "identifier": "chromium:fcfmhlijjmckglejcgdclfneafoehafm",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-40-phishing-ext-2025-05",
+   "source_url": "https://www.akamai.com/blog/security/2025/may/layerx-reveals-40malicious-browser-extensions",
+   "date": "2025-05-22",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Site Stats"
+  },
+  {
+   "identifier": "chromium:fcgdejjichpgfaaafflplhfijcnieopb",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-wallet-drainer-2026-08",
+   "source_url": "https://socket.dev/blog/chrome-edge-extension-wallet-drainer",
+   "date": "2026-08-27",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "PixelCheck"
+  },
+  {
+   "identifier": "chromium:fcoongackakfdmiincikmjgkedcgjkdp",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-ghostposter-2026-01",
+   "source_url": "https://www.akamai.com/blog/security-research/browser-extensions-gone-rogue-the-full-scope-of-the-ghostposter-campaign",
+   "date": "2026-01-15",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Google Translate in Right Click"
+  },
+  {
+   "identifier": "chromium:fddajeklkkggbnppabbhkdmnkdjindlo",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Street Basketball"
+  },
+  {
    "identifier": "chromium:fdlagfnfaheppaigholhoojabfaapnhb",
    "kind": "ext-id",
    "category": "bad-extension",
@@ -419,6 +2416,72 @@
    "name": "Google Gemini"
   },
   {
+   "identifier": "chromium:fedimamkpgiemhacbdhkkaihgofncola",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "gitlab-ti-browser-ext-2025-02",
+   "source_url": "https://gitlab-com.gitlab.io/gl-security/security-tech-notes/threat-intelligence-tech-notes/malicious-browser-extensions-feb-2025/",
+   "date": "2025-02-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "WAToolkit"
+  },
+  {
+   "identifier": "chromium:fegckejpfnlmfgkfjpinlbgmeeijjkel",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-wallet-drainer-2026-08",
+   "source_url": "https://socket.dev/blog/chrome-edge-extension-wallet-drainer",
+   "date": "2026-08-27",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "RapidLens - Google Lens for Screen Search & Images"
+  },
+  {
+   "identifier": "chromium:fibgndhgobbaaekmnneapojgkcehaeac",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Tarot Side Panel"
+  },
+  {
+   "identifier": "chromium:fjfhejmbhpabkacpoddjbcfandjoacmb",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Dragon Slayer - Slot Machine"
+  },
+  {
+   "identifier": "chromium:fjmlhlkccegopebcllcmafahkmeejpph",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-wallet-drainer-2026-08",
+   "source_url": "https://socket.dev/blog/chrome-edge-extension-wallet-drainer",
+   "date": "2026-08-27",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "SEO Pulse Pro - Website Traffic & SEO Analyzer"
+  },
+  {
+   "identifier": "chromium:flkdjodmoefccepdihipjdlianmkmhgc",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Best Blackjack"
+  },
+  {
    "identifier": "chromium:flnecpdpbhdblkpnegekobahlijbmfok",
    "kind": "ext-id",
    "category": "bad-extension",
@@ -428,6 +2491,28 @@
    "expiry": "2027-12-01",
    "versions": "",
    "name": "ChatGPT Picture Generator"
+  },
+  {
+   "identifier": "chromium:fmajpchoiahphjiligpmghnhmabolhoh",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Book Of Magic - Slot Machine"
+  },
+  {
+   "identifier": "chromium:fmchencccolmmgjmaahfhpglemdcjfll",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-ghostposter-2026-01",
+   "source_url": "https://www.akamai.com/blog/security-research/browser-extensions-gone-rogue-the-full-scope-of-the-ghostposter-campaign",
+   "date": "2026-01-15",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Translate Selected Text with Right Click"
   },
   {
    "identifier": "chromium:fnjinbdmidgjkpmlihcginjipjaoapol",
@@ -474,6 +2559,50 @@
    "name": "Gemini AI Sidebar"
   },
   {
+   "identifier": "chromium:gaafhblhbnkekenogcjniofhbicchlke",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Snake - Slot Machine"
+  },
+  {
+   "identifier": "chromium:gaiceihehajjahakcglkhmdbbdclbnlf",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "koi-reddirection-2025-07",
+   "source_url": "https://www.paloaltonetworks.com/blog/security-operations/red-direction-browser-extensions-campaign/",
+   "date": "2025-07-08",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Video Speed Controller — Video manager"
+  },
+  {
+   "identifier": "chromium:gaoflciahikhligngeccdecgfjngejlh",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "gitlab-ti-browser-ext-2025-02",
+   "source_url": "https://gitlab-com.gitlab.io/gl-security/security-tech-notes/threat-intelligence-tech-notes/malicious-browser-extensions-feb-2025/",
+   "date": "2025-02-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Emojis - Emoji Keyboard"
+  },
+  {
+   "identifier": "chromium:gbaoddbbpompjhmilbgiaapkkakldlpc",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Dice King - Classic Craps And Roll Game"
+  },
+  {
    "identifier": "chromium:gbcgjnbccjojicobfimcnfjddhpphaod",
    "kind": "ext-id",
    "category": "bad-extension",
@@ -483,6 +2612,17 @@
    "expiry": "2027-12-01",
    "versions": "",
    "name": "ChatGPT bulk delete, Chat manager - ChatGPT Mods"
+  },
+  {
+   "identifier": "chromium:gbhhgipmedccnankkjchgcidiigmioio",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Slot Ramses"
   },
   {
    "identifier": "chromium:gcdfailafdfjbailcdcbjmeginhncjkb",
@@ -507,6 +2647,39 @@
    "name": "Llama"
   },
   {
+   "identifier": "chromium:gdfjahfbaillhkeigeinoomhjnfajbon",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-40-phishing-ext-2025-05",
+   "source_url": "https://www.akamai.com/blog/security/2025/may/layerx-reveals-40malicious-browser-extensions",
+   "date": "2025-05-22",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Ad Vision – Free Ad Spy tool for Facebook"
+  },
+  {
+   "identifier": "chromium:gfackggoapepdmnjnkblogdcjpgcjiak",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-wallet-drainer-2026-08",
+   "source_url": "https://socket.dev/blog/chrome-edge-extension-wallet-drainer",
+   "date": "2026-08-27",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Crypto Price Badge: Quick Glance"
+  },
+  {
+   "identifier": "chromium:gfhcdakcnpahfdealajmhcapnhhablbp",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Battleship War"
+  },
+  {
    "identifier": "chromium:gghdfkafnhfpaooiolhncejnlgglhkhe",
    "kind": "ext-id",
    "category": "bad-extension",
@@ -516,6 +2689,61 @@
    "expiry": "2027-12-01",
    "versions": "",
    "name": "AI Sidebar"
+  },
+  {
+   "identifier": "chromium:giaoehhefkmchjbbdnahgeppblbdejmj",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "gitlab-ti-browser-ext-2025-02",
+   "source_url": "https://gitlab-com.gitlab.io/gl-security/security-tech-notes/threat-intelligence-tech-notes/malicious-browser-extensions-feb-2025/",
+   "date": "2025-02-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Mike Adblock für Chrome | Chrome-Werbeblocker"
+  },
+  {
+   "identifier": "chromium:gipmochingljoikdjakkdolfcbphmlom",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Gold Miner 2"
+  },
+  {
+   "identifier": "chromium:glofhphmolanicdaddgkmhfmjidjkaem",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Greyhound Racing - Dog Race Simulator"
+  },
+  {
+   "identifier": "chromium:gmciomcaholgmklbfangdjkneihfkddd",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-ghostposter-2026-01",
+   "source_url": "https://www.akamai.com/blog/security-research/browser-extensions-gone-rogue-the-full-scope-of-the-ghostposter-campaign",
+   "date": "2026-01-15",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "RSS Feed"
+  },
+  {
+   "identifier": "chromium:gmigkpkjegnpmjpmnmgnkhmoinpgdnfc",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-40-phishing-ext-2025-05",
+   "source_url": "https://www.akamai.com/blog/security/2025/may/layerx-reveals-40malicious-browser-extensions",
+   "date": "2025-05-22",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Calendly Docket | Free Meeting Scheduling Software"
   },
   {
    "identifier": "chromium:gnaekhndaddbimfllbgmecjijbbfpabc",
@@ -540,6 +2768,50 @@
    "name": "DeepSeek Chat"
   },
   {
+   "identifier": "chromium:haochenfmhglpholokliifmlpafilfdc",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Hercules: Sports Legend"
+  },
+  {
+   "identifier": "chromium:hbobdcfpgonejphpemijgjddanoipbkj",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Flicking Soccer"
+  },
+  {
+   "identifier": "chromium:hdmppejcahhppjhkncagagopecddokpi",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Voodoo Magic - Slot Machine"
+  },
+  {
+   "identifier": "chromium:heljkmdknlfhiecpknceodpbokeipigo",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Web Client for Hockey Shootout - SideGame"
+  },
+  {
    "identifier": "chromium:hfdpdgblphooommgcjdnnmhpglleaafj",
    "kind": "ext-id",
    "category": "bad-extension",
@@ -549,6 +2821,17 @@
    "expiry": "2027-12-01",
    "versions": "",
    "name": "ChatGPT Token counter - ChatGPT Mods"
+  },
+  {
+   "identifier": "chromium:hfijkbdkpidafdbeebnnkhfccildbcle",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-wallet-drainer-2026-08",
+   "source_url": "https://socket.dev/blog/chrome-edge-extension-wallet-drainer",
+   "date": "2026-08-27",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Multi-Chain Explorer"
   },
   {
    "identifier": "chromium:hgnjolbjpjmhepcbjgeeallnamkjnfgi",
@@ -562,6 +2845,50 @@
    "name": "AI Letter Generator"
   },
   {
+   "identifier": "chromium:hhlcpmdhlcoghhfgiiopcjbkfmdliknc",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-40-phishing-ext-2025-05",
+   "source_url": "https://www.akamai.com/blog/security/2025/may/layerx-reveals-40malicious-browser-extensions",
+   "date": "2025-05-22",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "CSS validator"
+  },
+  {
+   "identifier": "chromium:hiofkndodabpioiheinoiojjobadpgmj",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "MASTER CHECKERS"
+  },
+  {
+   "identifier": "chromium:hkbihmjhjmehlocilifheeaeiljabenb",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Watercraft Rush"
+  },
+  {
+   "identifier": "chromium:hkjagicdaogfgdifaklcgajmgefjllmd",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "koi-reddirection-2025-07",
+   "source_url": "https://www.paloaltonetworks.com/blog/security-operations/red-direction-browser-extensions-campaign/",
+   "date": "2025-07-08",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Flash Player — games emulator"
+  },
+  {
    "identifier": "chromium:hljdedgemmmkdalbnmnpoimdedckdkhm",
    "kind": "ext-id",
    "category": "bad-extension",
@@ -571,6 +2898,50 @@
    "expiry": "2027-12-01",
    "versions": "",
    "name": "ChatGPT export, Markdown, JSON, images - ChatGPT Mods"
+  },
+  {
+   "identifier": "chromium:hlmdnedepbbihmbddepemmbkenbnoegd",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Car Rush"
+  },
+  {
+   "identifier": "chromium:hmlnefhgicedcmebmkjdcogieefbaagl",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Video Poker Deuces Wild"
+  },
+  {
+   "identifier": "chromium:hmooaemjmediafeacjplpbpenjnpcneg",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "gitlab-ti-browser-ext-2025-02",
+   "source_url": "https://gitlab-com.gitlab.io/gl-security/security-tech-notes/threat-intelligence-tech-notes/malicious-browser-extensions-feb-2025/",
+   "date": "2025-02-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Page Refresh"
+  },
+  {
+   "identifier": "chromium:hnpbijogiiaegambgpaenjbcbgaeimlf",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Slot Machine Ultimate Soccer"
   },
   {
    "identifier": "chromium:hpcejjllhbalkcmdikecfngkepppoknd",
@@ -584,6 +2955,28 @@
    "name": "Search with ChatGPT - ChatGPT Mods"
   },
   {
+   "identifier": "chromium:ibelidmkbnjmmpjgfibbdbkamgcbnjdm",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Christmas Eve - Slot Machine"
+  },
+  {
+   "identifier": "chromium:iclckldkfemlnecocpphinnplnmijkol",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-40-phishing-ext-2025-05",
+   "source_url": "https://www.akamai.com/blog/security/2025/may/layerx-reveals-40malicious-browser-extensions",
+   "date": "2025-05-22",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "SQLite browser"
+  },
+  {
    "identifier": "chromium:idhknpoceajhnjokpnbicildeoligdgh",
    "kind": "ext-id",
    "category": "bad-extension",
@@ -593,6 +2986,28 @@
    "expiry": "2027-12-01",
    "versions": "",
    "name": "ChatGPT Translation"
+  },
+  {
+   "identifier": "chromium:iekoapohahgmogbagegmcgplbkikcgke",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-wallet-drainer-2026-08",
+   "source_url": "https://socket.dev/blog/chrome-edge-extension-wallet-drainer",
+   "date": "2026-08-27",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Private Crypto News Reader"
+  },
+  {
+   "identifier": "chromium:ielbkcjohpgmjhoiadncabphkglejgih",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-ghostposter-2026-01",
+   "source_url": "https://www.akamai.com/blog/security-research/browser-extensions-gone-rogue-the-full-scope-of-the-ghostposter-campaign",
+   "date": "2026-01-15",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Convert Everything"
   },
   {
    "identifier": "chromium:ifjimhnbnbniiiaihphlclkpfikcdkab",
@@ -606,6 +3021,83 @@
    "name": "ChatGPT message navigator, history scroller - ChatGPT Mods"
   },
   {
+   "identifier": "chromium:ihbiedpeaicgipncdnnkikeehnjiddck",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "koi-reddirection-2025-07",
+   "source_url": "https://www.paloaltonetworks.com/blog/security-operations/red-direction-browser-extensions-campaign/",
+   "date": "2025-07-08",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Weather"
+  },
+  {
+   "identifier": "chromium:ihbkmfoadnfjgkpdmgcboiehapkiflme",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Columbus Voyage - Slot Machine"
+  },
+  {
+   "identifier": "chromium:ihdnbohcfnegemgomjcpckmpnkdgopon",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-40-phishing-ext-2025-05",
+   "source_url": "https://www.akamai.com/blog/security/2025/may/layerx-reveals-40malicious-browser-extensions",
+   "date": "2025-05-22",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "AI Sentence Rewriter"
+  },
+  {
+   "identifier": "chromium:ijccacgjefefdpglhclnbpfjlcbagafm",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "High or Low Casino Game"
+  },
+  {
+   "identifier": "chromium:ijfmkphjcogaealhjgijjfjlkpdhhojk",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Goalkeeper Challenge"
+  },
+  {
+   "identifier": "chromium:ijpgccpmogehkjhdmomckpkfcpbjlmnj",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Tropical Beach - Slot Machine"
+  },
+  {
+   "identifier": "chromium:imjmnghlhiimodfkdkgnfplhlobehnpm",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "BlackJack 3D"
+  },
+  {
    "identifier": "chromium:inhcgfpbfdjbjogdfjbclgolkmhnooop",
    "kind": "ext-id",
    "category": "bad-extension",
@@ -615,6 +3107,17 @@
    "expiry": "2027-12-01",
    "versions": "",
    "name": "AI Sidebar with Deepseek, ChatGPT, Claude and more"
+  },
+  {
+   "identifier": "chromium:inmkjedjdhgpknjogbjomhnbgdccckkg",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-wallet-drainer-2026-08",
+   "source_url": "https://socket.dev/blog/chrome-edge-extension-wallet-drainer",
+   "date": "2026-08-27",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Allow Copy - Select & Enable Right Click"
   },
   {
    "identifier": "chromium:ioaeacncbhpmlkediaagefiegegknglc",
@@ -639,6 +3142,39 @@
    "name": "ChatGPT search history, locate specific messages - ChatGPT Mods"
   },
   {
+   "identifier": "chromium:jamminefolhgepgihbmcjjhgldbfcikp",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-wallet-drainer-2026-08",
+   "source_url": "https://socket.dev/blog/chrome-edge-extension-wallet-drainer",
+   "date": "2026-08-27",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Password Protect PDF"
+  },
+  {
+   "identifier": "chromium:jddinhnhplibccfmniaakhffpjpnaglp",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Web Client for game Classic Bowling"
+  },
+  {
+   "identifier": "chromium:jdjldbengpgdcfkljfdmakdgmfpneldd",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "gitlab-ti-browser-ext-2025-02",
+   "source_url": "https://gitlab-com.gitlab.io/gl-security/security-tech-notes/threat-intelligence-tech-notes/malicious-browser-extensions-feb-2025/",
+   "date": "2025-02-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Video Effects for YouTube And Audio Enhancer"
+  },
+  {
    "identifier": "chromium:jhohjhmbiakpgedidneeloaoloadlbdj",
    "kind": "ext-id",
    "category": "bad-extension",
@@ -650,6 +3186,94 @@
    "name": "ChatGPT Mods - Folder Voice Download & More Free Tools"
   },
   {
+   "identifier": "chromium:jihipmfmicjjpbpmoceapfjmigmemfam",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-ghostposter-2026-01",
+   "source_url": "https://www.akamai.com/blog/security-research/browser-extensions-gone-rogue-the-full-scope-of-the-ghostposter-campaign",
+   "date": "2026-01-15",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "One Key Translate"
+  },
+  {
+   "identifier": "chromium:jlhgcomgldfapimdboelilfcipigkgik",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "gitlab-ti-browser-ext-2025-02",
+   "source_url": "https://gitlab-com.gitlab.io/gl-security/security-tech-notes/threat-intelligence-tech-notes/malicious-browser-extensions-feb-2025/",
+   "date": "2025-02-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Color Changer for YouTube"
+  },
+  {
+   "identifier": "chromium:jmlgannjlbliikgcaieomgmcnfplglea",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-wallet-drainer-2026-08",
+   "source_url": "https://socket.dev/blog/chrome-edge-extension-wallet-drainer",
+   "date": "2026-08-27",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Crypto Alerter: Price Alarms & Volatility Warnings"
+  },
+  {
+   "identifier": "chromium:jmopjanoebpdbopigcbpjhiigmjolikk",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Raging Zeus Mines"
+  },
+  {
+   "identifier": "chromium:jmpcodajbcpgkebjipbmjdoboehfiddd",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-40-phishing-ext-2025-05",
+   "source_url": "https://www.akamai.com/blog/security/2025/may/layerx-reveals-40malicious-browser-extensions",
+   "date": "2025-05-22",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "DeepSeek AI Chat"
+  },
+  {
+   "identifier": "chromium:jnmmbmkmbkcccpihjgnhjmhhkokfdnfe",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Classic Backgammon"
+  },
+  {
+   "identifier": "chromium:jodocbbdcdclkhjkibnlfhbmllcpfkfo",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Slot Machine The Fruits"
+  },
+  {
+   "identifier": "chromium:kahcolfecjbejjjadhjafmihdnifonjf",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Baccarat"
+  },
+  {
    "identifier": "chromium:kblengdlefjpjkekanpoidgoghdngdgl",
    "kind": "ext-id",
    "category": "bad-extension",
@@ -659,6 +3283,50 @@
    "expiry": "2027-12-01",
    "versions": "",
    "name": "AI GPT"
+  },
+  {
+   "identifier": "chromium:kblomapfkjidbbbdllmofkcakcenkmec",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Mini Golf World"
+  },
+  {
+   "identifier": "chromium:kbmindomjiejdikjaagfdbdfpnlanobi",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Gold Rush - Slot Machine"
+  },
+  {
+   "identifier": "chromium:kbnkkecifeppobnemkielnpagifkobki",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Pirat Slot"
+  },
+  {
+   "identifier": "chromium:kdenlnncndfnhkognokgfpabgkgehodd",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-wallet-drainer-2026-08",
+   "source_url": "https://socket.dev/blog/chrome-edge-extension-wallet-drainer",
+   "date": "2026-08-27",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "QuickLens - Search Screen with Google Lens"
   },
   {
    "identifier": "chromium:kefnabicobeigajdngijnnjmljehknjl",
@@ -683,6 +3351,138 @@
    "name": "DeepSeek Download"
   },
   {
+   "identifier": "chromium:kgmeffmlnkfnjpgmdndccklfigfhajen",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "koi-reddirection-2025-07",
+   "source_url": "https://www.paloaltonetworks.com/blog/security-operations/red-direction-browser-extensions-campaign/",
+   "date": "2025-07-08",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Emoji keyboard online — copy&past your emoji."
+  },
+  {
+   "identifier": "chromium:kjhjnbdjonamibpaalanflmidplhiehe",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-40-phishing-ext-2025-05",
+   "source_url": "https://www.akamai.com/blog/security/2025/may/layerx-reveals-40malicious-browser-extensions",
+   "date": "2025-05-22",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Twin Web"
+  },
+  {
+   "identifier": "chromium:kjkhljbbodkfgbfnhjfdchkjacdhmeaf",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-ghostposter-2026-01",
+   "source_url": "https://www.akamai.com/blog/security-research/browser-extensions-gone-rogue-the-full-scope-of-the-ghostposter-campaign",
+   "date": "2026-01-15",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Full Page Screenshot"
+  },
+  {
+   "identifier": "chromium:kjnakdbpijigdbfepipnbafnhbcfdkga",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "40 Imperial Crown - Slot Machine"
+  },
+  {
+   "identifier": "chromium:kkgmdjjpobmenpkhcclceelekpbnnana",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-40-phishing-ext-2025-05",
+   "source_url": "https://www.akamai.com/blog/security/2025/may/layerx-reveals-40malicious-browser-extensions",
+   "date": "2025-05-22",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Web Watch"
+  },
+  {
+   "identifier": "chromium:kknakidneabpfgepadgpkibalcnabnnh",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "3D Soccer Slot Machine"
+  },
+  {
+   "identifier": "chromium:klglejfbdeipgklgaepnodpjcnhaihkd",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Premium Horse Racing"
+  },
+  {
+   "identifier": "chromium:kmiidcaojgeepjlccoalkdimgpfnbagj",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Tanks Game"
+  },
+  {
+   "identifier": "chromium:knoibjinlbaolannjalfdjiloaadnknj",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-ghostposter-2026-01",
+   "source_url": "https://www.akamai.com/blog/security-research/browser-extensions-gone-rogue-the-full-scope-of-the-ghostposter-campaign",
+   "date": "2026-01-15",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Floating Player – PiP Mode"
+  },
+  {
+   "identifier": "chromium:kpilmncnoafddjpnbhepaiilgkdcieaf",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "koi-reddirection-2025-07",
+   "source_url": "https://www.paloaltonetworks.com/blog/security-operations/red-direction-browser-extensions-campaign/",
+   "date": "2025-07-08",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "SearchGPT — ChatGPT for Search Engine"
+  },
+  {
+   "identifier": "chromium:lcijkepobdokkgmefebkiejhealgblle",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Caribbean Stud Poker"
+  },
+  {
+   "identifier": "chromium:ldmnhdllijbchflpbmnlgndfnlgmkgif",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Page Locker"
+  },
+  {
    "identifier": "chromium:lechagcebaneoafonkbfkljmbmaaoaec",
    "kind": "ext-id",
    "category": "bad-extension",
@@ -692,6 +3492,50 @@
    "expiry": "2027-12-01",
    "versions": "",
    "name": "Collapsed message - ChatGPT Mods"
+  },
+  {
+   "identifier": "chromium:lefndgfmmbdklidbkeifpgclmpnhcilg",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Wild Buffalo - Slot Machine"
+  },
+  {
+   "identifier": "chromium:lfkknbmaifjomagejflmjklcmpadmmdg",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Aqua - Slot Machine"
+  },
+  {
+   "identifier": "chromium:lhmcajhgadanidbopgaoobjlldegjmke",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-wallet-drainer-2026-08",
+   "source_url": "https://socket.dev/blog/chrome-edge-extension-wallet-drainer",
+   "date": "2026-08-27",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "DeFi Pulse Tracker"
+  },
+  {
+   "identifier": "chromium:ljbgkfbiifhpgpipepnfefijldolkhlm",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Game Crypto Merge"
   },
   {
    "identifier": "chromium:llojfncgbabajmdglnkbhmiebiinohek",
@@ -705,6 +3549,28 @@
    "name": "ChatGPT Sidebar"
   },
   {
+   "identifier": "chromium:lmcpbhamfpbonaenickjclacodolkbdl",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Sherwood Forest - Slot Machine"
+  },
+  {
+   "identifier": "chromium:lmgenhmehbcolpikplhkoelmagdhoojn",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Web Client for game Fatboy Dream"
+  },
+  {
    "identifier": "chromium:lmiigijnefpkjcenfbinhdpafehaddag",
    "kind": "ext-id",
    "category": "bad-extension",
@@ -714,6 +3580,28 @@
    "expiry": "2027-12-01",
    "versions": "",
    "name": "ChatGPT folder, voice download, prompt manager, free tools - ChatGPT Mods"
+  },
+  {
+   "identifier": "chromium:lnajjhohknhgemncbaomjjjpmpdigedg",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Page Auto Refresh"
+  },
+  {
+   "identifier": "chromium:lodeighbngipjjedfelnboplhgediclp",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "koi-reddirection-2025-07",
+   "source_url": "https://www.paloaltonetworks.com/blog/security-operations/red-direction-browser-extensions-campaign/",
+   "date": "2025-07-08",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Header Value"
   },
   {
    "identifier": "chromium:lodlcpnbppgipaimgbjgniokjcnpiiad",
@@ -727,6 +3615,160 @@
    "name": "AI Message Generator"
   },
   {
+   "identifier": "chromium:maeccdadgnadblfddcmanhpofobhgfme",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Lone Star Jackpots - Slot Machine"
+  },
+  {
+   "identifier": "chromium:maiackahflfnegibhinjhpbgeoldeklb",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-ghostposter-2026-01",
+   "source_url": "https://www.akamai.com/blog/security-research/browser-extensions-gone-rogue-the-full-scope-of-the-ghostposter-campaign",
+   "date": "2026-01-15",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Page Screenshot Clipper"
+  },
+  {
+   "identifier": "chromium:mdaboflcmhejfihjcbmdiebgfchigjcf",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "gitlab-ti-browser-ext-2025-02",
+   "source_url": "https://gitlab-com.gitlab.io/gl-security/security-tech-notes/threat-intelligence-tech-notes/malicious-browser-extensions-feb-2025/",
+   "date": "2025-02-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Blipshot: one click full page screenshots"
+  },
+  {
+   "identifier": "chromium:mdcfennpfgkngnibjbpnpaafcjnhcjno",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Web Client for Telegram - Teleside"
+  },
+  {
+   "identifier": "chromium:medkneifmjcpgmmibfppjpfjbkgbgebl",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Hidden Kitty Game"
+  },
+  {
+   "identifier": "chromium:mgbhdehiapbjamfgekfpebmhmnmcmemg",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "koi-reddirection-2025-07",
+   "source_url": "https://www.paloaltonetworks.com/blog/security-operations/red-direction-browser-extensions-campaign/",
+   "date": "2025-07-08",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Volume Max — Ultimate Sound Booster"
+  },
+  {
+   "identifier": "chromium:mheomooihiffmcgldolenemmplpgoahn",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Keno"
+  },
+  {
+   "identifier": "chromium:mipophmjfhpecleajkijfifmffcjdiac",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-40-phishing-ext-2025-05",
+   "source_url": "https://www.akamai.com/blog/security/2025/may/layerx-reveals-40malicious-browser-extensions",
+   "date": "2025-05-22",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Crypto Whales Vision"
+  },
+  {
+   "identifier": "chromium:mldeggofnfaiinachdeidpecmflffoam",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-40-phishing-ext-2025-05",
+   "source_url": "https://www.akamai.com/blog/security/2025/may/layerx-reveals-40malicious-browser-extensions",
+   "date": "2025-05-22",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "AI Writer"
+  },
+  {
+   "identifier": "chromium:mllkmmdaapekjehapekhjjiednchgmag",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-40-phishing-ext-2025-05",
+   "source_url": "https://www.akamai.com/blog/security/2025/may/layerx-reveals-40malicious-browser-extensions",
+   "date": "2025-05-22",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Web Metrics – Website Traffic & SEO Checker"
+  },
+  {
+   "identifier": "chromium:mmbbjakjlpmndjlbhihlddgcdppblpka",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Jokers Bonanza - Slot Machine"
+  },
+  {
+   "identifier": "chromium:mmbkmjmlnhocfcnjmbchmflamalekbnb",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Penalty Kicks"
+  },
+  {
+   "identifier": "chromium:mmcnmppeeghenglmidpmjkaiamcacmgm",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "koi-reddirection-2025-07",
+   "source_url": "https://www.paloaltonetworks.com/blog/security-operations/red-direction-browser-extensions-campaign/",
+   "date": "2025-07-08",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Volume Booster — Increase your sound"
+  },
+  {
+   "identifier": "chromium:mmecpiobcdbjkaijljohghhpfgngpjmk",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "YouSide - Youtube Sidebar"
+  },
+  {
    "identifier": "chromium:mmjmcfaejolfbenlplfoihnobnggljij",
    "kind": "ext-id",
    "category": "bad-extension",
@@ -736,6 +3778,61 @@
    "expiry": "2027-12-01",
    "versions": "",
    "name": "ChatGPT prompt optimization - ChatGPT Mods"
+  },
+  {
+   "identifier": "chromium:nabbdpjneieneepdfnmkdhooellilgho",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-40-phishing-ext-2025-05",
+   "source_url": "https://www.akamai.com/blog/security/2025/may/layerx-reveals-40malicious-browser-extensions",
+   "date": "2025-05-22",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Website monitoring"
+  },
+  {
+   "identifier": "chromium:nbgligggjfgkpphhghhjdoiefbimgooc",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Pai Gow Poker"
+  },
+  {
+   "identifier": "chromium:ncpdkpcgmdhhnmcjgiiifdhefmekdcnf",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Metal Calculator"
+  },
+  {
+   "identifier": "chromium:ndajcmifndknmkckdcdefkpgcodciggk",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Farm - Slot Machine"
+  },
+  {
+   "identifier": "chromium:nelbpdjegmhhgpfcjclhdmkcglimkjpp",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Rail Maze Puzzle"
   },
   {
    "identifier": "chromium:nhnfaiiobkpbenbbiblmgncgokeknnno",
@@ -749,6 +3846,17 @@
    "name": "Multi-Profile Management & Switching - ChatGPT Mods"
   },
   {
+   "identifier": "chromium:nkacmelgoeejhjgmmgflbcdhonpaplcg",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "RED DOG CARD GAME"
+  },
+  {
    "identifier": "chromium:nkgbfengofophpmonladgaldioelckbe",
    "kind": "ext-id",
    "category": "bad-extension",
@@ -758,6 +3866,17 @@
    "expiry": "2027-12-01",
    "versions": "",
    "name": "Chat Bot GPT"
+  },
+  {
+   "identifier": "chromium:nlgphodeccebbcnkgmokeegopgpnjfkc",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "gitlab-ti-browser-ext-2025-02",
+   "source_url": "https://gitlab-com.gitlab.io/gl-security/security-tech-notes/threat-intelligence-tech-notes/malicious-browser-extensions-feb-2025/",
+   "date": "2025-02-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Super dark mode"
   },
   {
    "identifier": "chromium:nlhpidbjmmffhoogcennoiopekbiglbp",
@@ -771,6 +3890,39 @@
    "name": "AI Assistant"
   },
   {
+   "identifier": "chromium:nmegibgeklckejdlfhoadhhbgcdjnojb",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Coin Miner 2"
+  },
+  {
+   "identifier": "chromium:nodobilhjanebkafmpihkpoabiggnnfl",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Black Ninja - Slot Machine"
+  },
+  {
+   "identifier": "chromium:oanpifaoclmgmflmddlgkikfaggejobn",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Pyramid Solitaire"
+  },
+  {
    "identifier": "chromium:obdobankihdfckkbfnoglefmdgmblcld",
    "kind": "ext-id",
    "category": "bad-extension",
@@ -780,6 +3932,248 @@
    "expiry": "2027-12-01",
    "versions": "",
    "name": "ChatGPT voice download, TTS download - ChatGPT Mods"
+  },
+  {
+   "identifier": "chromium:obifanppcpchlehkjipahhphbcbjekfa",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Telegram Multi-account"
+  },
+  {
+   "identifier": "chromium:obocpangfamkffjllmcfnieeoacoheda",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-ghostposter-2026-01",
+   "source_url": "https://www.akamai.com/blog/security-research/browser-extensions-gone-rogue-the-full-scope-of-the-ghostposter-campaign",
+   "date": "2026-01-15",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Translate Selected Text with Google"
+  },
+  {
+   "identifier": "chromium:ocflhkadmmnlbieoiiekfcdcmjcfeahe",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Chrome Client for Downhill Ski - SideGame"
+  },
+  {
+   "identifier": "chromium:odeccdcabdffpebnfancpkepjeecempn",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Slot Machine Mr Chicken"
+  },
+  {
+   "identifier": "chromium:odhmhkkhpibfjijmpgcdjondompgocog",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-40-phishing-ext-2025-05",
+   "source_url": "https://www.akamai.com/blog/security/2025/may/layerx-reveals-40malicious-browser-extensions",
+   "date": "2025-05-22",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Similar Net – Website Traffic & SEO Checker"
+  },
+  {
+   "identifier": "chromium:oeacadlaclegkkkdehjmiifnjhcekclj",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-wallet-drainer-2026-08",
+   "source_url": "https://socket.dev/blog/chrome-edge-extension-wallet-drainer",
+   "date": "2026-08-27",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Crypto Rates & Fiat Converter"
+  },
+  {
+   "identifier": "chromium:oeefjlikahigmlnplgijgeeecbpemhip",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-40-phishing-ext-2025-05",
+   "source_url": "https://www.akamai.com/blog/security/2025/may/layerx-reveals-40malicious-browser-extensions",
+   "date": "2025-05-22",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Convert PDF to JPG"
+  },
+  {
+   "identifier": "chromium:oejhnncfanbaogjlbknmlgjpleachclf",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Web Client for French Roulette - SideGame"
+  },
+  {
+   "identifier": "chromium:ogbaedmbbmmipljceodeimlckohbnfan",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "3D Roulette Casino Game"
+  },
+  {
+   "identifier": "chromium:ogcaehilgakehloljjmajoempaflmdci",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "gitlab-ti-browser-ext-2025-02",
+   "source_url": "https://gitlab-com.gitlab.io/gl-security/security-tech-notes/threat-intelligence-tech-notes/malicious-browser-extensions-feb-2025/",
+   "date": "2025-02-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Adblock for You"
+  },
+  {
+   "identifier": "chromium:ogogpebnagniggbnkbpjioobomdbmdcj",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Text Translation"
+  },
+  {
+   "identifier": "chromium:ohhhngpnknpdhmdmpmoccgjmmkkleipn",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-40-phishing-ext-2025-05",
+   "source_url": "https://www.akamai.com/blog/security/2025/may/layerx-reveals-40malicious-browser-extensions",
+   "date": "2025-05-22",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Meta Spy – Free Ad Spy tool for Facebook"
+  },
+  {
+   "identifier": "chromium:ojdkklpgpacpicaobnhankbalkkgaafp",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "koi-reddirection-2025-07",
+   "source_url": "https://www.paloaltonetworks.com/blog/security-operations/red-direction-browser-extensions-campaign/",
+   "date": "2025-07-08",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Web Sound Equalizer"
+  },
+  {
+   "identifier": "chromium:ojkbafekojdcedacileemekjdfdpkbkf",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Slot Machine Space Adventure"
+  },
+  {
+   "identifier": "chromium:oliiideaalkijolilhhaibhbjfhbdcnm",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-40-phishing-ext-2025-05",
+   "source_url": "https://www.akamai.com/blog/security/2025/may/layerx-reveals-40malicious-browser-extensions",
+   "date": "2025-05-22",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Link shortener"
+  },
+  {
+   "identifier": "chromium:onlofoccaenllpjmalbnilfacjmcfhfk",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-ghostposter-2026-01",
+   "source_url": "https://www.akamai.com/blog/security-research/browser-extensions-gone-rogue-the-full-scope-of-the-ghostposter-campaign",
+   "date": "2026-01-15",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "AdBlocker"
+  },
+  {
+   "identifier": "chromium:onomjaelhagjjojbkcafidnepbfkpnee",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "gitlab-ti-browser-ext-2025-02",
+   "source_url": "https://gitlab-com.gitlab.io/gl-security/security-tech-notes/threat-intelligence-tech-notes/malicious-browser-extensions-feb-2025/",
+   "date": "2025-02-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Adblock for Chrome"
+  },
+  {
+   "identifier": "chromium:pajkjnmeojmbapicmbpliphjmcekeaac",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "secureannex-cyberhaven-2024-12",
+   "source_url": "https://secureannex.com/blog/cyberhaven-extension-compromise/",
+   "date": "2024-12-26",
+   "expiry": "2027-12-01",
+   "versions": "24.10.4",
+   "name": "Cyberhaven security extension V3"
+  },
+  {
+   "identifier": "chromium:pbpobpjppnecgcinajfpaninmjkdbidm",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-40-phishing-ext-2025-05",
+   "source_url": "https://www.akamai.com/blog/security/2025/may/layerx-reveals-40malicious-browser-extensions",
+   "date": "2025-05-22",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Web Analytics – Website Traffic & SEO Checker"
+  },
+  {
+   "identifier": "chromium:pcngchfbfgejllcbhmeadjhiebebiome",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-wallet-drainer-2026-08",
+   "source_url": "https://socket.dev/blog/chrome-edge-extension-wallet-drainer",
+   "date": "2026-08-27",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "LedgerLook: Wallet Checker"
+  },
+  {
+   "identifier": "chromium:pdgaknahllnfldmclpcllpieafkaibmf",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Whack 'em All"
+  },
+  {
+   "identifier": "chromium:peflgkmfmoijonfgcjdlpnnfdegnlaji",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Video Poker Jacks or Better"
   },
   {
    "identifier": "chromium:pfgbcfaiglkcoclichlojeaklcfboieh",
@@ -804,6 +4198,17 @@
    "name": "ChatGBT"
   },
   {
+   "identifier": "chromium:phfkdailnomcbcknpdmokejhellbecjb",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Swimming Pro"
+  },
+  {
    "identifier": "chromium:phiphcloddhmndjbdedgfbglhpkjcffh",
    "kind": "ext-id",
    "category": "bad-extension",
@@ -813,6 +4218,61 @@
    "expiry": "2027-12-01",
    "versions": "",
    "name": "Asking Chat Gpt"
+  },
+  {
+   "identifier": "chromium:pkghgkfjhjghinikeanecbgjehojfhdg",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "InterAlt"
+  },
+  {
+   "identifier": "chromium:pkoccklolohdacbfooifnpebakpbeipc",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-wallet-drainer-2026-08",
+   "source_url": "https://socket.dev/blog/chrome-edge-extension-wallet-drainer",
+   "date": "2026-08-27",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Enable Right Click & Copy — Smart Unlock + OCR"
+  },
+  {
+   "identifier": "chromium:pllkanemicadpcmkfodglahcocfdgkhj",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "socket-cloudapi-108-2026-04",
+   "source_url": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+   "date": "2026-04-13",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Gold of Egypt - Slot Machine"
+  },
+  {
+   "identifier": "chromium:pndmbpnfolikhfnfnkmjkkpcgkmaibec",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-40-phishing-ext-2025-05",
+   "source_url": "https://www.akamai.com/blog/security/2025/may/layerx-reveals-40malicious-browser-extensions",
+   "date": "2025-05-22",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "AI Ad Generator"
+  },
+  {
+   "identifier": "chromium:pobknfocgoijjmokmhimkfhemcnigdji",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-40-phishing-ext-2025-05",
+   "source_url": "https://www.akamai.com/blog/security/2025/may/layerx-reveals-40malicious-browser-extensions",
+   "date": "2025-05-22",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "EventSphere"
   }
  ]
 }
