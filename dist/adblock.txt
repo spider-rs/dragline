@@ -1,0 +1,27 @@
+! Title: Dragline
+! Dragline: https://github.com/spider-rs/dragline (CC0-1.0). Every row is cited; see dragline.json.
+||caude.ai^
+||chatlgpt.com^
+||ckaude.ai^
+||claudie.ai^
+||cloude.ai^
+||clsude.ai^
+||cluade.ai^
+||copiot.com^
+||deepceek.com^
+||deepsek.icu^
+||elevenlebs.io^
+||hailou.ai^
+||haiulo.ai^
+||hygen.ai^
+||kiling.ai^
+||klig.ai^
+||klign.ai^
+||maccl0ude.com^
+||midj0urney.org^
+||perplecity.ai^
+||perplexty.ai^
+||perplixity.ai^
+||preplexity.ai^
+||viggie.ai^
+||vocie.ai^

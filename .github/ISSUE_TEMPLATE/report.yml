@@ -1,0 +1,29 @@
+name: Report
+description: Report a lookalike scam site or a bad browser extension
+title: "Report: "
+labels: [report]
+body:
+  - type: input
+    id: identifier
+    attributes:
+      label: Host or extension id
+      description: "One exact host, such as example.com, or an extension id such as chromium:abcdefghijklmnopabcdefghijklmnop"
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Public report that names it
+      description: A link to a dated article, advisory or research post. Rows without one are declined.
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else
+      description: Optional. Only what you type here is stored.
+  - type: input
+    id: credit
+    attributes:
+      label: Name for the credits
+      description: Optional. Leave empty to stay anonymous.

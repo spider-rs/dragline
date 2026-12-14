@@ -1,0 +1,30 @@
+name: check
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "17 6 * * *"
+
+permissions:
+  contents: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python3 -I -B tools/check.py
+      - run: python3 -I -B tools/build.py
+      - name: Commit dist on main
+        if: github.event_name != 'pull_request'
+        run: |
+          git config user.name "dragline-bot"
+          git config user.email "dragline-bot@users.noreply.github.com"
+          git add dist
+          git diff --cached --quiet || git commit -m "dist: rebuild"
+          git push

@@ -1,0 +1,38 @@
+# Policy
+
+## The bar for a row
+
+- One exact identifier. A host name, or a `chromium:` or `firefox:` extension id. No wildcards, patterns or IP addresses.
+- A dated public source that names it. The source goes in `data/sources.tsv` with its URL, publisher, publish date, the date we read it, and what its terms allow.
+- Facts only. Dragline stores the identifier and a link. It never copies report text.
+- Two keys. `tools/check.py` must pass in CI, and a curator must approve the pull request.
+
+A lookalike name, a young domain or odd page text may start a review. None of them adds a row by itself.
+
+## Expiry
+
+A host row expires at most 180 days after the source's date, because a domain can lapse and pass to a new owner. An extension row expires at most 365 days out and is then reviewed again. The check refuses expired rows, so nothing stays listed by default.
+
+## Sources we do not use
+
+We do not import rows from lists whose terms forbid commercial use or redistribution, or from lists under licenses that would bind this data, such as GPL. A row may cite a public report. It may not be copied from another blocklist.
+
+## Removal
+
+Anyone can ask to remove a row with the **Remove my site** issue form. A curator answers within 24 hours where possible and within 72 hours at most. If the source no longer supports the row, or the owner shows the host changed hands, the row comes out. Each removal is noted in the changelog.
+
+## Conflicts of interest
+
+Spider sells web scraping and residential proxy services, so we hold ourselves to these rules:
+
+- Dragline has no category for proxy or bandwidth-sharing apps. If one is ever added, it must list Spider's own apps on the same terms as everyone else's.
+- Spider staff do not propose or approve rows about companies in web data or proxies. An outside curator decides those, or they are declined.
+- Every row shows who proposed it and who approved it in the pull request history.
+
+## Privacy
+
+Dragline receives only what people type into an issue. It runs no lookup server and logs no lookups. The list is never built from DNS data, crawl traffic or telemetry from any Spider product.
+
+## Credit
+
+Reporters whose rows land are listed in [CREDITS.md](CREDITS.md). There is no money, no points and no ranking. Regular reporters with verified rows may be invited to curate.

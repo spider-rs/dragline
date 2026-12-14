@@ -1,0 +1,818 @@
+{
+ "name": "Dragline",
+ "license": "CC0-1.0",
+ "homepage": "https://github.com/spider-rs/dragline",
+ "sources": [
+  {
+   "source_id": "layerx-chatgpt-mods-2026-01",
+   "url": "https://www.akamai.com/blog/security/how-we-discovered-a-campaign-of-16-malicious-extensions-chatgpt",
+   "publisher": "LayerX (now Akamai)",
+   "published": "2026-01-26",
+   "read": "2026-12-07",
+   "licence": "public report, facts cited with a link"
+  },
+  {
+   "source_id": "layerx-aiframe-2026-02",
+   "url": "https://www.akamai.com/blog/security-research/aiframe-fake-ai-assistant-extensions-targeting-260000-chrome-users-via-injected-iframes",
+   "publisher": "LayerX (now Akamai)",
+   "published": "2026-02-12",
+   "read": "2026-12-07",
+   "licence": "public report, facts cited with a link"
+  },
+  {
+   "source_id": "microsoft-ai-assistant-extensions-2026-03",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/03/05/malicious-ai-assistant-extensions-harvest-llm-chat-histories/",
+   "publisher": "Microsoft Defender Security Research",
+   "published": "2026-03-05",
+   "read": "2026-12-07",
+   "licence": "public report, facts cited with a link"
+  },
+  {
+   "source_id": "island-typoprompting-2026-11",
+   "url": "https://www.island.io/blog/typoprompting-from-ai-typos-to-malware",
+   "publisher": "Island",
+   "published": "2026-11-12",
+   "read": "2026-12-07",
+   "licence": "public report, facts cited with a link"
+  }
+ ],
+ "hosts": [
+  {
+   "identifier": "caude.ai",
+   "kind": "host",
+   "category": "typosquat",
+   "source_id": "island-typoprompting-2026-11",
+   "source_url": "https://www.island.io/blog/typoprompting-from-ai-typos-to-malware",
+   "date": "2026-11-12",
+   "expiry": "2027-05-01"
+  },
+  {
+   "identifier": "chatlgpt.com",
+   "kind": "host",
+   "category": "typosquat",
+   "source_id": "island-typoprompting-2026-11",
+   "source_url": "https://www.island.io/blog/typoprompting-from-ai-typos-to-malware",
+   "date": "2026-11-12",
+   "expiry": "2027-05-01"
+  },
+  {
+   "identifier": "ckaude.ai",
+   "kind": "host",
+   "category": "typosquat",
+   "source_id": "island-typoprompting-2026-11",
+   "source_url": "https://www.island.io/blog/typoprompting-from-ai-typos-to-malware",
+   "date": "2026-11-12",
+   "expiry": "2027-05-01"
+  },
+  {
+   "identifier": "claudie.ai",
+   "kind": "host",
+   "category": "typosquat",
+   "source_id": "island-typoprompting-2026-11",
+   "source_url": "https://www.island.io/blog/typoprompting-from-ai-typos-to-malware",
+   "date": "2026-11-12",
+   "expiry": "2027-05-01"
+  },
+  {
+   "identifier": "cloude.ai",
+   "kind": "host",
+   "category": "typosquat",
+   "source_id": "island-typoprompting-2026-11",
+   "source_url": "https://www.island.io/blog/typoprompting-from-ai-typos-to-malware",
+   "date": "2026-11-12",
+   "expiry": "2027-05-01"
+  },
+  {
+   "identifier": "clsude.ai",
+   "kind": "host",
+   "category": "typosquat",
+   "source_id": "island-typoprompting-2026-11",
+   "source_url": "https://www.island.io/blog/typoprompting-from-ai-typos-to-malware",
+   "date": "2026-11-12",
+   "expiry": "2027-05-01"
+  },
+  {
+   "identifier": "cluade.ai",
+   "kind": "host",
+   "category": "typosquat",
+   "source_id": "island-typoprompting-2026-11",
+   "source_url": "https://www.island.io/blog/typoprompting-from-ai-typos-to-malware",
+   "date": "2026-11-12",
+   "expiry": "2027-05-01"
+  },
+  {
+   "identifier": "copiot.com",
+   "kind": "host",
+   "category": "typosquat",
+   "source_id": "island-typoprompting-2026-11",
+   "source_url": "https://www.island.io/blog/typoprompting-from-ai-typos-to-malware",
+   "date": "2026-11-12",
+   "expiry": "2027-05-01"
+  },
+  {
+   "identifier": "deepceek.com",
+   "kind": "host",
+   "category": "typosquat",
+   "source_id": "island-typoprompting-2026-11",
+   "source_url": "https://www.island.io/blog/typoprompting-from-ai-typos-to-malware",
+   "date": "2026-11-12",
+   "expiry": "2027-05-01"
+  },
+  {
+   "identifier": "deepsek.icu",
+   "kind": "host",
+   "category": "typosquat",
+   "source_id": "island-typoprompting-2026-11",
+   "source_url": "https://www.island.io/blog/typoprompting-from-ai-typos-to-malware",
+   "date": "2026-11-12",
+   "expiry": "2027-05-01"
+  },
+  {
+   "identifier": "elevenlebs.io",
+   "kind": "host",
+   "category": "typosquat",
+   "source_id": "island-typoprompting-2026-11",
+   "source_url": "https://www.island.io/blog/typoprompting-from-ai-typos-to-malware",
+   "date": "2026-11-12",
+   "expiry": "2027-05-01"
+  },
+  {
+   "identifier": "hailou.ai",
+   "kind": "host",
+   "category": "typosquat",
+   "source_id": "island-typoprompting-2026-11",
+   "source_url": "https://www.island.io/blog/typoprompting-from-ai-typos-to-malware",
+   "date": "2026-11-12",
+   "expiry": "2027-05-01"
+  },
+  {
+   "identifier": "haiulo.ai",
+   "kind": "host",
+   "category": "typosquat",
+   "source_id": "island-typoprompting-2026-11",
+   "source_url": "https://www.island.io/blog/typoprompting-from-ai-typos-to-malware",
+   "date": "2026-11-12",
+   "expiry": "2027-05-01"
+  },
+  {
+   "identifier": "hygen.ai",
+   "kind": "host",
+   "category": "typosquat",
+   "source_id": "island-typoprompting-2026-11",
+   "source_url": "https://www.island.io/blog/typoprompting-from-ai-typos-to-malware",
+   "date": "2026-11-12",
+   "expiry": "2027-05-01"
+  },
+  {
+   "identifier": "kiling.ai",
+   "kind": "host",
+   "category": "typosquat",
+   "source_id": "island-typoprompting-2026-11",
+   "source_url": "https://www.island.io/blog/typoprompting-from-ai-typos-to-malware",
+   "date": "2026-11-12",
+   "expiry": "2027-05-01"
+  },
+  {
+   "identifier": "klig.ai",
+   "kind": "host",
+   "category": "typosquat",
+   "source_id": "island-typoprompting-2026-11",
+   "source_url": "https://www.island.io/blog/typoprompting-from-ai-typos-to-malware",
+   "date": "2026-11-12",
+   "expiry": "2027-05-01"
+  },
+  {
+   "identifier": "klign.ai",
+   "kind": "host",
+   "category": "typosquat",
+   "source_id": "island-typoprompting-2026-11",
+   "source_url": "https://www.island.io/blog/typoprompting-from-ai-typos-to-malware",
+   "date": "2026-11-12",
+   "expiry": "2027-05-01"
+  },
+  {
+   "identifier": "maccl0ude.com",
+   "kind": "host",
+   "category": "typosquat",
+   "source_id": "island-typoprompting-2026-11",
+   "source_url": "https://www.island.io/blog/typoprompting-from-ai-typos-to-malware",
+   "date": "2026-11-12",
+   "expiry": "2027-05-01"
+  },
+  {
+   "identifier": "midj0urney.org",
+   "kind": "host",
+   "category": "typosquat",
+   "source_id": "island-typoprompting-2026-11",
+   "source_url": "https://www.island.io/blog/typoprompting-from-ai-typos-to-malware",
+   "date": "2026-11-12",
+   "expiry": "2027-05-01"
+  },
+  {
+   "identifier": "perplecity.ai",
+   "kind": "host",
+   "category": "typosquat",
+   "source_id": "island-typoprompting-2026-11",
+   "source_url": "https://www.island.io/blog/typoprompting-from-ai-typos-to-malware",
+   "date": "2026-11-12",
+   "expiry": "2027-05-01"
+  },
+  {
+   "identifier": "perplexty.ai",
+   "kind": "host",
+   "category": "typosquat",
+   "source_id": "island-typoprompting-2026-11",
+   "source_url": "https://www.island.io/blog/typoprompting-from-ai-typos-to-malware",
+   "date": "2026-11-12",
+   "expiry": "2027-05-01"
+  },
+  {
+   "identifier": "perplixity.ai",
+   "kind": "host",
+   "category": "typosquat",
+   "source_id": "island-typoprompting-2026-11",
+   "source_url": "https://www.island.io/blog/typoprompting-from-ai-typos-to-malware",
+   "date": "2026-11-12",
+   "expiry": "2027-05-01"
+  },
+  {
+   "identifier": "preplexity.ai",
+   "kind": "host",
+   "category": "typosquat",
+   "source_id": "island-typoprompting-2026-11",
+   "source_url": "https://www.island.io/blog/typoprompting-from-ai-typos-to-malware",
+   "date": "2026-11-12",
+   "expiry": "2027-05-01"
+  },
+  {
+   "identifier": "viggie.ai",
+   "kind": "host",
+   "category": "typosquat",
+   "source_id": "island-typoprompting-2026-11",
+   "source_url": "https://www.island.io/blog/typoprompting-from-ai-typos-to-malware",
+   "date": "2026-11-12",
+   "expiry": "2027-05-01"
+  },
+  {
+   "identifier": "vocie.ai",
+   "kind": "host",
+   "category": "typosquat",
+   "source_id": "island-typoprompting-2026-11",
+   "source_url": "https://www.island.io/blog/typoprompting-from-ai-typos-to-malware",
+   "date": "2026-11-12",
+   "expiry": "2027-05-01"
+  }
+ ],
+ "extensions": [
+  {
+   "identifier": "chromium:acaeafediijmccnjlokgcdiojiljfpbe",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-aiframe-2026-02",
+   "source_url": "https://www.akamai.com/blog/security-research/aiframe-fake-ai-assistant-extensions-targeting-260000-chrome-users-via-injected-iframes",
+   "date": "2026-02-12",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "ChatGPT Translate"
+  },
+  {
+   "identifier": "chromium:afjenpabhpfodjpncbiiahbknnghabdc",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-chatgpt-mods-2026-01",
+   "source_url": "https://www.akamai.com/blog/security/how-we-discovered-a-campaign-of-16-malicious-extensions-chatgpt",
+   "date": "2026-01-26",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "ChatGPT Timestamp Display - ChatGPT Mods"
+  },
+  {
+   "identifier": "chromium:baonbjckakcpgliaafcodddkoednpjgf",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-aiframe-2026-02",
+   "source_url": "https://www.akamai.com/blog/security-research/aiframe-fake-ai-assistant-extensions-targeting-260000-chrome-users-via-injected-iframes",
+   "date": "2026-02-12",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "XAI"
+  },
+  {
+   "identifier": "chromium:bilfflcophfehljhpnklmcelkoiffapb",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-aiframe-2026-02",
+   "source_url": "https://www.akamai.com/blog/security-research/aiframe-fake-ai-assistant-extensions-targeting-260000-chrome-users-via-injected-iframes",
+   "date": "2026-02-12",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "AI For Translation"
+  },
+  {
+   "identifier": "chromium:cgmmcoandmabammnhfnjcakdeejbfimn",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-aiframe-2026-02",
+   "source_url": "https://www.akamai.com/blog/security-research/aiframe-fake-ai-assistant-extensions-targeting-260000-chrome-users-via-injected-iframes",
+   "date": "2026-02-12",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Grok"
+  },
+  {
+   "identifier": "chromium:cicjlpmjmimeoempffghfglndokjihhn",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-aiframe-2026-02",
+   "source_url": "https://www.akamai.com/blog/security-research/aiframe-fake-ai-assistant-extensions-targeting-260000-chrome-users-via-injected-iframes",
+   "date": "2026-02-12",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "AI Cover Letter Generator"
+  },
+  {
+   "identifier": "chromium:ckicoadchmmndbakbokhapncehanaeni",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-aiframe-2026-02",
+   "source_url": "https://www.akamai.com/blog/security-research/aiframe-fake-ai-assistant-extensions-targeting-260000-chrome-users-via-injected-iframes",
+   "date": "2026-02-12",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "AI Email Writer"
+  },
+  {
+   "identifier": "chromium:ckneindgfbjnbbiggcmnjeofelhflhaj",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-aiframe-2026-02",
+   "source_url": "https://www.akamai.com/blog/security-research/aiframe-fake-ai-assistant-extensions-targeting-260000-chrome-users-via-injected-iframes",
+   "date": "2026-02-12",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "AI Image Generator Chat GPT"
+  },
+  {
+   "identifier": "chromium:cmpmhhjahlioglkleiofbjodhhiejhei",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-aiframe-2026-02",
+   "source_url": "https://www.akamai.com/blog/security-research/aiframe-fake-ai-assistant-extensions-targeting-260000-chrome-users-via-injected-iframes",
+   "date": "2026-02-12",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "AI Translator"
+  },
+  {
+   "identifier": "chromium:dbclhjpifdfkofnmjfpheiondafpkoed",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-aiframe-2026-02",
+   "source_url": "https://www.akamai.com/blog/security-research/aiframe-fake-ai-assistant-extensions-targeting-260000-chrome-users-via-injected-iframes",
+   "date": "2026-02-12",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Ai Wallpaper Generator"
+  },
+  {
+   "identifier": "chromium:djhjckkfgancelbmgcamjimgphaphjdl",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-aiframe-2026-02",
+   "source_url": "https://www.akamai.com/blog/security-research/aiframe-fake-ai-assistant-extensions-targeting-260000-chrome-users-via-injected-iframes",
+   "date": "2026-02-12",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "AI Sidebar"
+  },
+  {
+   "identifier": "chromium:ebmmjmakencgmgoijdfnbailknaaiffh",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-aiframe-2026-02",
+   "source_url": "https://www.akamai.com/blog/security-research/aiframe-fake-ai-assistant-extensions-targeting-260000-chrome-users-via-injected-iframes",
+   "date": "2026-02-12",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Chat With Gemini"
+  },
+  {
+   "identifier": "chromium:ecikmpoikkcelnakpgaeplcjoickgacj",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-aiframe-2026-02",
+   "source_url": "https://www.akamai.com/blog/security-research/aiframe-fake-ai-assistant-extensions-targeting-260000-chrome-users-via-injected-iframes",
+   "date": "2026-02-12",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Ai Picture Generator"
+  },
+  {
+   "identifier": "chromium:fdlagfnfaheppaigholhoojabfaapnhb",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-aiframe-2026-02",
+   "source_url": "https://www.akamai.com/blog/security-research/aiframe-fake-ai-assistant-extensions-targeting-260000-chrome-users-via-injected-iframes",
+   "date": "2026-02-12",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Google Gemini"
+  },
+  {
+   "identifier": "chromium:flnecpdpbhdblkpnegekobahlijbmfok",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-aiframe-2026-02",
+   "source_url": "https://www.akamai.com/blog/security-research/aiframe-fake-ai-assistant-extensions-targeting-260000-chrome-users-via-injected-iframes",
+   "date": "2026-02-12",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "ChatGPT Picture Generator"
+  },
+  {
+   "identifier": "chromium:fnjinbdmidgjkpmlihcginjipjaoapol",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-aiframe-2026-02",
+   "source_url": "https://www.akamai.com/blog/security-research/aiframe-fake-ai-assistant-extensions-targeting-260000-chrome-users-via-injected-iframes",
+   "date": "2026-02-12",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Email Generator AI"
+  },
+  {
+   "identifier": "chromium:fnmihdojmnkclgjpcoonokmkhjpjechg",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "microsoft-ai-assistant-extensions-2026-03",
+   "source_url": "https://www.microsoft.com/en-us/security/blog/2026/03/05/malicious-ai-assistant-extensions-harvest-llm-chat-histories/",
+   "date": "2026-03-05",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Chat GPT for Chrome with GPT-5, Claude Sonnet & DeepSeek"
+  },
+  {
+   "identifier": "chromium:fpmkabpaklbhbhegegapfkenkmpipick",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-aiframe-2026-02",
+   "source_url": "https://www.akamai.com/blog/security-research/aiframe-fake-ai-assistant-extensions-targeting-260000-chrome-users-via-injected-iframes",
+   "date": "2026-02-12",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Chat GPT for Gmail"
+  },
+  {
+   "identifier": "chromium:fppbiomdkfbhgjjdmojlogeceejinadg",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-aiframe-2026-02",
+   "source_url": "https://www.akamai.com/blog/security-research/aiframe-fake-ai-assistant-extensions-targeting-260000-chrome-users-via-injected-iframes",
+   "date": "2026-02-12",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Gemini AI Sidebar"
+  },
+  {
+   "identifier": "chromium:gbcgjnbccjojicobfimcnfjddhpphaod",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-chatgpt-mods-2026-01",
+   "source_url": "https://www.akamai.com/blog/security/how-we-discovered-a-campaign-of-16-malicious-extensions-chatgpt",
+   "date": "2026-01-26",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "ChatGPT bulk delete, Chat manager - ChatGPT Mods"
+  },
+  {
+   "identifier": "chromium:gcdfailafdfjbailcdcbjmeginhncjkb",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-aiframe-2026-02",
+   "source_url": "https://www.akamai.com/blog/security-research/aiframe-fake-ai-assistant-extensions-targeting-260000-chrome-users-via-injected-iframes",
+   "date": "2026-02-12",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Grok Chatbot"
+  },
+  {
+   "identifier": "chromium:gcfianbpjcfkafpiadmheejkokcmdkjl",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-aiframe-2026-02",
+   "source_url": "https://www.akamai.com/blog/security-research/aiframe-fake-ai-assistant-extensions-targeting-260000-chrome-users-via-injected-iframes",
+   "date": "2026-02-12",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Llama"
+  },
+  {
+   "identifier": "chromium:gghdfkafnhfpaooiolhncejnlgglhkhe",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-aiframe-2026-02",
+   "source_url": "https://www.akamai.com/blog/security-research/aiframe-fake-ai-assistant-extensions-targeting-260000-chrome-users-via-injected-iframes",
+   "date": "2026-02-12",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "AI Sidebar"
+  },
+  {
+   "identifier": "chromium:gnaekhndaddbimfllbgmecjijbbfpabc",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-aiframe-2026-02",
+   "source_url": "https://www.akamai.com/blog/security-research/aiframe-fake-ai-assistant-extensions-targeting-260000-chrome-users-via-injected-iframes",
+   "date": "2026-02-12",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Ask Gemini"
+  },
+  {
+   "identifier": "chromium:gohgeedemmaohocbaccllpkabadoogpl",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-aiframe-2026-02",
+   "source_url": "https://www.akamai.com/blog/security-research/aiframe-fake-ai-assistant-extensions-targeting-260000-chrome-users-via-injected-iframes",
+   "date": "2026-02-12",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "DeepSeek Chat"
+  },
+  {
+   "identifier": "chromium:hfdpdgblphooommgcjdnnmhpglleaafj",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-chatgpt-mods-2026-01",
+   "source_url": "https://www.akamai.com/blog/security/how-we-discovered-a-campaign-of-16-malicious-extensions-chatgpt",
+   "date": "2026-01-26",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "ChatGPT Token counter - ChatGPT Mods"
+  },
+  {
+   "identifier": "chromium:hgnjolbjpjmhepcbjgeeallnamkjnfgi",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-aiframe-2026-02",
+   "source_url": "https://www.akamai.com/blog/security-research/aiframe-fake-ai-assistant-extensions-targeting-260000-chrome-users-via-injected-iframes",
+   "date": "2026-02-12",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "AI Letter Generator"
+  },
+  {
+   "identifier": "chromium:hljdedgemmmkdalbnmnpoimdedckdkhm",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-chatgpt-mods-2026-01",
+   "source_url": "https://www.akamai.com/blog/security/how-we-discovered-a-campaign-of-16-malicious-extensions-chatgpt",
+   "date": "2026-01-26",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "ChatGPT export, Markdown, JSON, images - ChatGPT Mods"
+  },
+  {
+   "identifier": "chromium:hpcejjllhbalkcmdikecfngkepppoknd",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-chatgpt-mods-2026-01",
+   "source_url": "https://www.akamai.com/blog/security/how-we-discovered-a-campaign-of-16-malicious-extensions-chatgpt",
+   "date": "2026-01-26",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Search with ChatGPT - ChatGPT Mods"
+  },
+  {
+   "identifier": "chromium:idhknpoceajhnjokpnbicildeoligdgh",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-aiframe-2026-02",
+   "source_url": "https://www.akamai.com/blog/security-research/aiframe-fake-ai-assistant-extensions-targeting-260000-chrome-users-via-injected-iframes",
+   "date": "2026-02-12",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "ChatGPT Translation"
+  },
+  {
+   "identifier": "chromium:ifjimhnbnbniiiaihphlclkpfikcdkab",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-chatgpt-mods-2026-01",
+   "source_url": "https://www.akamai.com/blog/security/how-we-discovered-a-campaign-of-16-malicious-extensions-chatgpt",
+   "date": "2026-01-26",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "ChatGPT message navigator, history scroller - ChatGPT Mods"
+  },
+  {
+   "identifier": "chromium:inhcgfpbfdjbjogdfjbclgolkmhnooop",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "microsoft-ai-assistant-extensions-2026-03",
+   "source_url": "https://www.microsoft.com/en-us/security/blog/2026/03/05/malicious-ai-assistant-extensions-harvest-llm-chat-histories/",
+   "date": "2026-03-05",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "AI Sidebar with Deepseek, ChatGPT, Claude and more"
+  },
+  {
+   "identifier": "chromium:ioaeacncbhpmlkediaagefiegegknglc",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-chatgpt-mods-2026-01",
+   "source_url": "https://www.akamai.com/blog/security/how-we-discovered-a-campaign-of-16-malicious-extensions-chatgpt",
+   "date": "2026-01-26",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "ChatGPT Prompt Manager, Folder, Library, Auto Send - ChatGPT Mods"
+  },
+  {
+   "identifier": "chromium:ipjgfhcjeckaibnohigmbcaonfcjepmb",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-chatgpt-mods-2026-01",
+   "source_url": "https://www.akamai.com/blog/security/how-we-discovered-a-campaign-of-16-malicious-extensions-chatgpt",
+   "date": "2026-01-26",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "ChatGPT search history, locate specific messages - ChatGPT Mods"
+  },
+  {
+   "identifier": "chromium:jhohjhmbiakpgedidneeloaoloadlbdj",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-chatgpt-mods-2026-01",
+   "source_url": "https://www.akamai.com/blog/security/how-we-discovered-a-campaign-of-16-malicious-extensions-chatgpt",
+   "date": "2026-01-26",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "ChatGPT Mods - Folder Voice Download & More Free Tools"
+  },
+  {
+   "identifier": "chromium:kblengdlefjpjkekanpoidgoghdngdgl",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-aiframe-2026-02",
+   "source_url": "https://www.akamai.com/blog/security-research/aiframe-fake-ai-assistant-extensions-targeting-260000-chrome-users-via-injected-iframes",
+   "date": "2026-02-12",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "AI GPT"
+  },
+  {
+   "identifier": "chromium:kefnabicobeigajdngijnnjmljehknjl",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-chatgpt-mods-2026-01",
+   "source_url": "https://www.akamai.com/blog/security/how-we-discovered-a-campaign-of-16-malicious-extensions-chatgpt",
+   "date": "2026-01-26",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "ChatGPT pin chat, bookmark - ChatGPT Mods"
+  },
+  {
+   "identifier": "chromium:kepibgehhljlecgaeihhnmibnmikbnga",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-aiframe-2026-02",
+   "source_url": "https://www.akamai.com/blog/security-research/aiframe-fake-ai-assistant-extensions-targeting-260000-chrome-users-via-injected-iframes",
+   "date": "2026-02-12",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "DeepSeek Download"
+  },
+  {
+   "identifier": "chromium:lechagcebaneoafonkbfkljmbmaaoaec",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-chatgpt-mods-2026-01",
+   "source_url": "https://www.akamai.com/blog/security/how-we-discovered-a-campaign-of-16-malicious-extensions-chatgpt",
+   "date": "2026-01-26",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Collapsed message - ChatGPT Mods"
+  },
+  {
+   "identifier": "chromium:llojfncgbabajmdglnkbhmiebiinohek",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-aiframe-2026-02",
+   "source_url": "https://www.akamai.com/blog/security-research/aiframe-fake-ai-assistant-extensions-targeting-260000-chrome-users-via-injected-iframes",
+   "date": "2026-02-12",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "ChatGPT Sidebar"
+  },
+  {
+   "identifier": "chromium:lmiigijnefpkjcenfbinhdpafehaddag",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-chatgpt-mods-2026-01",
+   "source_url": "https://www.akamai.com/blog/security/how-we-discovered-a-campaign-of-16-malicious-extensions-chatgpt",
+   "date": "2026-01-26",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "ChatGPT folder, voice download, prompt manager, free tools - ChatGPT Mods"
+  },
+  {
+   "identifier": "chromium:lodlcpnbppgipaimgbjgniokjcnpiiad",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-aiframe-2026-02",
+   "source_url": "https://www.akamai.com/blog/security-research/aiframe-fake-ai-assistant-extensions-targeting-260000-chrome-users-via-injected-iframes",
+   "date": "2026-02-12",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "AI Message Generator"
+  },
+  {
+   "identifier": "chromium:mmjmcfaejolfbenlplfoihnobnggljij",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-chatgpt-mods-2026-01",
+   "source_url": "https://www.akamai.com/blog/security/how-we-discovered-a-campaign-of-16-malicious-extensions-chatgpt",
+   "date": "2026-01-26",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "ChatGPT prompt optimization - ChatGPT Mods"
+  },
+  {
+   "identifier": "chromium:nhnfaiiobkpbenbbiblmgncgokeknnno",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-chatgpt-mods-2026-01",
+   "source_url": "https://www.akamai.com/blog/security/how-we-discovered-a-campaign-of-16-malicious-extensions-chatgpt",
+   "date": "2026-01-26",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Multi-Profile Management & Switching - ChatGPT Mods"
+  },
+  {
+   "identifier": "chromium:nkgbfengofophpmonladgaldioelckbe",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-aiframe-2026-02",
+   "source_url": "https://www.akamai.com/blog/security-research/aiframe-fake-ai-assistant-extensions-targeting-260000-chrome-users-via-injected-iframes",
+   "date": "2026-02-12",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Chat Bot GPT"
+  },
+  {
+   "identifier": "chromium:nlhpidbjmmffhoogcennoiopekbiglbp",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-aiframe-2026-02",
+   "source_url": "https://www.akamai.com/blog/security-research/aiframe-fake-ai-assistant-extensions-targeting-260000-chrome-users-via-injected-iframes",
+   "date": "2026-02-12",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "AI Assistant"
+  },
+  {
+   "identifier": "chromium:obdobankihdfckkbfnoglefmdgmblcld",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-chatgpt-mods-2026-01",
+   "source_url": "https://www.akamai.com/blog/security/how-we-discovered-a-campaign-of-16-malicious-extensions-chatgpt",
+   "date": "2026-01-26",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "ChatGPT voice download, TTS download - ChatGPT Mods"
+  },
+  {
+   "identifier": "chromium:pfgbcfaiglkcoclichlojeaklcfboieh",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-chatgpt-mods-2026-01",
+   "source_url": "https://www.akamai.com/blog/security/how-we-discovered-a-campaign-of-16-malicious-extensions-chatgpt",
+   "date": "2026-01-26",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "ChatGPT model switch, save advanced model uses - ChatGPT Mods"
+  },
+  {
+   "identifier": "chromium:pgfibniplgcnccdnkhblpmmlfodijppg",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-aiframe-2026-02",
+   "source_url": "https://www.akamai.com/blog/security-research/aiframe-fake-ai-assistant-extensions-targeting-260000-chrome-users-via-injected-iframes",
+   "date": "2026-02-12",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "ChatGBT"
+  },
+  {
+   "identifier": "chromium:phiphcloddhmndjbdedgfbglhpkjcffh",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "layerx-aiframe-2026-02",
+   "source_url": "https://www.akamai.com/blog/security-research/aiframe-fake-ai-assistant-extensions-targeting-260000-chrome-users-via-injected-iframes",
+   "date": "2026-02-12",
+   "expiry": "2027-12-01",
+   "versions": "",
+   "name": "Asking Chat Gpt"
+  }
+ ]
+}

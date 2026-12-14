@@ -1,0 +1,18 @@
+name: Remove my site
+description: Ask for a listed host or extension to come out
+title: "Remove: "
+labels: [remove]
+body:
+  - type: input
+    id: identifier
+    attributes:
+      label: Listed host or extension id
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: Why it should come out
+      description: For example, the domain changed hands, or the report was wrong. Links help.
+    validations:
+      required: true
