@@ -140,8 +140,6 @@ antaiyimin.org CNAME .
 *.antaiyimin.org CNAME .
 anthropic.rsvpconnect-events.com CNAME .
 *.anthropic.rsvpconnect-events.com CNAME .
-antibotv3.com CNAME .
-*.antibotv3.com CNAME .
 antigravity-ide-google.com CNAME .
 *.antigravity-ide-google.com CNAME .
 apexswap.top CNAME .
@@ -154,8 +152,6 @@ apparatustruck.xyz CNAME .
 *.apparatustruck.xyz CNAME .
 apparelplate.space CNAME .
 *.apparelplate.space CNAME .
-apple-support.today CNAME .
-*.apple-support.today CNAME .
 applefilevault.com CNAME .
 *.applefilevault.com CNAME .
 application.workportalsso.com CNAME .
@@ -208,8 +204,6 @@ bigflaredefence.com CNAME .
 *.bigflaredefence.com CNAME .
 bikesdonkey.info CNAME .
 *.bikesdonkey.info CNAME .
-biomimicrydevtech.buzz CNAME .
-*.biomimicrydevtech.buzz CNAME .
 birthdaymagic.xyz CNAME .
 *.birthdaymagic.xyz CNAME .
 blackfridaydeals.online CNAME .
@@ -230,8 +224,6 @@ bravioar.com CNAME .
 *.bravioar.com CNAME .
 breathdoctor.xyz CNAME .
 *.breathdoctor.xyz CNAME .
-brivano.vu CNAME .
-*.brivano.vu CNAME .
 bubbleslip.xyz CNAME .
 *.bubbleslip.xyz CNAME .
 c2slogistics.online CNAME .
@@ -280,8 +272,6 @@ chatgptbuddy.com CNAME .
 *.chatgptbuddy.com CNAME .
 chatgptsidebar.pro CNAME .
 *.chatgptsidebar.pro CNAME .
-chatlgpt.com CNAME .
-*.chatlgpt.com CNAME .
 chatsaigpt.com CNAME .
 *.chatsaigpt.com CNAME .
 checkpasskey.com CNAME .
@@ -312,16 +302,12 @@ claude-desk-code.com CNAME .
 *.claude-desk-code.com CNAME .
 claude-pro.com CNAME .
 *.claude-pro.com CNAME .
-claude-setup.com CNAME .
-*.claude-setup.com CNAME .
 claudefos.com CNAME .
 *.claudefos.com CNAME .
 claudewebinnar.com CNAME .
 *.claudewebinnar.com CNAME .
 claudie.ai CNAME .
 *.claudie.ai CNAME .
-claudverification-id.beer CNAME .
-*.claudverification-id.beer CNAME .
 cli-desktop.com CNAME .
 *.cli-desktop.com CNAME .
 clothcrib.xyz CNAME .
@@ -358,8 +344,6 @@ cocacolacareershub.com CNAME .
 *.cocacolacareershub.com CNAME .
 cocacolainterview.com CNAME .
 *.cocacolainterview.com CNAME .
-code.verification-claude-cdn.beer CNAME .
-*.code.verification-claude-cdn.beer CNAME .
 cold-pyramid.com CNAME .
 *.cold-pyramid.com CNAME .
 confirmation-advanced-reserv203684.com CNAME .
@@ -454,8 +438,6 @@ deepaichats.com CNAME .
 *.deepaichats.com CNAME .
 deepceek.com CNAME .
 *.deepceek.com CNAME .
-deepsek.icu CNAME .
-*.deepsek.icu CNAME .
 deezyj.com CNAME .
 *.deezyj.com CNAME .
 delevent.cc CNAME .
@@ -488,16 +470,10 @@ do.abouys.shop CNAME .
 *.do.abouys.shop CNAME .
 docs.atlascore CNAME .
 *.docs.atlascore CNAME .
-docusigninstalleradmin.help CNAME .
-*.docusigninstalleradmin.help CNAME .
-docusignsinstaller.help CNAME .
-*.docusignsinstaller.help CNAME .
 dolldebt.xyz CNAME .
 *.dolldebt.xyz CNAME .
 doorsoap.cfd CNAME .
 *.doorsoap.cfd CNAME .
-down.app-huorong.cn CNAME .
-*.down.app-huorong.cn CNAME .
 download-version.1-5-8.com CNAME .
 *.download-version.1-5-8.com CNAME .
 download-version.1-8-3.com CNAME .
@@ -548,8 +524,6 @@ enervscler.net CNAME .
 *.enervscler.net CNAME .
 enrollpasskey.com CNAME .
 *.enrollpasskey.com CNAME .
-eorgke09054909j.com CNAME .
-*.eorgke09054909j.com CNAME .
 escapeai.live CNAME .
 *.escapeai.live CNAME .
 etranferts.com CNAME .
@@ -564,8 +538,6 @@ eventmex.com CNAME .
 *.eventmex.com CNAME .
 eventrsvp.app CNAME .
 *.eventrsvp.app CNAME .
-events.ms709.com CNAME .
-*.events.ms709.com CNAME .
 exchangezone.xyz CNAME .
 *.exchangezone.xyz CNAME .
 expansionsalt.info CNAME .
@@ -624,8 +596,6 @@ find.flashysearches.com CNAME .
 *.find.flashysearches.com CNAME .
 fine-byte2.com CNAME .
 *.fine-byte2.com CNAME .
-finger.claudemo.net CNAME .
-*.finger.claudemo.net CNAME .
 fingerbasketball.xyz CNAME .
 *.fingerbasketball.xyz CNAME .
 flavorwood.xyz CNAME .
@@ -682,8 +652,6 @@ gehie246.com CNAME .
 *.gehie246.com CNAME .
 gemchange.com CNAME .
 *.gemchange.com CNAME .
-generator-qrcode.online CNAME .
-*.generator-qrcode.online CNAME .
 get-mactech.com CNAME .
 *.get-mactech.com CNAME .
 get7zip.ru CNAME .
@@ -794,8 +762,6 @@ gurades-homs.com CNAME .
 *.gurades-homs.com CNAME .
 gustrwes-inforcheck.com CNAME .
 *.gustrwes-inforcheck.com CNAME .
-gw-sogou.com.cn CNAME .
-*.gw-sogou.com.cn CNAME .
 hagosuro.lc CNAME .
 *.hagosuro.lc CNAME .
 hailou.ai CNAME .
@@ -892,8 +858,6 @@ intumedia.com CNAME .
 *.intumedia.com CNAME .
 intumedias.com CNAME .
 *.intumedias.com CNAME .
-invitefordinnerparty.vu CNAME .
-*.invitefordinnerparty.vu CNAME .
 ircjunx.com CNAME .
 *.ircjunx.com CNAME .
 ircjunx.net CNAME .
@@ -1012,10 +976,6 @@ makepasskey.com CNAME .
 *.makepasskey.com CNAME .
 mangocloudfile.com CNAME .
 *.mangocloudfile.com CNAME .
-maskingofking.xyz CNAME .
-*.maskingofking.xyz CNAME .
-massgravel.net CNAME .
-*.massgravel.net CNAME .
 matchyjoin.com CNAME .
 *.matchyjoin.com CNAME .
 media2memories.com CNAME .
@@ -1118,8 +1078,6 @@ nxinet.com CNAME .
 *.nxinet.com CNAME .
 nysndigital.com CNAME .
 *.nysndigital.com CNAME .
-ocam-pc.com.cn CNAME .
-*.ocam-pc.com.cn CNAME .
 offcevent-login.com CNAME .
 *.offcevent-login.com CNAME .
 office.com-access-sharepoint.com CNAME .
@@ -1140,8 +1098,6 @@ openai.eventrsvp.app CNAME .
 *.openai.eventrsvp.app CNAME .
 opencnwl.com.cn CNAME .
 *.opencnwl.com.cn CNAME .
-openew.app CNAME .
-*.openew.app CNAME .
 opticaberl.com CNAME .
 *.opticaberl.com CNAME .
 optimismphantasm.shop CNAME .
@@ -1172,8 +1128,6 @@ pallas-records.com CNAME .
 *.pallas-records.com CNAME .
 palwii.com CNAME .
 *.palwii.com CNAME .
-paperlessinvitations.vu CNAME .
-*.paperlessinvitations.vu CNAME .
 partpipe.xyz CNAME .
 *.partpipe.xyz CNAME .
 partyfriends.cfd CNAME .
@@ -1434,8 +1388,6 @@ redeemgiftcard.info CNAME .
 *.redeemgiftcard.info CNAME .
 redelivery-usps.com CNAME .
 *.redelivery-usps.com CNAME .
-regdev-google.com CNAME .
-*.regdev-google.com CNAME .
 register.rsvpconnect-events.com CNAME .
 *.register.rsvpconnect-events.com CNAME .
 registerpasskey.com CNAME .
@@ -1486,8 +1438,6 @@ roofreaction.xyz CNAME .
 *.roofreaction.xyz CNAME .
 rosegrip.xyz CNAME .
 *.rosegrip.xyz CNAME .
-roundcube.cfd CNAME .
-*.roundcube.cfd CNAME .
 routeletters.xyz CNAME .
 *.routeletters.xyz CNAME .
 rqwrujarser.icu CNAME .
@@ -1634,8 +1584,6 @@ staysuites-homebay.com CNAME .
 *.staysuites-homebay.com CNAME .
 steamhouses.cfd CNAME .
 *.steamhouses.cfd CNAME .
-steelseries-cn.com.cn CNAME .
-*.steelseries-cn.com.cn CNAME .
 stopzinc.xyz CNAME .
 *.stopzinc.xyz CNAME .
 storage.ggclicker.com CNAME .
@@ -1894,8 +1842,6 @@ ydgjgdbhoa.shifts.icu CNAME .
 *.ydgjgdbhoa.shifts.icu CNAME .
 yimxg25tiy.com CNAME .
 *.yimxg25tiy.com CNAME .
-yornixa.cfd CNAME .
-*.yornixa.cfd CNAME .
 yzhrope.com CNAME .
 *.yzhrope.com CNAME .
 zakosta.info CNAME .

@@ -68,14 +68,12 @@
 0.0.0.0 antaiyimin.com
 0.0.0.0 antaiyimin.org
 0.0.0.0 anthropic.rsvpconnect-events.com
-0.0.0.0 antibotv3.com
 0.0.0.0 antigravity-ide-google.com
 0.0.0.0 apexswap.top
 0.0.0.0 app-microsoft-edge.com.cn
 0.0.0.0 app.cnn-news.net
 0.0.0.0 apparatustruck.xyz
 0.0.0.0 apparelplate.space
-0.0.0.0 apple-support.today
 0.0.0.0 applefilevault.com
 0.0.0.0 application.workportalsso.com
 0.0.0.0 apricotfilepoint.com
@@ -102,7 +100,6 @@
 0.0.0.0 bellplayground.xyz
 0.0.0.0 bigflaredefence.com
 0.0.0.0 bikesdonkey.info
-0.0.0.0 biomimicrydevtech.buzz
 0.0.0.0 birthdaymagic.xyz
 0.0.0.0 blackfridaydeals.online
 0.0.0.0 blockchainfuturedev.buzz
@@ -113,7 +110,6 @@
 0.0.0.0 branchmorning.xyz
 0.0.0.0 bravioar.com
 0.0.0.0 breathdoctor.xyz
-0.0.0.0 brivano.vu
 0.0.0.0 bubbleslip.xyz
 0.0.0.0 c2slogistics.online
 0.0.0.0 cabbagemeasure.xyz
@@ -138,7 +134,6 @@
 0.0.0.0 chataigpt.pro
 0.0.0.0 chatgptbuddy.com
 0.0.0.0 chatgptsidebar.pro
-0.0.0.0 chatlgpt.com
 0.0.0.0 chatsaigpt.com
 0.0.0.0 checkpasskey.com
 0.0.0.0 cherriestruck.space
@@ -154,11 +149,9 @@
 0.0.0.0 ckaude.ai
 0.0.0.0 claude-desk-code.com
 0.0.0.0 claude-pro.com
-0.0.0.0 claude-setup.com
 0.0.0.0 claudefos.com
 0.0.0.0 claudewebinnar.com
 0.0.0.0 claudie.ai
-0.0.0.0 claudverification-id.beer
 0.0.0.0 cli-desktop.com
 0.0.0.0 clothcrib.xyz
 0.0.0.0 clothcurrent.xyz
@@ -177,7 +170,6 @@
 0.0.0.0 cocacola-company.interviewscompany.com
 0.0.0.0 cocacolacareershub.com
 0.0.0.0 cocacolainterview.com
-0.0.0.0 code.verification-claude-cdn.beer
 0.0.0.0 cold-pyramid.com
 0.0.0.0 confirmation-advanced-reserv203684.com
 0.0.0.0 connect.ssoeventportal.com
@@ -225,7 +217,6 @@
 0.0.0.0 decisionreaction.xyz
 0.0.0.0 deepaichats.com
 0.0.0.0 deepceek.com
-0.0.0.0 deepsek.icu
 0.0.0.0 deezyj.com
 0.0.0.0 delevent.cc
 0.0.0.0 deltapredict.net
@@ -242,11 +233,8 @@
 0.0.0.0 distributiontheory.cfd
 0.0.0.0 do.abouys.shop
 0.0.0.0 docs.atlascore
-0.0.0.0 docusigninstalleradmin.help
-0.0.0.0 docusignsinstaller.help
 0.0.0.0 dolldebt.xyz
 0.0.0.0 doorsoap.cfd
-0.0.0.0 down.app-huorong.cn
 0.0.0.0 download-version.1-5-8.com
 0.0.0.0 download-version.1-8-3.com
 0.0.0.0 download-version.1-9-18.com
@@ -272,7 +260,6 @@
 0.0.0.0 enervscler.com
 0.0.0.0 enervscler.net
 0.0.0.0 enrollpasskey.com
-0.0.0.0 eorgke09054909j.com
 0.0.0.0 escapeai.live
 0.0.0.0 etranferts.com
 0.0.0.0 event-pick.com
@@ -280,7 +267,6 @@
 0.0.0.0 event.us968web-zoom.us
 0.0.0.0 eventmex.com
 0.0.0.0 eventrsvp.app
-0.0.0.0 events.ms709.com
 0.0.0.0 exchangezone.xyz
 0.0.0.0 expansionsalt.info
 0.0.0.0 experts-interview.com
@@ -310,7 +296,6 @@
 0.0.0.0 financeline.com-access-sharepoint.com
 0.0.0.0 find.flashysearches.com
 0.0.0.0 fine-byte2.com
-0.0.0.0 finger.claudemo.net
 0.0.0.0 fingerbasketball.xyz
 0.0.0.0 flavorwood.xyz
 0.0.0.0 fleshfrog.xyz
@@ -339,7 +324,6 @@
 0.0.0.0 geeseairport.xyz
 0.0.0.0 gehie246.com
 0.0.0.0 gemchange.com
-0.0.0.0 generator-qrcode.online
 0.0.0.0 get-mactech.com
 0.0.0.0 get7zip.ru
 0.0.0.0 getaf.ru
@@ -395,7 +379,6 @@
 0.0.0.0 gunbear.xyz
 0.0.0.0 gurades-homs.com
 0.0.0.0 gustrwes-inforcheck.com
-0.0.0.0 gw-sogou.com.cn
 0.0.0.0 hagosuro.lc
 0.0.0.0 hailou.ai
 0.0.0.0 hairreward.xyz
@@ -444,7 +427,6 @@
 0.0.0.0 interview-expert-portal.com
 0.0.0.0 intumedia.com
 0.0.0.0 intumedias.com
-0.0.0.0 invitefordinnerparty.vu
 0.0.0.0 ircjunx.com
 0.0.0.0 ircjunx.net
 0.0.0.0 itencrypted.co
@@ -504,8 +486,6 @@
 0.0.0.0 mailgoogle.net
 0.0.0.0 makepasskey.com
 0.0.0.0 mangocloudfile.com
-0.0.0.0 maskingofking.xyz
-0.0.0.0 massgravel.net
 0.0.0.0 matchyjoin.com
 0.0.0.0 media2memories.com
 0.0.0.0 memorycompany.xyz
@@ -557,7 +537,6 @@
 0.0.0.0 nvidia.feedback-study.com
 0.0.0.0 nxinet.com
 0.0.0.0 nysndigital.com
-0.0.0.0 ocam-pc.com.cn
 0.0.0.0 offcevent-login.com
 0.0.0.0 office.com-access-sharepoint.com
 0.0.0.0 officegocrqb.com
@@ -568,7 +547,6 @@
 0.0.0.0 onlineblackfridayshoppingdeals.com
 0.0.0.0 openai.eventrsvp.app
 0.0.0.0 opencnwl.com.cn
-0.0.0.0 openew.app
 0.0.0.0 opticaberl.com
 0.0.0.0 optimismphantasm.shop
 0.0.0.0 oraculus.bet
@@ -584,7 +562,6 @@
 0.0.0.0 pallas-records.biz
 0.0.0.0 pallas-records.com
 0.0.0.0 palwii.com
-0.0.0.0 paperlessinvitations.vu
 0.0.0.0 partpipe.xyz
 0.0.0.0 partyfriends.cfd
 0.0.0.0 passengerbrake.space
@@ -715,7 +692,6 @@
 0.0.0.0 recordhistory.xyz
 0.0.0.0 redeemgiftcard.info
 0.0.0.0 redelivery-usps.com
-0.0.0.0 regdev-google.com
 0.0.0.0 register.rsvpconnect-events.com
 0.0.0.0 registerpasskey.com
 0.0.0.0 regorganize.ru
@@ -741,7 +717,6 @@
 0.0.0.0 roofbattle.xyz
 0.0.0.0 roofreaction.xyz
 0.0.0.0 rosegrip.xyz
-0.0.0.0 roundcube.cfd
 0.0.0.0 routeletters.xyz
 0.0.0.0 rqwrujarser.icu
 0.0.0.0 rsvpconnect-events.com
@@ -815,7 +790,6 @@
 0.0.0.0 statementtouch.xyz
 0.0.0.0 staysuites-homebay.com
 0.0.0.0 steamhouses.cfd
-0.0.0.0 steelseries-cn.com.cn
 0.0.0.0 stopzinc.xyz
 0.0.0.0 storage.ggclicker.com
 0.0.0.0 stremiotv.online
@@ -945,7 +919,6 @@
 0.0.0.0 yardvalue.cfd
 0.0.0.0 ydgjgdbhoa.shifts.icu
 0.0.0.0 yimxg25tiy.com
-0.0.0.0 yornixa.cfd
 0.0.0.0 yzhrope.com
 0.0.0.0 zakosta.info
 0.0.0.0 zarama.xyz

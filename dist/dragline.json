@@ -1107,15 +1107,6 @@
    "expiry": "2027-04-24"
   },
   {
-   "identifier": "antibotv3.com",
-   "kind": "host",
-   "category": "fake-update",
-   "source_id": "malwarebytes-clickfix-verification-2026-07",
-   "source_url": "https://www.malwarebytes.com/blog/threat-intel/2026/07/fake-google-and-cloudflare-verification-pages-spread-multiple-malware-families",
-   "date": "2026-07-02",
-   "expiry": "2026-12-29"
-  },
-  {
    "identifier": "antigravity-ide-google.com",
    "kind": "host",
    "category": "fake-download",
@@ -1168,15 +1159,6 @@
    "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
    "date": "2026-09-09",
    "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "apple-support.today",
-   "kind": "host",
-   "category": "scam",
-   "source_id": "checkpoint-brand-phishing-q3-2026-10",
-   "source_url": "https://blog.checkpoint.com/security/inside-the-q3-2026-brand-phishing-report-microsoft-now-accounts-for-one-in-three-brand-impersonation/",
-   "date": "2026-10-16",
-   "expiry": "2027-04-14"
   },
   {
    "identifier": "applefilevault.com",
@@ -1413,15 +1395,6 @@
    "expiry": "2027-02-26"
   },
   {
-   "identifier": "biomimicrydevtech.buzz",
-   "kind": "host",
-   "category": "fake-update",
-   "source_id": "island-typoprompting-2026-11",
-   "source_url": "https://www.island.io/blog/typoprompting-from-ai-typos-to-malware",
-   "date": "2026-11-12",
-   "expiry": "2027-05-11"
-  },
-  {
    "identifier": "birthdaymagic.xyz",
    "kind": "host",
    "category": "fake-download",
@@ -1510,15 +1483,6 @@
    "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
    "date": "2026-09-09",
    "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "brivano.vu",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "infoblox-gate-kit-2026-12",
-   "source_url": "https://www.infoblox.com/blog/threat-intelligence/2026/12/one-gate-many-payloads-a-dual-use-kit-for-phishing-and-remote-access",
-   "date": "2026-12-01",
-   "expiry": "2027-05-30"
   },
   {
    "identifier": "bubbleslip.xyz",
@@ -1737,15 +1701,6 @@
    "expiry": "2027-02-15"
   },
   {
-   "identifier": "chatlgpt.com",
-   "kind": "host",
-   "category": "typosquat",
-   "source_id": "island-typoprompting-2026-11",
-   "source_url": "https://www.island.io/blog/typoprompting-from-ai-typos-to-malware",
-   "date": "2026-11-12",
-   "expiry": "2027-05-01"
-  },
-  {
    "identifier": "chatsaigpt.com",
    "kind": "host",
    "category": "scam",
@@ -1881,15 +1836,6 @@
    "expiry": "2027-02-15"
   },
   {
-   "identifier": "claude-setup.com",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "sophos-fake-ai-2026-08",
-   "source_url": "https://www.sophos.com/en-us/blog/fake-ai-real-malware-attackers-impersonating-ai-brands",
-   "date": "2026-08-19",
-   "expiry": "2027-02-15"
-  },
-  {
    "identifier": "claudefos.com",
    "kind": "host",
    "category": "fake-update",
@@ -1915,15 +1861,6 @@
    "source_url": "https://www.island.io/blog/typoprompting-from-ai-typos-to-malware",
    "date": "2026-11-12",
    "expiry": "2027-05-01"
-  },
-  {
-   "identifier": "claudverification-id.beer",
-   "kind": "host",
-   "category": "fake-update",
-   "source_id": "sophos-fake-ai-2026-08",
-   "source_url": "https://www.sophos.com/en-us/blog/fake-ai-real-malware-attackers-impersonating-ai-brands",
-   "date": "2026-08-19",
-   "expiry": "2027-02-15"
   },
   {
    "identifier": "cli-desktop.com",
@@ -2086,15 +2023,6 @@
    "source_url": "https://pushsecurity.com/blog/goodguys-phishing-campaign-teardown",
    "date": "2026-11-20",
    "expiry": "2027-05-09"
-  },
-  {
-   "identifier": "code.verification-claude-cdn.beer",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "sophos-fake-ai-2026-08",
-   "source_url": "https://www.sophos.com/en-us/blog/fake-ai-real-malware-attackers-impersonating-ai-brands",
-   "date": "2026-08-19",
-   "expiry": "2027-02-15"
   },
   {
    "identifier": "cold-pyramid.com",
@@ -2520,15 +2448,6 @@
    "expiry": "2027-05-01"
   },
   {
-   "identifier": "deepsek.icu",
-   "kind": "host",
-   "category": "typosquat",
-   "source_id": "island-typoprompting-2026-11",
-   "source_url": "https://www.island.io/blog/typoprompting-from-ai-typos-to-malware",
-   "date": "2026-11-12",
-   "expiry": "2027-05-01"
-  },
-  {
    "identifier": "deezyj.com",
    "kind": "host",
    "category": "fake-download",
@@ -2673,24 +2592,6 @@
    "expiry": "2027-04-17"
   },
   {
-   "identifier": "docusigninstalleradmin.help",
-   "kind": "host",
-   "category": "fake-update",
-   "source_id": "checkpoint-brand-phishing-q3-2026-10",
-   "source_url": "https://blog.checkpoint.com/security/inside-the-q3-2026-brand-phishing-report-microsoft-now-accounts-for-one-in-three-brand-impersonation/",
-   "date": "2026-10-16",
-   "expiry": "2027-04-14"
-  },
-  {
-   "identifier": "docusignsinstaller.help",
-   "kind": "host",
-   "category": "fake-update",
-   "source_id": "checkpoint-brand-phishing-q3-2026-10",
-   "source_url": "https://blog.checkpoint.com/security/inside-the-q3-2026-brand-phishing-report-microsoft-now-accounts-for-one-in-three-brand-impersonation/",
-   "date": "2026-10-16",
-   "expiry": "2027-04-14"
-  },
-  {
    "identifier": "dolldebt.xyz",
    "kind": "host",
    "category": "fake-download",
@@ -2707,15 +2608,6 @@
    "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
    "date": "2026-09-09",
    "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "down.app-huorong.cn",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "domaintools-silverfox-part5-2026-08",
-   "source_url": "https://dti.domaintools.com/research/chinese-malware-delivery-domains-part-v",
-   "date": "2026-08-19",
-   "expiry": "2027-02-15"
   },
   {
    "identifier": "download-version.1-5-8.com",
@@ -2943,15 +2835,6 @@
    "expiry": "2027-01-23"
   },
   {
-   "identifier": "eorgke09054909j.com",
-   "kind": "host",
-   "category": "fake-update",
-   "source_id": "malwarebytes-clickfix-verification-2026-07",
-   "source_url": "https://www.malwarebytes.com/blog/threat-intel/2026/07/fake-google-and-cloudflare-verification-pages-spread-multiple-malware-families",
-   "date": "2026-07-02",
-   "expiry": "2026-12-29"
-  },
-  {
    "identifier": "escapeai.live",
    "kind": "host",
    "category": "fake-update",
@@ -3013,15 +2896,6 @@
    "source_url": "https://pushsecurity.com/blog/ai-themed-fake-event-campaign-analysis",
    "date": "2026-11-05",
    "expiry": "2027-04-24"
-  },
-  {
-   "identifier": "events.ms709.com",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "sophos-fake-ai-2026-08",
-   "source_url": "https://www.sophos.com/en-us/blog/fake-ai-real-malware-attackers-impersonating-ai-brands",
-   "date": "2026-08-19",
-   "expiry": "2027-02-15"
   },
   {
    "identifier": "exchangezone.xyz",
@@ -3285,15 +3159,6 @@
    "expiry": "2027-03-28"
   },
   {
-   "identifier": "finger.claudemo.net",
-   "kind": "host",
-   "category": "scam",
-   "source_id": "sophos-fake-ai-2026-08",
-   "source_url": "https://www.sophos.com/en-us/blog/fake-ai-real-malware-attackers-impersonating-ai-brands",
-   "date": "2026-08-19",
-   "expiry": "2027-02-15"
-  },
-  {
    "identifier": "fingerbasketball.xyz",
    "kind": "host",
    "category": "fake-download",
@@ -3544,15 +3409,6 @@
    "source_url": "https://www.recordedfuture.com/research/prediction-markets-traffer-teams",
    "date": "2026-10-29",
    "expiry": "2027-04-17"
-  },
-  {
-   "identifier": "generator-qrcode.online",
-   "kind": "host",
-   "category": "fake-update",
-   "source_id": "malwarebytes-clickfix-verification-2026-07",
-   "source_url": "https://www.malwarebytes.com/blog/threat-intel/2026/07/fake-google-and-cloudflare-verification-pages-spread-multiple-malware-families",
-   "date": "2026-07-02",
-   "expiry": "2026-12-29"
   },
   {
    "identifier": "get-mactech.com",
@@ -4050,15 +3906,6 @@
    "expiry": "2027-04-25"
   },
   {
-   "identifier": "gw-sogou.com.cn",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "microsoft-counterfeit-installers-2026-09",
-   "source_url": "https://www.microsoft.com/en-us/security/blog/2026/09/01/counterfeit-installers-system-compromise-tracking-deceptive-software-download-campaign/",
-   "date": "2026-09-01",
-   "expiry": "2027-02-28"
-  },
-  {
    "identifier": "hagosuro.lc",
    "kind": "host",
    "category": "fake-update",
@@ -4489,15 +4336,6 @@
    "source_url": "https://www.group-ib.com/blog/madape/",
    "date": "2026-11-25",
    "expiry": "2027-05-14"
-  },
-  {
-   "identifier": "invitefordinnerparty.vu",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "infoblox-gate-kit-2026-12",
-   "source_url": "https://www.infoblox.com/blog/threat-intelligence/2026/12/one-gate-many-payloads-a-dual-use-kit-for-phishing-and-remote-access",
-   "date": "2026-12-01",
-   "expiry": "2027-05-30"
   },
   {
    "identifier": "ircjunx.com",
@@ -5031,24 +4869,6 @@
    "expiry": "2027-01-22"
   },
   {
-   "identifier": "maskingofking.xyz",
-   "kind": "host",
-   "category": "fake-update",
-   "source_id": "malwarebytes-clickfix-verification-2026-07",
-   "source_url": "https://www.malwarebytes.com/blog/threat-intel/2026/07/fake-google-and-cloudflare-verification-pages-spread-multiple-malware-families",
-   "date": "2026-07-02",
-   "expiry": "2026-12-29"
-  },
-  {
-   "identifier": "massgravel.net",
-   "kind": "host",
-   "category": "typosquat",
-   "source_id": "zscaler-armorsteal-2026-10",
-   "source_url": "https://www.zscaler.com/blogs/security-research/seo-poisoning-campaign-delivers-new-armorsteal-malware",
-   "date": "2026-10-22",
-   "expiry": "2027-04-20"
-  },
-  {
    "identifier": "matchyjoin.com",
    "kind": "host",
    "category": "phishing",
@@ -5508,15 +5328,6 @@
    "expiry": "2027-05-14"
   },
   {
-   "identifier": "ocam-pc.com.cn",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "microsoft-counterfeit-installers-2026-09",
-   "source_url": "https://www.microsoft.com/en-us/security/blog/2026/09/01/counterfeit-installers-system-compromise-tracking-deceptive-software-download-campaign/",
-   "date": "2026-09-01",
-   "expiry": "2027-02-28"
-  },
-  {
    "identifier": "offcevent-login.com",
    "kind": "host",
    "category": "phishing",
@@ -5603,15 +5414,6 @@
    "category": "fake-download",
    "source_id": "domaintools-silverfox-part5-2026-08",
    "source_url": "https://dti.domaintools.com/research/chinese-malware-delivery-domains-part-v",
-   "date": "2026-08-19",
-   "expiry": "2027-02-15"
-  },
-  {
-   "identifier": "openew.app",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "sophos-fake-ai-2026-08",
-   "source_url": "https://www.sophos.com/en-us/blog/fake-ai-real-malware-attackers-impersonating-ai-brands",
    "date": "2026-08-19",
    "expiry": "2027-02-15"
   },
@@ -5749,15 +5551,6 @@
    "source_url": "https://www.group-ib.com/blog/madape/",
    "date": "2026-11-25",
    "expiry": "2027-05-14"
-  },
-  {
-   "identifier": "paperlessinvitations.vu",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "infoblox-gate-kit-2026-12",
-   "source_url": "https://www.infoblox.com/blog/threat-intelligence/2026/12/one-gate-many-payloads-a-dual-use-kit-for-phishing-and-remote-access",
-   "date": "2026-12-01",
-   "expiry": "2027-05-30"
   },
   {
    "identifier": "partpipe.xyz",
@@ -6930,15 +6723,6 @@
    "expiry": "2027-05-13"
   },
   {
-   "identifier": "regdev-google.com",
-   "kind": "host",
-   "category": "fake-update",
-   "source_id": "malwarebytes-clickfix-verification-2026-07",
-   "source_url": "https://www.malwarebytes.com/blog/threat-intel/2026/07/fake-google-and-cloudflare-verification-pages-spread-multiple-malware-families",
-   "date": "2026-07-02",
-   "expiry": "2026-12-29"
-  },
-  {
    "identifier": "register.rsvpconnect-events.com",
    "kind": "host",
    "category": "phishing",
@@ -7162,15 +6946,6 @@
    "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
    "date": "2026-09-09",
    "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "roundcube.cfd",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "infoblox-gate-kit-2026-12",
-   "source_url": "https://www.infoblox.com/blog/threat-intelligence/2026/12/one-gate-many-payloads-a-dual-use-kit-for-phishing-and-remote-access",
-   "date": "2026-12-01",
-   "expiry": "2027-05-30"
   },
   {
    "identifier": "routeletters.xyz",
@@ -7828,15 +7603,6 @@
    "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
    "date": "2026-09-09",
    "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "steelseries-cn.com.cn",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "microsoft-counterfeit-installers-2026-09",
-   "source_url": "https://www.microsoft.com/en-us/security/blog/2026/09/01/counterfeit-installers-system-compromise-tracking-deceptive-software-download-campaign/",
-   "date": "2026-09-01",
-   "expiry": "2027-02-28"
   },
   {
    "identifier": "stopzinc.xyz",
@@ -8998,15 +8764,6 @@
    "source_url": "https://www.microsoft.com/en-us/security/blog/2026/09/01/counterfeit-installers-system-compromise-tracking-deceptive-software-download-campaign/",
    "date": "2026-09-01",
    "expiry": "2027-02-28"
-  },
-  {
-   "identifier": "yornixa.cfd",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "infoblox-gate-kit-2026-12",
-   "source_url": "https://www.infoblox.com/blog/threat-intelligence/2026/12/one-gate-many-payloads-a-dual-use-kit-for-phishing-and-remote-access",
-   "date": "2026-12-01",
-   "expiry": "2027-05-30"
   },
   {
    "identifier": "yzhrope.com",
