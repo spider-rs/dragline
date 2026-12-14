@@ -1,5 +1,7 @@
 # Dragline
 
+[![check](https://github.com/spider-rs/dragline/actions/workflows/check.yml/badge.svg)](https://github.com/spider-rs/dragline/actions/workflows/check.yml)
+
 A public list of lookalike scam sites and bad browser extensions. Every row cites a dated public report.
 
 Use it in any blocker. The data is CC0, so no permission or credit is needed.
@@ -12,10 +14,23 @@ Check one site or extension at https://spider-rs.github.io/dragline/. The check 
 | `dist/domains.txt` | AdGuard Home, Technitium, NextDNS and anything that takes one host per line |
 | `dist/adblock.txt` | uBlock Origin, AdGuard |
 | `dist/rpz.txt` | BIND, Unbound, PowerDNS |
-| `dist/extensions.txt` | Browser policy blocklists |
+| `dist/chrome-ExtensionInstallBlocklist.json` | Chrome, Edge and Brave policy |
+| `dist/extensions.txt` | Every extension id, Chromium and Firefox |
 | `dist/dragline.json` | Every row with its source, date and expiry |
 
 Subscribe with `https://spider-rs.github.io/dragline/<file>`, for example `https://spider-rs.github.io/dragline/hosts.txt`. The lists rebuild on every change and once a day. Changes are in [CHANGELOG.md](CHANGELOG.md).
+
+uBlock Origin or AdGuard in one click: [subscribe](https://subscribe.adblockplus.org/?location=https%3A%2F%2Fspider-rs.github.io%2Fdragline%2Fadblock.txt&title=Dragline).
+
+## Block the extensions in Chrome, Edge or Brave
+
+Set the `ExtensionInstallBlocklist` policy to the ids in `chrome-ExtensionInstallBlocklist.json`. The browser disables a listed extension that is already installed.
+
+- Linux: put `{"ExtensionInstallBlocklist": [ ...ids ]}` in `/etc/opt/chrome/policies/managed/dragline.json`. Brave reads `/etc/brave/policies/managed/`.
+- Windows: one string value per id under `HKLM\SOFTWARE\Policies\Google\Chrome\ExtensionInstallBlocklist`, named `1`, `2` and so on. Edge uses `Microsoft\Edge`, Brave uses `BraveSoftware\Brave`.
+- macOS: an array under `ExtensionInstallBlocklist` in a `com.google.Chrome` or `com.brave.Browser` configuration profile.
+
+Check the result at `chrome://policy`.
 
 ## What gets in
 
@@ -44,4 +59,4 @@ Both use only the Python standard library and make no network calls.
 
 ## License
 
-Data in `data/` and `dist/`: CC0-1.0. Tools: MIT.
+Data in `data/` and `dist/`: CC0-1.0 ([LICENSE](LICENSE)). Tools in `tools/`: MIT ([tools/LICENSE](tools/LICENSE)).

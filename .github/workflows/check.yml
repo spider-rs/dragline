@@ -28,3 +28,4 @@ jobs:
           git add dist
           git diff --cached --quiet || git commit -m "dist: rebuild"
           git push
+          for f in dist/*; do curl -fsS -o /dev/null "https://purge.jsdelivr.net/gh/spider-rs/dragline@main/$f" || true; done

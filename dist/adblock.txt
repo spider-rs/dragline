@@ -1,5 +1,10 @@
 ! Title: Dragline
-! Dragline: https://github.com/spider-rs/dragline (CC0-1.0). Every row is cited; see dragline.json.
+! Description: Lookalike scam sites. Every row cites a dated public report.
+! Homepage: https://github.com/spider-rs/dragline
+! License: CC0-1.0
+! Expires: 1 day
+! Version: 2026-12-07
+! Entries: 25
 ||caude.ai^
 ||chatlgpt.com^
 ||ckaude.ai^

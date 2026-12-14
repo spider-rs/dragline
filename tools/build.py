@@ -41,7 +41,19 @@ def main():
 
     write("hosts.txt", "# %s\n" % HEADER + "".join("0.0.0.0 %s\n" % h for h in names))
     write("domains.txt", "# %s\n" % HEADER + "".join("%s\n" % h for h in names))
-    write("adblock.txt", "! Title: Dragline\n! %s\n" % HEADER + "".join("||%s^\n" % h for h in names))
+    version = max([r["date"] for r in hosts + exts] + [s["read"] for s in sources.values()])
+    abp = [
+        "! Title: Dragline",
+        "! Description: Lookalike scam sites. Every row cites a dated public report.",
+        "! Homepage: https://github.com/spider-rs/dragline",
+        "! License: CC0-1.0",
+        "! Expires: 1 day",
+        "! Version: %s" % version,
+        "! Entries: %d" % len(names),
+    ]
+    write("adblock.txt", "\n".join(abp) + "\n" + "".join("||%s^\n" % h for h in names))
+    chrome = [r["identifier"].split(":", 1)[1] for r in exts if r["identifier"].startswith("chromium:")]
+    write("chrome-ExtensionInstallBlocklist.json", json.dumps(chrome, indent=1) + "\n")
     rpz = ["$TTL 300", "@ SOA localhost. root.localhost. 1 3600 600 86400 300", "  NS localhost.", "; %s" % HEADER]
     rpz += ["%s CNAME .\n*.%s CNAME ." % (h, h) for h in names]
     write("rpz.txt", "\n".join(rpz) + "\n")
