@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dragline: is this site on the list?</title>
+<meta name="description" content="Check a site or browser extension against Dragline, a public, cited list of lookalike scam sites and bad extensions. The check runs in your browser.">
+<style>
+  :root { --bg:#0d0f12; --fg:#e8e6e1; --dim:#8b8a86; --line:#23262b; --hit:#e5735b; --ok:#7fb89a; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 ui-sans-serif, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width:640px; margin:0 auto; padding:18vh 24px 64px; }
+  .thread { width:1px; height:72px; background:linear-gradient(var(--bg), var(--fg)); margin:0 0 28px 2px; }
+  h1 { font:500 40px/1.1 ui-serif, Georgia, serif; letter-spacing:-.01em; margin:0 0 10px; }
+  p.sub { color:var(--dim); margin:0 0 36px; }
+  form { display:flex; border-bottom:1px solid var(--line); }
+  input { flex:1; background:none; border:0; color:var(--fg); font:inherit; font-size:20px; padding:12px 0; outline:none; }
+  input::placeholder { color:#4a4c50; }
+  button { background:none; border:0; color:var(--dim); font:inherit; cursor:pointer; padding:0 0 0 16px; }
+  button:hover { color:var(--fg); }
+  #out { min-height:96px; padding-top:22px; }
+  .hit { color:var(--hit); } .ok { color:var(--ok); }
+  .row { color:var(--dim); font-size:14px; margin-top:6px; }
+  .row a { color:var(--dim); }
+  footer { color:var(--dim); font-size:14px; border-top:1px solid var(--line); padding-top:20px; margin-top:48px; }
+  footer a { color:var(--fg); text-decoration:none; margin-right:18px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="thread" aria-hidden="true"></div>
+  <h1>Dragline</h1>
+  <p class="sub">Lookalike scam sites and bad browser extensions, each one cited.</p>
+  <form id="f">
+    <input id="q" autocomplete="off" spellcheck="false" placeholder="example.com or an extension id" aria-label="Site or extension id">
+    <button>Check</button>
+  </form>
+  <div id="out" aria-live="polite"></div>
+  <footer>
+    <span id="count"></span><br><br>
+    <a href="https://github.com/spider-rs/dragline">Source</a>
+    <a href="https://github.com/spider-rs/dragline/issues/new?template=report.yml">Report a site</a>
+    <a href="https://github.com/spider-rs/dragline/issues/new?template=remove.yml">Remove my site</a>
+    <a href="https://github.com/spider-rs/dragline/blob/main/POLICY.md">Policy</a>
+    <br><br>The check runs in your browser. Nothing you type is sent anywhere. Maintained by Spider.
+  </footer>
+</main>
+<script>
+let rows = null, sources = {};
+const out = document.getElementById('out');
+fetch('dragline.json').then(r => r.json()).then(d => {
+  rows = new Map();
+  for (const s of d.sources) sources[s.source_id] = s;
+  for (const r of d.hosts.concat(d.extensions)) rows.set(r.identifier, r);
+  document.getElementById('count').textContent = d.hosts.length + ' sites and ' + d.extensions.length + ' extensions listed.';
+});
+function norm(v) {
+  v = v.trim().toLowerCase();
+  if (/^[a-p]{32}$/.test(v)) return ['chromium:' + v];
+  if (v.startsWith('chromium:') || v.startsWith('firefox:')) return [v];
+  v = v.replace(/^[a-z]+:\/\//, '').split(/[\/?#:]/)[0].replace(/\.$/, '');
+  const parts = v.split('.'), keys = [];
+  for (let i = 0; i < parts.length - 1; i++) keys.push(parts.slice(i).join('.'));
+  return keys;
+}
+function esc(s) { return String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
+document.getElementById('f').addEventListener('submit', e => {
+  e.preventDefault();
+  const v = document.getElementById('q').value;
+  if (!v.trim() || !rows) return;
+  const hit = norm(v).map(k => rows.get(k)).find(Boolean);
+  if (!hit) { out.innerHTML = '<div class="ok">Not on the list.</div><div class="row">Not being listed does not make a site safe. It means no cited report has named it here yet.</div>'; return; }
+  const s = sources[hit.source_id] || {};
+  out.innerHTML = '<div class="hit">' + esc(hit.identifier) + ' is listed as ' + esc(hit.category) + '.</div>' +
+    '<div class="row">Source: <a href="' + esc(hit.source_url) + '" rel="noopener">' + esc(s.publisher || hit.source_id) + '</a>, ' + esc(hit.date) + '. Listed until ' + esc(hit.expiry) + '.</div>';
+});
+</script>
+</body>
+</html>

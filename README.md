@@ -4,6 +4,8 @@ A public list of lookalike scam sites and bad browser extensions. Every row cite
 
 Use it in any blocker. The data is CC0, so no permission or credit is needed.
 
+Check one site or extension at https://spider-rs.github.io/dragline/. The check runs in your browser and sends nothing.
+
 | File | For |
 |---|---|
 | `dist/hosts.txt` | Pi-hole, hosts files |
@@ -13,7 +15,7 @@ Use it in any blocker. The data is CC0, so no permission or credit is needed.
 | `dist/extensions.txt` | Browser policy blocklists |
 | `dist/dragline.json` | Every row with its source, date and expiry |
 
-Raw links follow `https://raw.githubusercontent.com/spider-rs/dragline/main/dist/<file>`.
+Subscribe with `https://spider-rs.github.io/dragline/<file>`, for example `https://spider-rs.github.io/dragline/hosts.txt`. The lists rebuild on every change and once a day. Changes are in [CHANGELOG.md](CHANGELOG.md).
 
 ## What gets in
 
