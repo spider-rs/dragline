@@ -19,7 +19,16 @@ We do not import rows from lists whose terms forbid commercial use or redistribu
 
 ## Removal
 
-Anyone can ask to remove a row with the **Remove my site** issue form. A curator answers within 24 hours where possible and within 72 hours at most. If the source no longer supports the row, or the owner shows the host changed hands, the row comes out. Each removal is noted in the changelog.
+Anyone can ask to remove a row with the **Remove my site** issue form. If the source no longer supports the row, or the owner shows the host changed hands, the row comes out. Each removal is noted in the changelog.
+
+A backup curator, the program `tools/curate.py`, makes sure every request is answered on time:
+
+- It replies at once with the row, its source and the date it leaves the list.
+- It removes the row right away if the name is no longer registered, or if the row would expire within 14 days anyway.
+- If no person has answered after 48 hours, it decides: the row stays until its end date, because a dated public report names it, and the request stays open for a person.
+- A maintainer can reply `/remove` or `/keep`, and it carries that out.
+
+The program only ever removes rows. It never adds one.
 
 ## Conflicts of interest
 
