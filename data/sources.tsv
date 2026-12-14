@@ -20,3 +20,15 @@ layerx-40-phishing-ext-2025-05	https://www.akamai.com/blog/security/2025/may/lay
 secureannex-cyberhaven-2024-12	https://secureannex.com/blog/cyberhaven-extension-compromise/	Secure Annex	2024-12-26	2026-12-14	public report, facts cited with a link
 socket-wallet-drainer-2026-08	https://socket.dev/blog/chrome-edge-extension-wallet-drainer	Socket	2026-08-27	2026-12-14	public report, facts cited with a link
 socket-cloudapi-108-2026-04	https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2	Socket	2026-04-13	2026-12-14	public report, facts cited with a link
+socket-crypto-traders-2026-09	https://socket.dev/blog/chrome-firefox-crypto-data-theft	Socket	2026-09-09	2026-12-14	public report, facts cited with a link
+spinai-reddirection-2025-07	https://spin.ai/blog/how-spinai-researchers-uncovered-142-million-more-victims-in-the-reddirection-browser-extension-attack-campaign/	Spin.AI	2025-07-25	2026-12-14	public report, facts cited with a link
+koi-shadypanda-2025-12	https://web.archive.org/web/20260102161232/https://www.koi.ai/blog/4-million-browsers-infected-inside-shadypanda-7-year-malware-campaign	Koi Security (now Palo Alto Networks)	2025-12-01	2026-12-14	public report, facts cited with a link
+koi-darkspectre-2025-12	https://web.archive.org/web/20260101202600/https://www.koi.ai/blog/darkspectre-unmasking-the-threat-actor-behind-7-8-million-infected-browsers	Koi Security (now Palo Alto Networks)	2025-12-30	2026-12-14	public report, facts cited with a link
+annex-promise-bomb-2026-02	https://annex.security/blog/promise-bomb	Annex (Secure Annex, now Socket)	2026-02-23	2026-12-14	public report, facts cited with a link
+annex-unknow-spyware-2025-04	https://annex.security/blog/searching-for-something-unknow	Annex (Secure Annex, now Socket)	2025-04-10	2026-12-14	public report, facts cited with a link
+annex-sclpfybn-2025-01	https://annex.security/blog/sclpfybn-moneitization-scheme	Annex (Secure Annex, now Socket)	2025-01-03	2026-12-14	public report, facts cited with a link
+sekoia-chrome-supply-chain-2025-01	https://www.sekoia.com/blog/targeted-supply-chain-attack-against-chrome-browser-extensions	Sekoia	2025-01-22	2026-12-14	public report, facts cited with a link
+unit42-falcon-c2-2026-11	https://unit42.paloaltonetworks.com/falcon-c2-browser-compromise/	Palo Alto Networks Unit 42	2026-11-11	2026-12-14	public report, facts cited with a link
+socket-firefox-wallet-theft-2026-08	https://socket.dev/blog/firefox-crypto-wallet-theft	Socket	2026-08-19	2026-12-14	public report, facts cited with a link
+socket-firefox-wallet-stealers-2026-10	https://socket.dev/blog/firefox-crypto-wallet-stealers	Socket	2026-10-07	2026-12-14	public report, facts cited with a link
+socket-searchjacked-2026-10	https://socket.dev/blog/searchjacked	Socket	2026-10-29	2026-12-14	public report, facts cited with a link
