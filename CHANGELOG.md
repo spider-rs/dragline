@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-14, fourth update
+
+- 815 new hosts from 27 reports by Palo Alto Unit 42, Group-IB, Recorded Future, Google Threat Intelligence, Push Security, Guardio, Fortinet, Netcraft, Proofpoint, Microsoft, Okta, Malwarebytes, Silent Push, ESET and Cisco Talos.
+- Left out: command-and-control servers, compromised legitimate sites, hosting platforms, URL shorteners, and 41 rows whose 170-day window had already closed.
+
 ## 2026-12-14, third update
 
 - 431 new extension ids, Firefox included, from Koi Security (ShadyPanda, DarkSpectre), Secure Annex, Socket, Spin.AI, Sekoia and Palo Alto Unit 42.

@@ -18,7 +18,19 @@ The first rows come from public research by these publishers:
 - Socket, Firefox reports of 2026-08 and 2026-10, and 2026-09
 - Spin.AI, 2025-07-25
 - Sekoia, 2025-01
-- Palo Alto Unit 42, 2026-11
+- Palo Alto Unit 42, 2026-09 and 2026-11
+- Group-IB, 2026-11-25
+- Recorded Future Insikt Group, 2026-10-29
+- Google Threat Intelligence Group, 2026-08-06
+- Push Security, 2026-10 and 2026-11
+- Guardio, 2026-11-09
+- Fortinet FortiGuard Labs, 2026-11 and 2026-12
+- Netcraft, reports from 2026-07 to 2026-12
+- Proofpoint, 2026-10-01
+- Okta, 2026-07-15
+- Silent Push, 2026-09
+- ESET, 2026-10
+- Cisco Talos, 2026-07
 - LayerX (now part of Akamai), reports of 2026-01-26 and 2026-02-12
 - Microsoft Defender Security Research, 2026-03-05
 
