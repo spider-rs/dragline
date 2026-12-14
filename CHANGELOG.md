@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-14, removed
+
+- 27 hosts whose names are no longer registered (NXDOMAIN on a public DNS-over-HTTPS resolver). A row for an unregistered name blocks nothing.
+
 ## 2026-12-14, fourth update
 
 - 815 new hosts from 27 reports by Palo Alto Unit 42, Group-IB, Recorded Future, Google Threat Intelligence, Push Security, Guardio, Fortinet, Netcraft, Proofpoint, Microsoft, Okta, Malwarebytes, Silent Push, ESET and Cisco Talos.
