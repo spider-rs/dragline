@@ -46,7 +46,7 @@ Dragline leaves out VPN, proxy and bandwidth-sharing apps and extensions, becaus
 
 Open an issue with the **Report** form. Link the public report that names it. A curator checks it, and if it holds, the row lands with your name in the credits.
 
-If your own site is listed by mistake, use the **Remove my site** form. The target is a decision within 24 hours.
+If your own site is listed by mistake, use the **Remove my site** form. You get the row and its source at once, and a decision within 48 hours.
 
 ## Who runs it
 
