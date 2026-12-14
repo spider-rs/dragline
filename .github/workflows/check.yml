@@ -5,7 +5,8 @@ on:
   push:
     branches: [main]
   schedule:
-    - cron: "17 6 * * *"
+    # Just after midnight UTC, when rows expire, so the lists never go a day stale.
+    - cron: "5 0 * * *"
 
 permissions:
   contents: write
@@ -18,14 +19,17 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      # Expired rows leave first; check.py refuses them. On a pull request this
+      # only changes the runner's copy, so a PR is judged against today's list.
+      - run: python3 -I -B tools/expire.py
       - run: python3 -I -B tools/check.py
       - run: python3 -I -B tools/build.py
-      - name: Commit dist on main
+      - name: Commit expired rows and dist on main
         if: github.event_name != 'pull_request'
         run: |
           git config user.name "dragline-bot"
           git config user.email "dragline-bot@users.noreply.github.com"
-          git add dist
-          git diff --cached --quiet || git commit -m "dist: rebuild"
+          git add data CHANGELOG.md dist
+          git diff --cached --quiet || git commit -m "Expire rows past their date, rebuild dist"
           git push
           for f in dist/*; do curl -fsS -o /dev/null "https://purge.jsdelivr.net/gh/spider-rs/dragline@main/$f" || true; done
