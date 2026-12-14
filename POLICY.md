@@ -5,7 +5,7 @@
 - One exact identifier. A host name, or a `chromium:` or `firefox:` extension id. No wildcards, patterns or IP addresses.
 - A dated public source that names it. The source goes in `data/sources.tsv` with its URL, publisher, publish date, the date we read it, and what its terms allow.
 - Facts only. Dragline stores the identifier and a link. It never copies report text.
-- Two keys. `tools/check.py` must pass in CI, and a curator must approve the pull request.
+- Two keys. `tools/check.py` must pass in CI, and a curator must approve the pull request. Most rows are proposed by a program that reads security teams' public reports. It opens a pull request like anyone else, and a curator approves or closes it.
 
 A lookalike name, a young domain or odd page text may start a review. None of them adds a row by itself.
 
@@ -25,7 +25,8 @@ Anyone can ask to remove a row with the **Remove my site** issue form. A curator
 
 Spider sells web scraping and residential proxy services, so we hold ourselves to these rules:
 
-- Dragline has no category for proxy or bandwidth-sharing apps. If one is ever added, it must list Spider's own apps on the same terms as everyone else's.
+- Dragline has no category for VPN, proxy or bandwidth-sharing apps, so a miss on one says nothing about it. If such a category is ever added, it must list Spider's own apps on the same terms as everyone else's.
+- Spider's apps get no early or private rows. They read the same public lists, at the same time, as everyone else.
 - Spider staff do not propose or approve rows about companies in web data or proxies. An outside curator decides those, or they are declined.
 - Every row shows who proposed it and who approved it in the pull request history.
 

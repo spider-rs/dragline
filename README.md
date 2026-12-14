@@ -38,6 +38,10 @@ A row is one exact host or extension id that a named publisher reported on a kno
 
 Host rows expire 180 days after the report, because domains lapse and change hands. Extension rows get a yearly review. [POLICY.md](POLICY.md) has the full rules.
 
+A program reads security teams' public reports and proposes rows as pull requests. A person approves each one before it lands.
+
+Dragline leaves out VPN, proxy and bandwidth-sharing apps and extensions, because of who runs it. A miss on one of those says nothing about it.
+
 ## Report a site or an extension
 
 Open an issue with the **Report** form. Link the public report that names it. A curator checks it, and if it holds, the row lands with your name in the credits.

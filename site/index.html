@@ -42,7 +42,7 @@
     <a href="https://github.com/spider-rs/dragline/issues/new?template=report.yml">Report a site</a>
     <a href="https://github.com/spider-rs/dragline/issues/new?template=remove.yml">Remove my site</a>
     <a href="https://github.com/spider-rs/dragline/blob/main/POLICY.md">Policy</a>
-    <br><br>The check runs in your browser. Nothing you type is sent anywhere. Maintained by Spider.
+    <br><br>The check runs in your browser. Nothing you type is sent anywhere. Maintained by <a href="https://spider.cloud">Spider</a>, which sells web scraping and residential proxy services. A program proposes rows from public reports, and a person approves each one.
   </footer>
 </main>
 <script>
@@ -69,7 +69,7 @@ document.getElementById('f').addEventListener('submit', e => {
   const v = document.getElementById('q').value;
   if (!v.trim() || !rows) return;
   const hit = norm(v).map(k => rows.get(k)).find(Boolean);
-  if (!hit) { out.innerHTML = '<div class="ok">Not on the list.</div><div class="row">Not being listed does not make a site safe. It means no cited report has named it here yet.</div>'; return; }
+  if (!hit) { out.innerHTML = '<div class="ok">Not on the list.</div><div class="row">Not being listed does not make a site safe. It means no cited report has named it here yet. Dragline also leaves out VPN, proxy and bandwidth-sharing apps and extensions, so a miss says nothing about those.</div>'; return; }
   const s = sources[hit.source_id] || {};
   out.innerHTML = '<div class="hit">' + esc(hit.identifier) + ' is listed as ' + esc(hit.category) + '.</div>' +
     '<div class="row">Source: <a href="' + esc(hit.source_url) + '" rel="noopener">' + esc(s.publisher || hit.source_id) + '</a>, ' + esc(hit.date) + '. Listed until ' + esc(hit.expiry) + '.</div>';
