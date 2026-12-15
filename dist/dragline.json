@@ -466,6 +466,14 @@
    "published": "2026-10-29",
    "read": "2026-12-14",
    "licence": "public report, facts cited with a link"
+  },
+  {
+   "source_id": "bitdefender-2026-11-1d5d71",
+   "url": "https://www.bitdefender.com/en-us/blog/labs/fake-gta-vi-pc-client-malware-clickfix",
+   "publisher": "Bitdefender Labs",
+   "published": "2026-11-20",
+   "read": "2026-12-15",
+   "licence": "public report, facts cited with a link"
   }
  ],
  "hosts": [
@@ -2439,6 +2447,15 @@
    "source_url": "https://www.netcraft.com/blog/how-attackers-are-capitalizing-on-the-hype-around-the-grand-theft-auto-vi-release",
    "date": "2026-11-03",
    "expiry": "2027-04-22"
+  },
+  {
+   "identifier": "gta6cloud.nexus",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "bitdefender-2026-11-1d5d71",
+   "source_url": "https://www.bitdefender.com/en-us/blog/labs/fake-gta-vi-pc-client-malware-clickfix",
+   "date": "2026-11-20",
+   "expiry": "2027-05-09"
   },
   {
    "identifier": "gta6cyberleek.com",

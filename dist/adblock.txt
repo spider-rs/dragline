@@ -3,8 +3,8 @@
 ! Homepage: https://github.com/spider-rs/dragline
 ! License: CC0-1.0
 ! Expires: 1 day
-! Version: 2026-12-14
-! Entries: 537
+! Version: 2026-12-15
+! Entries: 538
 ||467jtzbkqcfl22t9hxh.live^
 ||4kvideodownloader.ru^
 ||4pred.cc^
@@ -224,6 +224,7 @@
 ||gta6.io.in^
 ||gta6apks.in^
 ||gta6bonuses.com^
+||gta6cloud.nexus^
 ||gta6cyberleek.com^
 ||gta6download.club^
 ||gta6keycodes.com^

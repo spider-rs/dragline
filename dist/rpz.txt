@@ -440,6 +440,8 @@ gta6apks.in CNAME .
 *.gta6apks.in CNAME .
 gta6bonuses.com CNAME .
 *.gta6bonuses.com CNAME .
+gta6cloud.nexus CNAME .
+*.gta6cloud.nexus CNAME .
 gta6cyberleek.com CNAME .
 *.gta6cyberleek.com CNAME .
 gta6download.club CNAME .

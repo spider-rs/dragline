@@ -218,6 +218,7 @@
 0.0.0.0 gta6.io.in
 0.0.0.0 gta6apks.in
 0.0.0.0 gta6bonuses.com
+0.0.0.0 gta6cloud.nexus
 0.0.0.0 gta6cyberleek.com
 0.0.0.0 gta6download.club
 0.0.0.0 gta6keycodes.com

@@ -218,6 +218,7 @@ gta6.exposed
 gta6.io.in
 gta6apks.in
 gta6bonuses.com
+gta6cloud.nexus
 gta6cyberleek.com
 gta6download.club
 gta6keycodes.com
