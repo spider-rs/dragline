@@ -292,14 +292,6 @@
    "licence": "public report, facts cited with a link"
   },
   {
-   "source_id": "microsoft-clickfix-crypto-agent-2026-12",
-   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
-   "publisher": "Microsoft Threat Intelligence",
-   "published": "2026-12-08",
-   "read": "2026-12-14",
-   "licence": "public report, facts cited with a link"
-  },
-  {
    "source_id": "gtig-unc6671-passkey-2026-08",
    "url": "https://cloud.google.com/blog/topics/threat-intelligence/unc6671-targets-financial-services-and-enterprise-cloud-environments",
    "publisher": "Google Threat Intelligence Group / Mandiant",
@@ -428,14 +420,6 @@
    "licence": "public report, facts cited with a link"
   },
   {
-   "source_id": "netcraft-ai-summaries-2026-08",
-   "url": "https://www.netcraft.com/blog/threat-actors-are-finding-their-way-into-your-ai-summaries",
-   "publisher": "Netcraft",
-   "published": "2026-08-03",
-   "read": "2026-12-14",
-   "licence": "public report, facts cited with a link"
-  },
-  {
    "source_id": "guardio-cartjacked-2026-11",
    "url": "https://guard.io/labs/cartjacked---one-in-195-online-shops-we-scanned-was-hijacked",
    "publisher": "Guardio Labs",
@@ -531,15 +515,6 @@
    "expiry": "2027-05-14"
   },
   {
-   "identifier": "7poly.icu",
-   "kind": "host",
-   "category": "scam",
-   "source_id": "recordedfuture-prediction-market-traffers-2026-10",
-   "source_url": "https://www.recordedfuture.com/research/prediction-markets-traffer-teams",
-   "date": "2026-10-29",
-   "expiry": "2027-04-17"
-  },
-  {
    "identifier": "8fv4dxp7lx035f8ylk7.live",
    "kind": "host",
    "category": "scam",
@@ -567,25 +542,7 @@
    "expiry": "2027-05-09"
   },
   {
-   "identifier": "accenture.company-interviews.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "push-goodguys-interview-phish-2026-11",
-   "source_url": "https://pushsecurity.com/blog/goodguys-phishing-campaign-teardown",
-   "date": "2026-11-20",
-   "expiry": "2027-05-09"
-  },
-  {
    "identifier": "accenture.international-interviews.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "push-goodguys-interview-phish-2026-11",
-   "source_url": "https://pushsecurity.com/blog/goodguys-phishing-campaign-teardown",
-   "date": "2026-11-20",
-   "expiry": "2027-05-09"
-  },
-  {
-   "identifier": "accenture.internationally-interviews.com",
    "kind": "host",
    "category": "phishing",
    "source_id": "push-goodguys-interview-phish-2026-11",
@@ -621,15 +578,6 @@
    "expiry": "2027-05-09"
   },
   {
-   "identifier": "accenture.paid-interview-portal.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "push-goodguys-interview-phish-2026-11",
-   "source_url": "https://pushsecurity.com/blog/goodguys-phishing-campaign-teardown",
-   "date": "2026-11-20",
-   "expiry": "2027-05-09"
-  },
-  {
    "identifier": "accenture.sso-interview.com",
    "kind": "host",
    "category": "phishing",
@@ -648,43 +596,7 @@
    "expiry": "2027-04-14"
   },
   {
-   "identifier": "account-secure.net",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "push-goodguys-interview-phish-2026-11",
-   "source_url": "https://pushsecurity.com/blog/goodguys-phishing-campaign-teardown",
-   "date": "2026-11-20",
-   "expiry": "2027-05-09"
-  },
-  {
-   "identifier": "accounts-auth.ggolshhk.icu",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "push-ai-fake-event-2026-11",
-   "source_url": "https://pushsecurity.com/blog/ai-themed-fake-event-campaign-analysis",
-   "date": "2026-11-05",
-   "expiry": "2027-04-24"
-  },
-  {
-   "identifier": "accounts.careersggl.icu",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "push-ai-fake-event-2026-11",
-   "source_url": "https://pushsecurity.com/blog/ai-themed-fake-event-campaign-analysis",
-   "date": "2026-11-05",
-   "expiry": "2027-04-24"
-  },
-  {
    "identifier": "accounts.gfmzrsj.icu",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "push-ai-fake-event-2026-11",
-   "source_url": "https://pushsecurity.com/blog/ai-themed-fake-event-campaign-analysis",
-   "date": "2026-11-05",
-   "expiry": "2027-04-24"
-  },
-  {
-   "identifier": "accounts.ggkiejl.icu",
    "kind": "host",
    "category": "phishing",
    "source_id": "push-ai-fake-event-2026-11",
@@ -702,15 +614,6 @@
    "expiry": "2027-04-24"
   },
   {
-   "identifier": "achievershelf.space",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
    "identifier": "acronisportal.ru",
    "kind": "host",
    "category": "fake-download",
@@ -718,42 +621,6 @@
    "source_url": "https://www.malwarebytes.com/blog/threat-intel/2026/08/41-deceptive-download-sites-show-a-real-link-then-send-you-somewhere-else",
    "date": "2026-08-19",
    "expiry": "2027-02-15"
-  },
-  {
-   "identifier": "activatemypasskey.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "gtig-unc6671-passkey-2026-08",
-   "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/unc6671-targets-financial-services-and-enterprise-cloud-environments",
-   "date": "2026-08-06",
-   "expiry": "2027-01-23"
-  },
-  {
-   "identifier": "activatepasskey.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "gtig-unc6671-passkey-2026-08",
-   "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/unc6671-targets-financial-services-and-enterprise-cloud-environments",
-   "date": "2026-08-06",
-   "expiry": "2027-01-23"
-  },
-  {
-   "identifier": "activatepasskeyportal.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "gtig-unc6671-passkey-2026-08",
-   "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/unc6671-targets-financial-services-and-enterprise-cloud-environments",
-   "date": "2026-08-06",
-   "expiry": "2027-01-23"
-  },
-  {
-   "identifier": "activitymeal.space",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
   },
   {
    "identifier": "adanispacex.com",
@@ -765,33 +632,6 @@
    "expiry": "2027-01-01"
   },
   {
-   "identifier": "adastraerrans.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "groupib-madape-device-code-2026-11",
-   "source_url": "https://www.group-ib.com/blog/madape/",
-   "date": "2026-11-25",
-   "expiry": "2027-05-14"
-  },
-  {
-   "identifier": "add-passkey.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "gtig-unc6671-passkey-2026-08",
-   "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/unc6671-targets-financial-services-and-enterprise-cloud-environments",
-   "date": "2026-08-06",
-   "expiry": "2027-01-23"
-  },
-  {
-   "identifier": "additionplot.cfd",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
    "identifier": "addmypasskey.com",
    "kind": "host",
    "category": "phishing",
@@ -801,69 +641,6 @@
    "expiry": "2027-01-23"
   },
   {
-   "identifier": "addoktapasskey.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "gtig-unc6671-passkey-2026-08",
-   "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/unc6671-targets-financial-services-and-enterprise-cloud-environments",
-   "date": "2026-08-06",
-   "expiry": "2027-01-23"
-  },
-  {
-   "identifier": "addpasskey2fa.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "gtig-unc6671-passkey-2026-08",
-   "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/unc6671-targets-financial-services-and-enterprise-cloud-environments",
-   "date": "2026-08-06",
-   "expiry": "2027-01-23"
-  },
-  {
-   "identifier": "addssopasskey.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "gtig-unc6671-passkey-2026-08",
-   "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/unc6671-targets-financial-services-and-enterprise-cloud-environments",
-   "date": "2026-08-06",
-   "expiry": "2027-01-23"
-  },
-  {
-   "identifier": "addyourpasskey.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "gtig-unc6671-passkey-2026-08",
-   "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/unc6671-targets-financial-services-and-enterprise-cloud-environments",
-   "date": "2026-08-06",
-   "expiry": "2027-01-23"
-  },
-  {
-   "identifier": "adsbillinghub.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "push-goodguys-interview-phish-2026-11",
-   "source_url": "https://pushsecurity.com/blog/goodguys-phishing-campaign-teardown",
-   "date": "2026-11-20",
-   "expiry": "2027-05-09"
-  },
-  {
-   "identifier": "advanced-reserv882689.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "netcraft-hospitality-phish-2026-11",
-   "source_url": "https://www.netcraft.com/blog/hospitality-phishing-cluster-uses-personalized-hotel-reservations-and-interactive-card-verification",
-   "date": "2026-11-06",
-   "expiry": "2027-04-25"
-  },
-  {
-   "identifier": "adviceturn.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
    "identifier": "afkarperfumes.com",
    "kind": "host",
    "category": "phishing",
@@ -871,15 +648,6 @@
    "source_url": "https://www.group-ib.com/blog/madape/",
    "date": "2026-11-25",
    "expiry": "2027-05-14"
-  },
-  {
-   "identifier": "afternoonscrew.space",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
   },
   {
    "identifier": "agreementjuice.space",
@@ -900,24 +668,6 @@
    "expiry": "2027-02-15"
   },
   {
-   "identifier": "airplaneiron.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "airtwig.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
    "identifier": "albairaqllc.com",
    "kind": "host",
    "category": "phishing",
@@ -928,15 +678,6 @@
   },
   {
    "identifier": "albairaqllc.net",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "groupib-madape-device-code-2026-11",
-   "source_url": "https://www.group-ib.com/blog/madape/",
-   "date": "2026-11-25",
-   "expiry": "2027-05-14"
-  },
-  {
-   "identifier": "alliadesigns.co",
    "kind": "host",
    "category": "phishing",
    "source_id": "groupib-madape-device-code-2026-11",
@@ -970,15 +711,6 @@
    "source_url": "https://www.fortinet.com/content/dam/fortinet/assets/threat-reports/threat-report-holiday-season-cyber-2026.pdf",
    "date": "2026-11-24",
    "expiry": "2027-05-13"
-  },
-  {
-   "identifier": "americanfrontiermc.biz",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "groupib-madape-device-code-2026-11",
-   "source_url": "https://www.group-ib.com/blog/madape/",
-   "date": "2026-11-25",
-   "expiry": "2027-05-14"
   },
   {
    "identifier": "americanfrontiermc.com",
@@ -1035,15 +767,6 @@
    "expiry": "2027-05-09"
   },
   {
-   "identifier": "amountfuel.icu",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
    "identifier": "amplitudecmd.co",
    "kind": "host",
    "category": "phishing",
@@ -1060,15 +783,6 @@
    "source_url": "https://www.group-ib.com/blog/madape/",
    "date": "2026-11-25",
    "expiry": "2027-05-14"
-  },
-  {
-   "identifier": "animalrecord.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
   },
   {
    "identifier": "ankportal.com",
@@ -1143,24 +857,6 @@
    "expiry": "2027-01-28"
   },
   {
-   "identifier": "apparatustruck.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "apparelplate.space",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
    "identifier": "applefilevault.com",
    "kind": "host",
    "category": "fake-download",
@@ -1170,15 +866,6 @@
    "expiry": "2027-01-22"
   },
   {
-   "identifier": "application.workportalsso.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "push-ai-fake-event-2026-11",
-   "source_url": "https://pushsecurity.com/blog/ai-themed-fake-event-campaign-analysis",
-   "date": "2026-11-05",
-   "expiry": "2027-04-24"
-  },
-  {
    "identifier": "apricotfilepoint.com",
    "kind": "host",
    "category": "fake-download",
@@ -1186,24 +873,6 @@
    "source_url": "https://www.microsoft.com/en-us/security/blog/2026/08/05/macos-clickfix-campaign-learned-hide/",
    "date": "2026-08-05",
    "expiry": "2027-01-22"
-  },
-  {
-   "identifier": "archairport.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "assignpasskey.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "gtig-unc6671-passkey-2026-08",
-   "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/unc6671-targets-financial-services-and-enterprise-cloud-environments",
-   "date": "2026-08-06",
-   "expiry": "2027-01-23"
   },
   {
    "identifier": "ath.pleh.org",
@@ -1222,15 +891,6 @@
    "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
    "date": "2026-09-09",
    "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "autheti.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "groupib-madape-device-code-2026-11",
-   "source_url": "https://www.group-ib.com/blog/madape/",
-   "date": "2026-11-25",
-   "expiry": "2027-05-14"
   },
   {
    "identifier": "authmy.co",
@@ -1258,33 +918,6 @@
    "source_url": "https://www.malwarebytes.com/blog/threat-intel/2026/08/fake-popular-sites-offer-a-free-app-instead-take-over-pcs",
    "date": "2026-08-11",
    "expiry": "2027-01-28"
-  },
-  {
-   "identifier": "babyvein.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "badgewing.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "bagcare.space",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
   },
   {
    "identifier": "baidu-pan.com.cn",
@@ -1323,60 +956,6 @@
    "expiry": "2027-04-28"
   },
   {
-   "identifier": "basinpleasure.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "basketballyear.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "baskethumor.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "bedroomdesire.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "beliefpicture.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "bellplayground.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
    "identifier": "bigflaredefence.com",
    "kind": "host",
    "category": "fake-update",
@@ -1387,15 +966,6 @@
   },
   {
    "identifier": "bikesdonkey.info",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "birthdaymagic.xyz",
    "kind": "host",
    "category": "fake-download",
    "source_id": "u42-ppi-seo-2026-09",
@@ -1422,15 +992,6 @@
    "expiry": "2027-05-11"
   },
   {
-   "identifier": "boatthought.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
    "identifier": "boltonmassachusetts.us",
    "kind": "host",
    "category": "phishing",
@@ -1438,33 +999,6 @@
    "source_url": "https://www.group-ib.com/blog/madape/",
    "date": "2026-11-25",
    "expiry": "2027-05-14"
-  },
-  {
-   "identifier": "boundarychickens.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "boytank.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "branchmorning.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
   },
   {
    "identifier": "bravioar.com",
@@ -1476,24 +1010,6 @@
    "expiry": "2027-04-17"
   },
   {
-   "identifier": "breathdoctor.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "bubbleslip.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
    "identifier": "c2slogistics.online",
    "kind": "host",
    "category": "phishing",
@@ -1501,24 +1017,6 @@
    "source_url": "https://www.group-ib.com/blog/madape/",
    "date": "2026-11-25",
    "expiry": "2027-05-14"
-  },
-  {
-   "identifier": "cabbagemeasure.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "cablecanvas.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
   },
   {
    "identifier": "calibre-ebook.com.cn",
@@ -1537,33 +1035,6 @@
    "source_url": "https://www.silentpush.com/blog/fast-flux-phishing/",
    "date": "2026-09-15",
    "expiry": "2027-03-04"
-  },
-  {
-   "identifier": "cardgrape.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "casino.atlascore",
-   "kind": "host",
-   "category": "scam",
-   "source_id": "recordedfuture-prediction-market-traffers-2026-10",
-   "source_url": "https://www.recordedfuture.com/research/prediction-markets-traffer-teams",
-   "date": "2026-10-29",
-   "expiry": "2027-04-17"
-  },
-  {
-   "identifier": "cattlegold.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
   },
   {
    "identifier": "caude.ai",
@@ -1593,24 +1064,6 @@
    "expiry": "2027-01-01"
   },
   {
-   "identifier": "celebrateyearendwithrealprize.xyz",
-   "kind": "host",
-   "category": "scam",
-   "source_id": "fortinet-holiday-threats-2026-11",
-   "source_url": "https://www.fortinet.com/content/dam/fortinet/assets/threat-reports/threat-report-holiday-season-cyber-2026.pdf",
-   "date": "2026-11-24",
-   "expiry": "2027-05-13"
-  },
-  {
-   "identifier": "celeryerror.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
    "identifier": "centralhabitatge.com",
    "kind": "host",
    "category": "phishing",
@@ -1620,34 +1073,7 @@
    "expiry": "2027-05-14"
   },
   {
-   "identifier": "centscarf.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
    "identifier": "cepoffices.co",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "groupib-madape-device-code-2026-11",
-   "source_url": "https://www.group-ib.com/blog/madape/",
-   "date": "2026-11-25",
-   "expiry": "2027-05-14"
-  },
-  {
-   "identifier": "cepoffices.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "groupib-madape-device-code-2026-11",
-   "source_url": "https://www.group-ib.com/blog/madape/",
-   "date": "2026-11-25",
-   "expiry": "2027-05-14"
-  },
-  {
-   "identifier": "cfhlsmgs.com",
    "kind": "host",
    "category": "phishing",
    "source_id": "groupib-madape-device-code-2026-11",
@@ -1663,15 +1089,6 @@
    "source_url": "https://www.group-ib.com/blog/madape/",
    "date": "2026-11-25",
    "expiry": "2027-05-14"
-  },
-  {
-   "identifier": "chalkprose.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
   },
   {
    "identifier": "chataigpt.pro",
@@ -1710,25 +1127,7 @@
    "expiry": "2027-02-15"
   },
   {
-   "identifier": "checkpasskey.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "gtig-unc6671-passkey-2026-08",
-   "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/unc6671-targets-financial-services-and-enterprise-cloud-environments",
-   "date": "2026-08-06",
-   "expiry": "2027-01-23"
-  },
-  {
    "identifier": "cherriestruck.space",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "chesstail.xyz",
    "kind": "host",
    "category": "fake-download",
    "source_id": "u42-ppi-seo-2026-09",
@@ -1764,15 +1163,6 @@
    "expiry": "2027-04-28"
   },
   {
-   "identifier": "christmasmagicofwinningprizes.sbs",
-   "kind": "host",
-   "category": "scam",
-   "source_id": "fortinet-holiday-threats-2026-11",
-   "source_url": "https://www.fortinet.com/content/dam/fortinet/assets/threat-reports/threat-report-holiday-season-cyber-2026.pdf",
-   "date": "2026-11-24",
-   "expiry": "2027-05-13"
-  },
-  {
    "identifier": "christmassurprisecheckouts.sbs",
    "kind": "host",
    "category": "scam",
@@ -1789,15 +1179,6 @@
    "source_url": "https://www.fortinet.com/content/dam/fortinet/assets/threat-reports/threat-report-holiday-season-cyber-2026.pdf",
    "date": "2026-11-24",
    "expiry": "2027-05-13"
-  },
-  {
-   "identifier": "churchpail.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
   },
   {
    "identifier": "cirrushare.co",
@@ -1845,15 +1226,6 @@
    "expiry": "2027-02-15"
   },
   {
-   "identifier": "claudewebinnar.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "push-ai-fake-event-2026-11",
-   "source_url": "https://pushsecurity.com/blog/ai-themed-fake-event-campaign-analysis",
-   "date": "2026-11-05",
-   "expiry": "2027-04-24"
-  },
-  {
    "identifier": "claudie.ai",
    "kind": "host",
    "category": "typosquat",
@@ -1870,24 +1242,6 @@
    "source_url": "https://pushsecurity.com/blog/adception-malvertising-another-search-engines-search-results",
    "date": "2026-10-09",
    "expiry": "2027-03-28"
-  },
-  {
-   "identifier": "clothcrib.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "clothcurrent.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
   },
   {
    "identifier": "cloude.ai",
@@ -1917,15 +1271,6 @@
    "expiry": "2027-01-22"
   },
   {
-   "identifier": "cloudsyncpulse.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "proofpoint-ta419-ai-policy-2026-10",
-   "source_url": "https://www.proofpoint.com/us/blog/threat-insight/hallucinating-credibility-china-aligned-ta419-impersonates-its-way-us-ai-policy",
-   "date": "2026-10-01",
-   "expiry": "2027-03-20"
-  },
-  {
    "identifier": "clqzwd4jqw.emptytownmoon.de",
    "kind": "host",
    "category": "phishing",
@@ -1953,15 +1298,6 @@
    "expiry": "2027-05-01"
   },
   {
-   "identifier": "cmfbadminton.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "groupib-madape-device-code-2026-11",
-   "source_url": "https://www.group-ib.com/blog/madape/",
-   "date": "2026-11-25",
-   "expiry": "2027-05-14"
-  },
-  {
    "identifier": "cn-drawio.com.cn",
    "kind": "host",
    "category": "fake-download",
@@ -1978,15 +1314,6 @@
    "source_url": "https://www.group-ib.com/blog/madape/",
    "date": "2026-11-25",
    "expiry": "2027-05-14"
-  },
-  {
-   "identifier": "coatberry.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
   },
   {
    "identifier": "cocacola-company.insightparticipation.com",
@@ -2007,90 +1334,9 @@
    "expiry": "2027-05-09"
   },
   {
-   "identifier": "cocacolacareershub.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "push-goodguys-interview-phish-2026-11",
-   "source_url": "https://pushsecurity.com/blog/goodguys-phishing-campaign-teardown",
-   "date": "2026-11-20",
-   "expiry": "2027-05-09"
-  },
-  {
-   "identifier": "cocacolainterview.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "push-goodguys-interview-phish-2026-11",
-   "source_url": "https://pushsecurity.com/blog/goodguys-phishing-campaign-teardown",
-   "date": "2026-11-20",
-   "expiry": "2027-05-09"
-  },
-  {
    "identifier": "cold-pyramid.com",
    "kind": "host",
    "category": "scam",
-   "source_id": "guardio-cartjacked-2026-11",
-   "source_url": "https://guard.io/labs/cartjacked---one-in-195-online-shops-we-scanned-was-hijacked",
-   "date": "2026-11-09",
-   "expiry": "2027-04-28"
-  },
-  {
-   "identifier": "confirmation-advanced-reserv203684.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "netcraft-hospitality-phish-2026-11",
-   "source_url": "https://www.netcraft.com/blog/hospitality-phishing-cluster-uses-personalized-hotel-reservations-and-interactive-card-verification",
-   "date": "2026-11-06",
-   "expiry": "2027-04-25"
-  },
-  {
-   "identifier": "connect.ssoeventportal.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "push-ai-fake-event-2026-11",
-   "source_url": "https://pushsecurity.com/blog/ai-themed-fake-event-campaign-analysis",
-   "date": "2026-11-05",
-   "expiry": "2027-04-24"
-  },
-  {
-   "identifier": "continue-to-event.claudewebinnar.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "push-ai-fake-event-2026-11",
-   "source_url": "https://pushsecurity.com/blog/ai-themed-fake-event-campaign-analysis",
-   "date": "2026-11-05",
-   "expiry": "2027-04-24"
-  },
-  {
-   "identifier": "continueevenregistration.officegocrqb.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "push-ai-fake-event-2026-11",
-   "source_url": "https://pushsecurity.com/blog/ai-themed-fake-event-campaign-analysis",
-   "date": "2026-11-05",
-   "expiry": "2027-04-24"
-  },
-  {
-   "identifier": "continuessoevent.officegocrqb.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "push-ai-fake-event-2026-11",
-   "source_url": "https://pushsecurity.com/blog/ai-themed-fake-event-campaign-analysis",
-   "date": "2026-11-05",
-   "expiry": "2027-04-24"
-  },
-  {
-   "identifier": "controlprice.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "copiose.org",
-   "kind": "host",
-   "category": "fake-update",
    "source_id": "guardio-cartjacked-2026-11",
    "source_url": "https://guard.io/labs/cartjacked---one-in-195-online-shops-we-scanned-was-hijacked",
    "date": "2026-11-09",
@@ -2115,133 +1361,7 @@
    "expiry": "2027-04-28"
   },
   {
-   "identifier": "coserflwang.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "groupib-madape-device-code-2026-11",
-   "source_url": "https://www.group-ib.com/blog/madape/",
-   "date": "2026-11-25",
-   "expiry": "2027-05-14"
-  },
-  {
-   "identifier": "cosmical2049.com",
-   "kind": "host",
-   "category": "fake-update",
-   "source_id": "guardio-cartjacked-2026-11",
-   "source_url": "https://guard.io/labs/cartjacked---one-in-195-online-shops-we-scanned-was-hijacked",
-   "date": "2026-11-09",
-   "expiry": "2027-04-28"
-  },
-  {
-   "identifier": "costcooutlet.top",
-   "kind": "host",
-   "category": "typosquat",
-   "source_id": "fortinet-holiday-threats-2026-11",
-   "source_url": "https://www.fortinet.com/content/dam/fortinet/assets/threat-reports/threat-report-holiday-season-cyber-2026.pdf",
-   "date": "2026-11-24",
-   "expiry": "2027-05-13"
-  },
-  {
-   "identifier": "coughcoal.icu",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "countrypipe.space",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "cowsfoot.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "crackfood.space",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "creamfurniture.space",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "createmfa.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "gtig-unc6671-passkey-2026-08",
-   "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/unc6671-targets-financial-services-and-enterprise-cloud-environments",
-   "date": "2026-08-06",
-   "expiry": "2027-01-23"
-  },
-  {
-   "identifier": "createmypasskey.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "gtig-unc6671-passkey-2026-08",
-   "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/unc6671-targets-financial-services-and-enterprise-cloud-environments",
-   "date": "2026-08-06",
-   "expiry": "2027-01-23"
-  },
-  {
-   "identifier": "createpasskey.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "gtig-unc6671-passkey-2026-08",
-   "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/unc6671-targets-financial-services-and-enterprise-cloud-environments",
-   "date": "2026-08-06",
-   "expiry": "2027-01-23"
-  },
-  {
-   "identifier": "createssopasskey.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "gtig-unc6671-passkey-2026-08",
-   "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/unc6671-targets-financial-services-and-enterprise-cloud-environments",
-   "date": "2026-08-06",
-   "expiry": "2027-01-23"
-  },
-  {
-   "identifier": "creditchickens.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
    "identifier": "crediteducation.cfd",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "crimestreet.xyz",
    "kind": "host",
    "category": "fake-download",
    "source_id": "u42-ppi-seo-2026-09",
@@ -2295,15 +1415,6 @@
    "expiry": "2027-02-15"
   },
   {
-   "identifier": "culvers.enterprise-interviews.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "push-goodguys-interview-phish-2026-11",
-   "source_url": "https://pushsecurity.com/blog/goodguys-phishing-campaign-teardown",
-   "date": "2026-11-20",
-   "expiry": "2027-05-09"
-  },
-  {
    "identifier": "cupheadplay.ru",
    "kind": "host",
    "category": "fake-download",
@@ -2311,15 +1422,6 @@
    "source_url": "https://www.malwarebytes.com/blog/threat-intel/2026/08/41-deceptive-download-sites-show-a-real-link-then-send-you-somewhere-else",
    "date": "2026-08-19",
    "expiry": "2027-02-15"
-  },
-  {
-   "identifier": "curvebite.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
   },
   {
    "identifier": "cyberleek.cfd",
@@ -2412,24 +1514,6 @@
    "expiry": "2027-02-26"
   },
   {
-   "identifier": "deathshop.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "decisionreaction.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
    "identifier": "deepaichats.com",
    "kind": "host",
    "category": "scam",
@@ -2457,43 +1541,7 @@
    "expiry": "2027-05-11"
   },
   {
-   "identifier": "delevent.cc",
-   "kind": "host",
-   "category": "scam",
-   "source_id": "recordedfuture-prediction-market-traffers-2026-10",
-   "source_url": "https://www.recordedfuture.com/research/prediction-markets-traffer-teams",
-   "date": "2026-10-29",
-   "expiry": "2027-04-17"
-  },
-  {
    "identifier": "deltapredict.net",
-   "kind": "host",
-   "category": "scam",
-   "source_id": "recordedfuture-prediction-market-traffers-2026-10",
-   "source_url": "https://www.recordedfuture.com/research/prediction-markets-traffer-teams",
-   "date": "2026-10-29",
-   "expiry": "2027-04-17"
-  },
-  {
-   "identifier": "deltevent.cc",
-   "kind": "host",
-   "category": "scam",
-   "source_id": "recordedfuture-prediction-market-traffers-2026-10",
-   "source_url": "https://www.recordedfuture.com/research/prediction-markets-traffer-teams",
-   "date": "2026-10-29",
-   "expiry": "2027-04-17"
-  },
-  {
-   "identifier": "deploypasskey.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "gtig-unc6671-passkey-2026-08",
-   "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/unc6671-targets-financial-services-and-enterprise-cloud-environments",
-   "date": "2026-08-06",
-   "expiry": "2027-01-23"
-  },
-  {
-   "identifier": "depredictor.com",
    "kind": "host",
    "category": "scam",
    "source_id": "recordedfuture-prediction-market-traffers-2026-10",
@@ -2556,43 +1604,7 @@
    "expiry": "2027-05-14"
   },
   {
-   "identifier": "distancebedroom.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
    "identifier": "distributiontheory.cfd",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "do.abouys.shop",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "netcraft-secure-document-lures-2026-09",
-   "source_url": "https://www.netcraft.com/blog/secure-document-lures-hosted-on-legitimate-platforms",
-   "date": "2026-09-17",
-   "expiry": "2027-03-06"
-  },
-  {
-   "identifier": "docs.atlascore",
-   "kind": "host",
-   "category": "scam",
-   "source_id": "recordedfuture-prediction-market-traffers-2026-10",
-   "source_url": "https://www.recordedfuture.com/research/prediction-markets-traffer-teams",
-   "date": "2026-10-29",
-   "expiry": "2027-04-17"
-  },
-  {
-   "identifier": "dolldebt.xyz",
    "kind": "host",
    "category": "fake-download",
    "source_id": "u42-ppi-seo-2026-09",
@@ -2754,24 +1766,6 @@
    "expiry": "2027-05-01"
   },
   {
-   "identifier": "enablepasskey.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "gtig-unc6671-passkey-2026-08",
-   "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/unc6671-targets-financial-services-and-enterprise-cloud-environments",
-   "date": "2026-08-06",
-   "expiry": "2027-01-23"
-  },
-  {
-   "identifier": "enablepasskey2fa.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "gtig-unc6671-passkey-2026-08",
-   "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/unc6671-targets-financial-services-and-enterprise-cloud-environments",
-   "date": "2026-08-06",
-   "expiry": "2027-01-23"
-  },
-  {
    "identifier": "encashyourgiftcard.com",
    "kind": "host",
    "category": "scam",
@@ -2799,15 +1793,6 @@
    "expiry": "2027-05-14"
   },
   {
-   "identifier": "encryptedsc.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "groupib-madape-device-code-2026-11",
-   "source_url": "https://www.group-ib.com/blog/madape/",
-   "date": "2026-11-25",
-   "expiry": "2027-05-14"
-  },
-  {
    "identifier": "enervscler.com",
    "kind": "host",
    "category": "phishing",
@@ -2826,24 +1811,6 @@
    "expiry": "2027-05-14"
   },
   {
-   "identifier": "enrollpasskey.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "gtig-unc6671-passkey-2026-08",
-   "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/unc6671-targets-financial-services-and-enterprise-cloud-environments",
-   "date": "2026-08-06",
-   "expiry": "2027-01-23"
-  },
-  {
-   "identifier": "escapeai.live",
-   "kind": "host",
-   "category": "fake-update",
-   "source_id": "guardio-cartjacked-2026-11",
-   "source_url": "https://guard.io/labs/cartjacked---one-in-195-online-shops-we-scanned-was-hijacked",
-   "date": "2026-11-09",
-   "expiry": "2027-04-28"
-  },
-  {
    "identifier": "etranferts.com",
    "kind": "host",
    "category": "phishing",
@@ -2851,42 +1818,6 @@
    "source_url": "https://www.silentpush.com/blog/fast-flux-phishing/",
    "date": "2026-09-15",
    "expiry": "2027-03-04"
-  },
-  {
-   "identifier": "event-pick.com",
-   "kind": "host",
-   "category": "scam",
-   "source_id": "recordedfuture-prediction-market-traffers-2026-10",
-   "source_url": "https://www.recordedfuture.com/research/prediction-markets-traffer-teams",
-   "date": "2026-10-29",
-   "expiry": "2027-04-17"
-  },
-  {
-   "identifier": "event-x.cc",
-   "kind": "host",
-   "category": "scam",
-   "source_id": "recordedfuture-prediction-market-traffers-2026-10",
-   "source_url": "https://www.recordedfuture.com/research/prediction-markets-traffer-teams",
-   "date": "2026-10-29",
-   "expiry": "2027-04-17"
-  },
-  {
-   "identifier": "event.us968web-zoom.us",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "push-ai-fake-event-2026-11",
-   "source_url": "https://pushsecurity.com/blog/ai-themed-fake-event-campaign-analysis",
-   "date": "2026-11-05",
-   "expiry": "2027-04-24"
-  },
-  {
-   "identifier": "eventmex.com",
-   "kind": "host",
-   "category": "scam",
-   "source_id": "recordedfuture-prediction-market-traffers-2026-10",
-   "source_url": "https://www.recordedfuture.com/research/prediction-markets-traffer-teams",
-   "date": "2026-10-29",
-   "expiry": "2027-04-17"
   },
   {
    "identifier": "eventrsvp.app",
@@ -2905,15 +1836,6 @@
    "source_url": "https://www.recordedfuture.com/research/prediction-markets-traffer-teams",
    "date": "2026-10-29",
    "expiry": "2027-04-17"
-  },
-  {
-   "identifier": "expansionsalt.info",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
   },
   {
    "identifier": "experts-interview.com",
@@ -2943,15 +1865,6 @@
    "expiry": "2027-03-28"
   },
   {
-   "identifier": "fallbeginner.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
    "identifier": "fallout24.ru",
    "kind": "host",
    "category": "fake-download",
@@ -2959,15 +1872,6 @@
    "source_url": "https://www.malwarebytes.com/blog/threat-intel/2026/08/41-deceptive-download-sites-show-a-real-link-then-send-you-somewhere-else",
    "date": "2026-08-19",
    "expiry": "2027-02-15"
-  },
-  {
-   "identifier": "fangbear.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
   },
   {
    "identifier": "farcryplay.ru",
@@ -2997,52 +1901,7 @@
    "expiry": "2027-05-14"
   },
   {
-   "identifier": "festivefantasiesofholidayprizes.world",
-   "kind": "host",
-   "category": "scam",
-   "source_id": "fortinet-holiday-threats-2026-11",
-   "source_url": "https://www.fortinet.com/content/dam/fortinet/assets/threat-reports/threat-report-holiday-season-cyber-2026.pdf",
-   "date": "2026-11-24",
-   "expiry": "2027-05-13"
-  },
-  {
-   "identifier": "fidelityspacex.site",
-   "kind": "host",
-   "category": "scam",
-   "source_id": "netcraft-spacex-ipo-scam-2026-07",
-   "source_url": "https://www.netcraft.com/blog/fake-tax-forms-spacex-ipo-offer",
-   "date": "2026-07-15",
-   "expiry": "2027-01-01"
-  },
-  {
-   "identifier": "fidelityspacexipo.site",
-   "kind": "host",
-   "category": "scam",
-   "source_id": "netcraft-spacex-ipo-scam-2026-07",
-   "source_url": "https://www.netcraft.com/blog/fake-tax-forms-spacex-ipo-offer",
-   "date": "2026-07-15",
-   "expiry": "2027-01-01"
-  },
-  {
-   "identifier": "filecedarwallet.online",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "microsoft-macos-clickfix-2026-08",
-   "source_url": "https://www.microsoft.com/en-us/security/blog/2026/08/05/macos-clickfix-campaign-learned-hide/",
-   "date": "2026-08-05",
-   "expiry": "2027-01-22"
-  },
-  {
    "identifier": "filecopperbasket.sbs",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "microsoft-macos-clickfix-2026-08",
-   "source_url": "https://www.microsoft.com/en-us/security/blog/2026/08/05/macos-clickfix-campaign-learned-hide/",
-   "date": "2026-08-05",
-   "expiry": "2027-01-22"
-  },
-  {
-   "identifier": "filecrimsonsignal.online",
    "kind": "host",
    "category": "fake-download",
    "source_id": "microsoft-macos-clickfix-2026-08",
@@ -3076,24 +1935,6 @@
    "source_url": "https://www.microsoft.com/en-us/security/blog/2026/08/05/macos-clickfix-campaign-learned-hide/",
    "date": "2026-08-05",
    "expiry": "2027-01-22"
-  },
-  {
-   "identifier": "filescenter.cloud",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "filescloud.pro",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
   },
   {
    "identifier": "filesilo.cloud",
@@ -3159,43 +2000,7 @@
    "expiry": "2027-03-28"
   },
   {
-   "identifier": "fingerbasketball.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "flavorwood.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "fleshfrog.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
    "identifier": "fleshplants.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "fleshproduce.xyz",
    "kind": "host",
    "category": "fake-download",
    "source_id": "u42-ppi-seo-2026-09",
@@ -3238,15 +2043,6 @@
    "source_url": "https://www.recordedfuture.com/research/prediction-markets-traffer-teams",
    "date": "2026-10-29",
    "expiry": "2027-04-17"
-  },
-  {
-   "identifier": "forkmice.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
   },
   {
    "identifier": "form-viva.site",
@@ -3357,24 +2153,6 @@
    "expiry": "2027-04-17"
   },
   {
-   "identifier": "g8iqelymkc4eya9zs49.live",
-   "kind": "host",
-   "category": "scam",
-   "source_id": "netcraft-spacex-ipo-scam-2026-07",
-   "source_url": "https://www.netcraft.com/blog/fake-tax-forms-spacex-ipo-offer",
-   "date": "2026-07-15",
-   "expiry": "2027-01-01"
-  },
-  {
-   "identifier": "gardenstokyjp.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "netcraft-hospitality-phish-2026-11",
-   "source_url": "https://www.netcraft.com/blog/hospitality-phishing-cluster-uses-personalized-hotel-reservations-and-interactive-card-verification",
-   "date": "2026-11-06",
-   "expiry": "2027-04-25"
-  },
-  {
    "identifier": "gargale-law.com",
    "kind": "host",
    "category": "phishing",
@@ -3382,15 +2160,6 @@
    "source_url": "https://www.group-ib.com/blog/madape/",
    "date": "2026-11-25",
    "expiry": "2027-05-14"
-  },
-  {
-   "identifier": "geeseairport.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
   },
   {
    "identifier": "gehie246.com",
@@ -3546,15 +2315,6 @@
    "expiry": "2027-05-13"
   },
   {
-   "identifier": "girlsgrain.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
    "identifier": "glamourevive.com",
    "kind": "host",
    "category": "phishing",
@@ -3562,15 +2322,6 @@
    "source_url": "https://www.group-ib.com/blog/madape/",
    "date": "2026-11-25",
    "expiry": "2027-05-14"
-  },
-  {
-   "identifier": "glassmove.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
   },
   {
    "identifier": "globalfileshareplatform.com",
@@ -3582,15 +2333,6 @@
    "expiry": "2027-03-20"
   },
   {
-   "identifier": "gobeast.bet",
-   "kind": "host",
-   "category": "scam",
-   "source_id": "recordedfuture-prediction-market-traffers-2026-10",
-   "source_url": "https://www.recordedfuture.com/research/prediction-markets-traffer-teams",
-   "date": "2026-10-29",
-   "expiry": "2027-04-17"
-  },
-  {
    "identifier": "gogetter24.ru",
    "kind": "host",
    "category": "fake-download",
@@ -3600,15 +2342,6 @@
    "expiry": "2027-02-15"
   },
   {
-   "identifier": "goldeshoms.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "netcraft-hospitality-phish-2026-11",
-   "source_url": "https://www.netcraft.com/blog/hospitality-phishing-cluster-uses-personalized-hotel-reservations-and-interactive-card-verification",
-   "date": "2026-11-06",
-   "expiry": "2027-04-25"
-  },
-  {
    "identifier": "goldsteel.cfd",
    "kind": "host",
    "category": "fake-download",
@@ -3616,24 +2349,6 @@
    "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
    "date": "2026-09-09",
    "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "goo.gle-access-eventregister.icu",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "push-ai-fake-event-2026-11",
-   "source_url": "https://pushsecurity.com/blog/ai-themed-fake-event-campaign-analysis",
-   "date": "2026-11-05",
-   "expiry": "2027-04-24"
-  },
-  {
-   "identifier": "google.webinar-cloud.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "push-goodguys-interview-phish-2026-11",
-   "source_url": "https://pushsecurity.com/blog/goodguys-phishing-campaign-teardown",
-   "date": "2026-11-20",
-   "expiry": "2027-05-09"
   },
   {
    "identifier": "goshshare.online",
@@ -3654,25 +2369,7 @@
    "expiry": "2027-05-14"
   },
   {
-   "identifier": "govazex.com",
-   "kind": "host",
-   "category": "scam",
-   "source_id": "recordedfuture-prediction-market-traffers-2026-10",
-   "source_url": "https://www.recordedfuture.com/research/prediction-markets-traffer-teams",
-   "date": "2026-10-29",
-   "expiry": "2027-04-17"
-  },
-  {
    "identifier": "governmentyard.cfd",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "grandfatherquiver.xyz",
    "kind": "host",
    "category": "fake-download",
    "source_id": "u42-ppi-seo-2026-09",
@@ -3691,15 +2388,6 @@
   },
   {
    "identifier": "gripcollar.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "gripsleep.xyz",
    "kind": "host",
    "category": "fake-download",
    "source_id": "u42-ppi-seo-2026-09",
@@ -3807,15 +2495,6 @@
    "expiry": "2027-04-22"
   },
   {
-   "identifier": "gta6underground.com",
-   "kind": "host",
-   "category": "scam",
-   "source_id": "netcraft-gta6-lures-2026-11",
-   "source_url": "https://www.netcraft.com/blog/how-attackers-are-capitalizing-on-the-hype-around-the-grand-theft-auto-vi-release",
-   "date": "2026-11-03",
-   "expiry": "2027-04-22"
-  },
-  {
    "identifier": "gta6world.live",
    "kind": "host",
    "category": "scam",
@@ -3834,33 +2513,6 @@
    "expiry": "2027-05-23"
   },
   {
-   "identifier": "gtavi-play.cfd",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "netcraft-gta6-clickfix-2026-12",
-   "source_url": "https://www.netcraft.com/blog/fake-gta-vi-download-use-clickfix-to-deliver-hijackloader/",
-   "date": "2026-12-04",
-   "expiry": "2027-05-23"
-  },
-  {
-   "identifier": "gtavi-play.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "netcraft-gta6-clickfix-2026-12",
-   "source_url": "https://www.netcraft.com/blog/fake-gta-vi-download-use-clickfix-to-deliver-hijackloader/",
-   "date": "2026-12-04",
-   "expiry": "2027-05-23"
-  },
-  {
-   "identifier": "gtavi.icu",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "netcraft-gta6-clickfix-2026-12",
-   "source_url": "https://www.netcraft.com/blog/fake-gta-vi-download-use-clickfix-to-deliver-hijackloader/",
-   "date": "2026-12-04",
-   "expiry": "2027-05-23"
-  },
-  {
    "identifier": "gtavi.my",
    "kind": "host",
    "category": "scam",
@@ -3868,24 +2520,6 @@
    "source_url": "https://www.netcraft.com/blog/how-attackers-are-capitalizing-on-the-hype-around-the-grand-theft-auto-vi-release",
    "date": "2026-11-03",
    "expiry": "2027-04-22"
-  },
-  {
-   "identifier": "guestnooks-homeset.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "netcraft-hospitality-phish-2026-11",
-   "source_url": "https://www.netcraft.com/blog/hospitality-phishing-cluster-uses-personalized-hotel-reservations-and-interactive-card-verification",
-   "date": "2026-11-06",
-   "expiry": "2027-04-25"
-  },
-  {
-   "identifier": "gunbear.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
   },
   {
    "identifier": "gurades-homs.com",
@@ -3906,15 +2540,6 @@
    "expiry": "2027-04-25"
   },
   {
-   "identifier": "hagosuro.lc",
-   "kind": "host",
-   "category": "fake-update",
-   "source_id": "guardio-cartjacked-2026-11",
-   "source_url": "https://guard.io/labs/cartjacked---one-in-195-online-shops-we-scanned-was-hijacked",
-   "date": "2026-11-09",
-   "expiry": "2027-04-28"
-  },
-  {
    "identifier": "hailou.ai",
    "kind": "host",
    "category": "typosquat",
@@ -3922,15 +2547,6 @@
    "source_url": "https://www.island.io/blog/typoprompting-from-ai-typos-to-malware",
    "date": "2026-11-12",
    "expiry": "2027-05-01"
-  },
-  {
-   "identifier": "hairreward.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
   },
   {
    "identifier": "haiulo.ai",
@@ -3951,15 +2567,6 @@
    "expiry": "2027-02-15"
   },
   {
-   "identifier": "haoekang.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "groupib-madape-device-code-2026-11",
-   "source_url": "https://www.group-ib.com/blog/madape/",
-   "date": "2026-11-25",
-   "expiry": "2027-05-14"
-  },
-  {
    "identifier": "haoekang.net",
    "kind": "host",
    "category": "phishing",
@@ -3967,15 +2574,6 @@
    "source_url": "https://www.group-ib.com/blog/madape/",
    "date": "2026-11-25",
    "expiry": "2027-05-14"
-  },
-  {
-   "identifier": "hatescale.info",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
   },
   {
    "identifier": "haxen.sbs",
@@ -4005,24 +2603,6 @@
    "expiry": "2027-05-14"
   },
   {
-   "identifier": "healthiron.space",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "healthy39.co",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "groupib-madape-device-code-2026-11",
-   "source_url": "https://www.group-ib.com/blog/madape/",
-   "date": "2026-11-25",
-   "expiry": "2027-05-14"
-  },
-  {
    "identifier": "healthy39.com",
    "kind": "host",
    "category": "phishing",
@@ -4030,15 +2610,6 @@
    "source_url": "https://www.group-ib.com/blog/madape/",
    "date": "2026-11-25",
    "expiry": "2027-05-14"
-  },
-  {
-   "identifier": "heritiage.org",
-   "kind": "host",
-   "category": "typosquat",
-   "source_id": "proofpoint-ta419-ai-policy-2026-10",
-   "source_url": "https://www.proofpoint.com/us/blog/threat-insight/hallucinating-credibility-china-aligned-ta419-impersonates-its-way-us-ai-policy",
-   "date": "2026-10-01",
-   "expiry": "2027-03-20"
   },
   {
    "identifier": "heritiages.org",
@@ -4059,15 +2630,6 @@
    "expiry": "2027-04-28"
   },
   {
-   "identifier": "holemuscle.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
    "identifier": "holymarket.guru",
    "kind": "host",
    "category": "scam",
@@ -4086,15 +2648,6 @@
    "expiry": "2027-02-26"
   },
   {
-   "identifier": "homefireman.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
    "identifier": "homeresbooks.com",
    "kind": "host",
    "category": "phishing",
@@ -4102,24 +2655,6 @@
    "source_url": "https://www.netcraft.com/blog/hospitality-phishing-cluster-uses-personalized-hotel-reservations-and-interactive-card-verification",
    "date": "2026-11-06",
    "expiry": "2027-04-25"
-  },
-  {
-   "identifier": "homesdowttups.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "netcraft-hospitality-phish-2026-11",
-   "source_url": "https://www.netcraft.com/blog/hospitality-phishing-cluster-uses-personalized-hotel-reservations-and-interactive-card-verification",
-   "date": "2026-11-06",
-   "expiry": "2027-04-25"
-  },
-  {
-   "identifier": "honeyfear.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
   },
   {
    "identifier": "hotelchecckrsrv-krwo.world",
@@ -4149,15 +2684,6 @@
    "expiry": "2027-05-14"
   },
   {
-   "identifier": "hubpasskey.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "gtig-unc6671-passkey-2026-08",
-   "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/unc6671-targets-financial-services-and-enterprise-cloud-environments",
-   "date": "2026-08-06",
-   "expiry": "2027-01-23"
-  },
-  {
    "identifier": "huesos.shop",
    "kind": "host",
    "category": "scam",
@@ -4165,15 +2691,6 @@
    "source_url": "https://www.recordedfuture.com/research/prediction-markets-traffer-teams",
    "date": "2026-10-29",
    "expiry": "2027-04-17"
-  },
-  {
-   "identifier": "hvacpik.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "groupib-madape-device-code-2026-11",
-   "source_url": "https://www.group-ib.com/blog/madape/",
-   "date": "2026-11-25",
-   "expiry": "2027-05-14"
   },
   {
    "identifier": "hy0zu0fuf7rc2ou5aje.live",
@@ -4203,15 +2720,6 @@
    "expiry": "2027-01-28"
   },
   {
-   "identifier": "idokta.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "gtig-unc6671-passkey-2026-08",
-   "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/unc6671-targets-financial-services-and-enterprise-cloud-environments",
-   "date": "2026-08-06",
-   "expiry": "2027-01-23"
-  },
-  {
    "identifier": "igk.filexspace.com",
    "kind": "host",
    "category": "fake-download",
@@ -4230,25 +2738,7 @@
    "expiry": "2027-02-26"
   },
   {
-   "identifier": "ilesilo.cloud",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
    "identifier": "immersive.cfd",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "groupib-madape-device-code-2026-11",
-   "source_url": "https://www.group-ib.com/blog/madape/",
-   "date": "2026-11-25",
-   "expiry": "2027-05-14"
-  },
-  {
-   "identifier": "industryspotlightreport.com",
    "kind": "host",
    "category": "phishing",
    "source_id": "groupib-madape-device-code-2026-11",
@@ -4282,24 +2772,6 @@
    "source_url": "https://www.group-ib.com/blog/madape/",
    "date": "2026-11-25",
    "expiry": "2027-05-14"
-  },
-  {
-   "identifier": "innovizeltd.net",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "groupib-madape-device-code-2026-11",
-   "source_url": "https://www.group-ib.com/blog/madape/",
-   "date": "2026-11-25",
-   "expiry": "2027-05-14"
-  },
-  {
-   "identifier": "instrumentvolcano.space",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
   },
   {
    "identifier": "interseq.at",
@@ -4338,15 +2810,6 @@
    "expiry": "2027-05-14"
   },
   {
-   "identifier": "ircjunx.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "groupib-madape-device-code-2026-11",
-   "source_url": "https://www.group-ib.com/blog/madape/",
-   "date": "2026-11-25",
-   "expiry": "2027-05-14"
-  },
-  {
    "identifier": "ircjunx.net",
    "kind": "host",
    "category": "phishing",
@@ -4357,15 +2820,6 @@
   },
   {
    "identifier": "itencrypted.co",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "groupib-madape-device-code-2026-11",
-   "source_url": "https://www.group-ib.com/blog/madape/",
-   "date": "2026-11-25",
-   "expiry": "2027-05-14"
-  },
-  {
-   "identifier": "itencrypted.com",
    "kind": "host",
    "category": "phishing",
    "source_id": "groupib-madape-device-code-2026-11",
@@ -4410,15 +2864,6 @@
    "expiry": "2027-03-26"
   },
   {
-   "identifier": "jona-construction.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "groupib-madape-device-code-2026-11",
-   "source_url": "https://www.group-ib.com/blog/madape/",
-   "date": "2026-11-25",
-   "expiry": "2027-05-14"
-  },
-  {
    "identifier": "jr.kejhkj.com",
    "kind": "host",
    "category": "fake-download",
@@ -4455,15 +2900,6 @@
    "expiry": "2027-05-14"
   },
   {
-   "identifier": "kecifang.net",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "groupib-madape-device-code-2026-11",
-   "source_url": "https://www.group-ib.com/blog/madape/",
-   "date": "2026-11-25",
-   "expiry": "2027-05-14"
-  },
-  {
    "identifier": "kemalradio.com",
    "kind": "host",
    "category": "phishing",
@@ -4471,24 +2907,6 @@
    "source_url": "https://www.group-ib.com/blog/madape/",
    "date": "2026-11-25",
    "expiry": "2027-05-14"
-  },
-  {
-   "identifier": "keyokta.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "gtig-unc6671-passkey-2026-08",
-   "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/unc6671-targets-financial-services-and-enterprise-cloud-environments",
-   "date": "2026-08-06",
-   "expiry": "2027-01-23"
-  },
-  {
-   "identifier": "keysyncos.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "gtig-unc6671-passkey-2026-08",
-   "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/unc6671-targets-financial-services-and-enterprise-cloud-environments",
-   "date": "2026-08-06",
-   "expiry": "2027-01-23"
   },
   {
    "identifier": "kiling.ai",
@@ -4509,25 +2927,7 @@
    "expiry": "2027-04-17"
   },
   {
-   "identifier": "kittenschalk.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
    "identifier": "kittensgrade.cfd",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "kittensrobin.info",
    "kind": "host",
    "category": "fake-download",
    "source_id": "u42-ppi-seo-2026-09",
@@ -4581,24 +2981,6 @@
    "expiry": "2027-05-14"
   },
   {
-   "identifier": "koenig-usa.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "groupib-madape-device-code-2026-11",
-   "source_url": "https://www.group-ib.com/blog/madape/",
-   "date": "2026-11-25",
-   "expiry": "2027-05-14"
-  },
-  {
-   "identifier": "landerror.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
    "identifier": "latoem.biz",
    "kind": "host",
    "category": "fake-update",
@@ -4635,24 +3017,6 @@
    "expiry": "2027-01-22"
   },
   {
-   "identifier": "lesilo.cloud",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "lifeatspotify.interviewhubexperts.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "push-goodguys-interview-phish-2026-11",
-   "source_url": "https://pushsecurity.com/blog/goodguys-phishing-campaign-teardown",
-   "date": "2026-11-20",
-   "expiry": "2027-05-09"
-  },
-  {
    "identifier": "lifeatspotify.researchsessions.com",
    "kind": "host",
    "category": "phishing",
@@ -4672,15 +3036,6 @@
   },
   {
    "identifier": "liptendency.info",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "liquidtoes.xyz",
    "kind": "host",
    "category": "fake-download",
    "source_id": "u42-ppi-seo-2026-09",
@@ -4725,33 +3080,6 @@
    "expiry": "2027-05-14"
   },
   {
-   "identifier": "liveoakfarmsllc.net",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "groupib-madape-device-code-2026-11",
-   "source_url": "https://www.group-ib.com/blog/madape/",
-   "date": "2026-11-25",
-   "expiry": "2027-05-14"
-  },
-  {
-   "identifier": "lockettrail.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "login.adsbillinghub.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "push-goodguys-interview-phish-2026-11",
-   "source_url": "https://pushsecurity.com/blog/goodguys-phishing-campaign-teardown",
-   "date": "2026-11-20",
-   "expiry": "2027-05-09"
-  },
-  {
    "identifier": "login.wbdssologin.app",
    "kind": "host",
    "category": "phishing",
@@ -4770,34 +3098,7 @@
    "expiry": "2027-04-24"
   },
   {
-   "identifier": "lootwox.com",
-   "kind": "host",
-   "category": "scam",
-   "source_id": "recordedfuture-prediction-market-traffers-2026-10",
-   "source_url": "https://www.recordedfuture.com/research/prediction-markets-traffer-teams",
-   "date": "2026-10-29",
-   "expiry": "2027-04-17"
-  },
-  {
-   "identifier": "lumberbaseball.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
    "identifier": "lvborses.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "groupib-madape-device-code-2026-11",
-   "source_url": "https://www.group-ib.com/blog/madape/",
-   "date": "2026-11-25",
-   "expiry": "2027-05-14"
-  },
-  {
-   "identifier": "lvborses.net",
    "kind": "host",
    "category": "phishing",
    "source_id": "groupib-madape-device-code-2026-11",
@@ -4851,15 +3152,6 @@
    "expiry": "2027-05-29"
   },
   {
-   "identifier": "makepasskey.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "gtig-unc6671-passkey-2026-08",
-   "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/unc6671-targets-financial-services-and-enterprise-cloud-environments",
-   "date": "2026-08-06",
-   "expiry": "2027-01-23"
-  },
-  {
    "identifier": "mangocloudfile.com",
    "kind": "host",
    "category": "fake-download",
@@ -4887,15 +3179,6 @@
    "expiry": "2027-05-14"
   },
   {
-   "identifier": "memorycompany.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
    "identifier": "memuemulator.ru",
    "kind": "host",
    "category": "fake-download",
@@ -4903,15 +3186,6 @@
    "source_url": "https://www.malwarebytes.com/blog/threat-intel/2026/08/41-deceptive-download-sites-show-a-real-link-then-send-you-somewhere-else",
    "date": "2026-08-19",
    "expiry": "2027-02-15"
-  },
-  {
-   "identifier": "micesisters.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
   },
   {
    "identifier": "midj0urney.org",
@@ -4932,15 +3206,6 @@
    "expiry": "2027-02-26"
   },
   {
-   "identifier": "milkname.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
    "identifier": "mindmoster.com.cn",
    "kind": "host",
    "category": "fake-download",
@@ -4948,24 +3213,6 @@
    "source_url": "https://www.microsoft.com/en-us/security/blog/2026/09/01/counterfeit-installers-system-compromise-tracking-deceptive-software-download-campaign/",
    "date": "2026-09-01",
    "expiry": "2027-02-28"
-  },
-  {
-   "identifier": "minuteblade.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "monzoslots.life",
-   "kind": "host",
-   "category": "scam",
-   "source_id": "netcraft-branded-gambling-2026-07",
-   "source_url": "https://www.netcraft.com/blog/branded-gambling-campaigns-how-scammers-are-exploiting-trusted-brands",
-   "date": "2026-07-02",
-   "expiry": "2026-12-19"
   },
   {
    "identifier": "mountainsurprise.cfd",
@@ -4995,51 +3242,6 @@
    "expiry": "2027-03-20"
   },
   {
-   "identifier": "mspasskey.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "gtig-unc6671-passkey-2026-08",
-   "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/unc6671-targets-financial-services-and-enterprise-cloud-environments",
-   "date": "2026-08-06",
-   "expiry": "2027-01-23"
-  },
-  {
-   "identifier": "muskspacexipo.com",
-   "kind": "host",
-   "category": "scam",
-   "source_id": "netcraft-spacex-ipo-scam-2026-07",
-   "source_url": "https://www.netcraft.com/blog/fake-tax-forms-spacex-ipo-offer",
-   "date": "2026-07-15",
-   "expiry": "2027-01-01"
-  },
-  {
-   "identifier": "muskspacexipo.vip",
-   "kind": "host",
-   "category": "scam",
-   "source_id": "netcraft-spacex-ipo-scam-2026-07",
-   "source_url": "https://www.netcraft.com/blog/fake-tax-forms-spacex-ipo-offer",
-   "date": "2026-07-15",
-   "expiry": "2027-01-01"
-  },
-  {
-   "identifier": "myaccountsecurity.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "gtig-unc6671-passkey-2026-08",
-   "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/unc6671-targets-financial-services-and-enterprise-cloud-environments",
-   "date": "2026-08-06",
-   "expiry": "2027-01-23"
-  },
-  {
-   "identifier": "myconnectkey.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "gtig-unc6671-passkey-2026-08",
-   "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/unc6671-targets-financial-services-and-enterprise-cloud-environments",
-   "date": "2026-08-06",
-   "expiry": "2027-01-23"
-  },
-  {
    "identifier": "mygta6.icu",
    "kind": "host",
    "category": "scam",
@@ -5058,34 +3260,7 @@
    "expiry": "2027-02-15"
   },
   {
-   "identifier": "mynewpasskey.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "gtig-unc6671-passkey-2026-08",
-   "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/unc6671-targets-financial-services-and-enterprise-cloud-environments",
-   "date": "2026-08-06",
-   "expiry": "2027-01-23"
-  },
-  {
    "identifier": "myoktasso.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "gtig-unc6671-passkey-2026-08",
-   "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/unc6671-targets-financial-services-and-enterprise-cloud-environments",
-   "date": "2026-08-06",
-   "expiry": "2027-01-23"
-  },
-  {
-   "identifier": "mypasskeyid.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "gtig-unc6671-passkey-2026-08",
-   "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/unc6671-targets-financial-services-and-enterprise-cloud-environments",
-   "date": "2026-08-06",
-   "expiry": "2027-01-23"
-  },
-  {
-   "identifier": "mypasskeysso.com",
    "kind": "host",
    "category": "phishing",
    "source_id": "gtig-unc6671-passkey-2026-08",
@@ -5103,33 +3278,6 @@
    "expiry": "2027-03-20"
   },
   {
-   "identifier": "mysecurepasskey.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "gtig-unc6671-passkey-2026-08",
-   "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/unc6671-targets-financial-services-and-enterprise-cloud-environments",
-   "date": "2026-08-06",
-   "expiry": "2027-01-23"
-  },
-  {
-   "identifier": "myssopasskey.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "gtig-unc6671-passkey-2026-08",
-   "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/unc6671-targets-financial-services-and-enterprise-cloud-environments",
-   "date": "2026-08-06",
-   "expiry": "2027-01-23"
-  },
-  {
-   "identifier": "mytrackups.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "fortinet-holiday-threats-2026-11",
-   "source_url": "https://www.fortinet.com/content/dam/fortinet/assets/threat-reports/threat-report-holiday-season-cyber-2026.pdf",
-   "date": "2026-11-24",
-   "expiry": "2027-05-13"
-  },
-  {
    "identifier": "n7b8t85zsg.com",
    "kind": "host",
    "category": "fake-download",
@@ -5140,33 +3288,6 @@
   },
   {
    "identifier": "ncclouds.co",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "groupib-madape-device-code-2026-11",
-   "source_url": "https://www.group-ib.com/blog/madape/",
-   "date": "2026-11-25",
-   "expiry": "2027-05-14"
-  },
-  {
-   "identifier": "ncclouds.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "groupib-madape-device-code-2026-11",
-   "source_url": "https://www.group-ib.com/blog/madape/",
-   "date": "2026-11-25",
-   "expiry": "2027-05-14"
-  },
-  {
-   "identifier": "ncheck-brows.beer",
-   "kind": "host",
-   "category": "fake-update",
-   "source_id": "guardio-cartjacked-2026-11",
-   "source_url": "https://guard.io/labs/cartjacked---one-in-195-online-shops-we-scanned-was-hijacked",
-   "date": "2026-11-09",
-   "expiry": "2027-04-28"
-  },
-  {
-   "identifier": "nctravelme.com",
    "kind": "host",
    "category": "phishing",
    "source_id": "groupib-madape-device-code-2026-11",
@@ -5220,24 +3341,6 @@
    "expiry": "2027-05-11"
   },
   {
-   "identifier": "newpasskey.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "gtig-unc6671-passkey-2026-08",
-   "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/unc6671-targets-financial-services-and-enterprise-cloud-environments",
-   "date": "2026-08-06",
-   "expiry": "2027-01-23"
-  },
-  {
-   "identifier": "nextconfirmationlogin.officegocrqb.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "push-ai-fake-event-2026-11",
-   "source_url": "https://pushsecurity.com/blog/ai-themed-fake-event-campaign-analysis",
-   "date": "2026-11-05",
-   "expiry": "2027-04-24"
-  },
-  {
    "identifier": "nngresearch.com",
    "kind": "host",
    "category": "phishing",
@@ -5263,24 +3366,6 @@
    "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
    "date": "2026-09-09",
    "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "northbox.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "notion-brown.com",
-   "kind": "host",
-   "category": "scam",
-   "source_id": "guardio-cartjacked-2026-11",
-   "source_url": "https://guard.io/labs/cartjacked---one-in-195-online-shops-we-scanned-was-hijacked",
-   "date": "2026-11-09",
-   "expiry": "2027-04-28"
   },
   {
    "identifier": "nsboards.com",
@@ -5319,15 +3404,6 @@
    "expiry": "2027-05-14"
   },
   {
-   "identifier": "nysndigital.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "groupib-madape-device-code-2026-11",
-   "source_url": "https://www.group-ib.com/blog/madape/",
-   "date": "2026-11-25",
-   "expiry": "2027-05-14"
-  },
-  {
    "identifier": "offcevent-login.com",
    "kind": "host",
    "category": "phishing",
@@ -5346,15 +3422,6 @@
    "expiry": "2027-04-24"
   },
   {
-   "identifier": "officegocrqb.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "push-ai-fake-event-2026-11",
-   "source_url": "https://pushsecurity.com/blog/ai-themed-fake-event-campaign-analysis",
-   "date": "2026-11-05",
-   "expiry": "2027-04-24"
-  },
-  {
    "identifier": "ogqw9cpz7t7et3j1rur.live",
    "kind": "host",
    "category": "scam",
@@ -5362,24 +3429,6 @@
    "source_url": "https://www.netcraft.com/blog/fake-tax-forms-spacex-ipo-offer",
    "date": "2026-07-15",
    "expiry": "2027-01-01"
-  },
-  {
-   "identifier": "oktaenroll.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "gtig-unc6671-passkey-2026-08",
-   "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/unc6671-targets-financial-services-and-enterprise-cloud-environments",
-   "date": "2026-08-06",
-   "expiry": "2027-01-23"
-  },
-  {
-   "identifier": "oktaportalsso.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "gtig-unc6671-passkey-2026-08",
-   "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/unc6671-targets-financial-services-and-enterprise-cloud-environments",
-   "date": "2026-08-06",
-   "expiry": "2027-01-23"
   },
   {
    "identifier": "onecloudfilesync.com",
@@ -5445,15 +3494,6 @@
    "expiry": "2027-04-17"
   },
   {
-   "identifier": "oraculus.live",
-   "kind": "host",
-   "category": "scam",
-   "source_id": "recordedfuture-prediction-market-traffers-2026-10",
-   "source_url": "https://www.recordedfuture.com/research/prediction-markets-traffer-teams",
-   "date": "2026-10-29",
-   "expiry": "2027-04-17"
-  },
-  {
    "identifier": "orangesmartfile.com",
    "kind": "host",
    "category": "fake-download",
@@ -5461,24 +3501,6 @@
    "source_url": "https://www.microsoft.com/en-us/security/blog/2026/08/05/macos-clickfix-campaign-learned-hide/",
    "date": "2026-08-05",
    "expiry": "2027-01-22"
-  },
-  {
-   "identifier": "oskeyconnect.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "gtig-unc6671-passkey-2026-08",
-   "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/unc6671-targets-financial-services-and-enterprise-cloud-environments",
-   "date": "2026-08-06",
-   "expiry": "2027-01-23"
-  },
-  {
-   "identifier": "oskeysync.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "gtig-unc6671-passkey-2026-08",
-   "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/unc6671-targets-financial-services-and-enterprise-cloud-environments",
-   "date": "2026-08-06",
-   "expiry": "2027-01-23"
   },
   {
    "identifier": "osnenfae.xyz",
@@ -5499,24 +3521,6 @@
    "expiry": "2027-05-05"
   },
   {
-   "identifier": "outagerestored.sbs",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "microsoft-m365-outage-phish-2026-11",
-   "source_url": "https://www.microsoft.com/en-us/security/blog/2026/11/16/high-volume-phishing-campaign-uses-microsoft-365-outage-lures-target-multiple-industry-sectors-2/",
-   "date": "2026-11-16",
-   "expiry": "2027-05-05"
-  },
-  {
-   "identifier": "paid-interview-portal.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "push-goodguys-interview-phish-2026-11",
-   "source_url": "https://pushsecurity.com/blog/goodguys-phishing-campaign-teardown",
-   "date": "2026-11-20",
-   "expiry": "2027-05-09"
-  },
-  {
    "identifier": "paintdotnet.ru",
    "kind": "host",
    "category": "fake-download",
@@ -5524,15 +3528,6 @@
    "source_url": "https://www.malwarebytes.com/blog/threat-intel/2026/08/41-deceptive-download-sites-show-a-real-link-then-send-you-somewhere-else",
    "date": "2026-08-19",
    "expiry": "2027-02-15"
-  },
-  {
-   "identifier": "pallas-records.biz",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "groupib-madape-device-code-2026-11",
-   "source_url": "https://www.group-ib.com/blog/madape/",
-   "date": "2026-11-25",
-   "expiry": "2027-05-14"
   },
   {
    "identifier": "pallas-records.com",
@@ -5553,15 +3548,6 @@
    "expiry": "2027-05-14"
   },
   {
-   "identifier": "partpipe.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
    "identifier": "partyfriends.cfd",
    "kind": "host",
    "category": "fake-download",
@@ -5580,42 +3566,6 @@
    "expiry": "2027-02-26"
   },
   {
-   "identifier": "passkey-check.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "gtig-unc6671-passkey-2026-08",
-   "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/unc6671-targets-financial-services-and-enterprise-cloud-environments",
-   "date": "2026-08-06",
-   "expiry": "2027-01-23"
-  },
-  {
-   "identifier": "passkey-connect.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "gtig-unc6671-passkey-2026-08",
-   "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/unc6671-targets-financial-services-and-enterprise-cloud-environments",
-   "date": "2026-08-06",
-   "expiry": "2027-01-23"
-  },
-  {
-   "identifier": "passkey-enable.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "gtig-unc6671-passkey-2026-08",
-   "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/unc6671-targets-financial-services-and-enterprise-cloud-environments",
-   "date": "2026-08-06",
-   "expiry": "2027-01-23"
-  },
-  {
-   "identifier": "passkey-portal.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "gtig-unc6671-passkey-2026-08",
-   "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/unc6671-targets-financial-services-and-enterprise-cloud-environments",
-   "date": "2026-08-06",
-   "expiry": "2027-01-23"
-  },
-  {
    "identifier": "passkey-setup.com",
    "kind": "host",
    "category": "phishing",
@@ -5625,187 +3575,7 @@
    "expiry": "2027-01-23"
   },
   {
-   "identifier": "passkeyactivation.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "gtig-unc6671-passkey-2026-08",
-   "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/unc6671-targets-financial-services-and-enterprise-cloud-environments",
-   "date": "2026-08-06",
-   "expiry": "2027-01-23"
-  },
-  {
    "identifier": "passkeyadd.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "gtig-unc6671-passkey-2026-08",
-   "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/unc6671-targets-financial-services-and-enterprise-cloud-environments",
-   "date": "2026-08-06",
-   "expiry": "2027-01-23"
-  },
-  {
-   "identifier": "passkeycenter.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "gtig-unc6671-passkey-2026-08",
-   "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/unc6671-targets-financial-services-and-enterprise-cloud-environments",
-   "date": "2026-08-06",
-   "expiry": "2027-01-23"
-  },
-  {
-   "identifier": "passkeycreate.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "gtig-unc6671-passkey-2026-08",
-   "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/unc6671-targets-financial-services-and-enterprise-cloud-environments",
-   "date": "2026-08-06",
-   "expiry": "2027-01-23"
-  },
-  {
-   "identifier": "passkeycreator.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "gtig-unc6671-passkey-2026-08",
-   "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/unc6671-targets-financial-services-and-enterprise-cloud-environments",
-   "date": "2026-08-06",
-   "expiry": "2027-01-23"
-  },
-  {
-   "identifier": "passkeydeploy.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "gtig-unc6671-passkey-2026-08",
-   "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/unc6671-targets-financial-services-and-enterprise-cloud-environments",
-   "date": "2026-08-06",
-   "expiry": "2027-01-23"
-  },
-  {
-   "identifier": "passkeyenable.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "gtig-unc6671-passkey-2026-08",
-   "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/unc6671-targets-financial-services-and-enterprise-cloud-environments",
-   "date": "2026-08-06",
-   "expiry": "2027-01-23"
-  },
-  {
-   "identifier": "passkeyenroll.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "gtig-unc6671-passkey-2026-08",
-   "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/unc6671-targets-financial-services-and-enterprise-cloud-environments",
-   "date": "2026-08-06",
-   "expiry": "2027-01-23"
-  },
-  {
-   "identifier": "passkeyhelpdesk.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "gtig-unc6671-passkey-2026-08",
-   "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/unc6671-targets-financial-services-and-enterprise-cloud-environments",
-   "date": "2026-08-06",
-   "expiry": "2027-01-23"
-  },
-  {
-   "identifier": "passkeymfa.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "gtig-unc6671-passkey-2026-08",
-   "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/unc6671-targets-financial-services-and-enterprise-cloud-environments",
-   "date": "2026-08-06",
-   "expiry": "2027-01-23"
-  },
-  {
-   "identifier": "passkeyms.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "gtig-unc6671-passkey-2026-08",
-   "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/unc6671-targets-financial-services-and-enterprise-cloud-environments",
-   "date": "2026-08-06",
-   "expiry": "2027-01-23"
-  },
-  {
-   "identifier": "passkeyokta.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "gtig-unc6671-passkey-2026-08",
-   "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/unc6671-targets-financial-services-and-enterprise-cloud-environments",
-   "date": "2026-08-06",
-   "expiry": "2027-01-23"
-  },
-  {
-   "identifier": "passkeyportal.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "gtig-unc6671-passkey-2026-08",
-   "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/unc6671-targets-financial-services-and-enterprise-cloud-environments",
-   "date": "2026-08-06",
-   "expiry": "2027-01-23"
-  },
-  {
-   "identifier": "passkeyportalsetup.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "gtig-unc6671-passkey-2026-08",
-   "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/unc6671-targets-financial-services-and-enterprise-cloud-environments",
-   "date": "2026-08-06",
-   "expiry": "2027-01-23"
-  },
-  {
-   "identifier": "passkeyregister.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "gtig-unc6671-passkey-2026-08",
-   "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/unc6671-targets-financial-services-and-enterprise-cloud-environments",
-   "date": "2026-08-06",
-   "expiry": "2027-01-23"
-  },
-  {
-   "identifier": "passkeyregistration.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "gtig-unc6671-passkey-2026-08",
-   "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/unc6671-targets-financial-services-and-enterprise-cloud-environments",
-   "date": "2026-08-06",
-   "expiry": "2027-01-23"
-  },
-  {
-   "identifier": "passkeyrollout.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "gtig-unc6671-passkey-2026-08",
-   "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/unc6671-targets-financial-services-and-enterprise-cloud-environments",
-   "date": "2026-08-06",
-   "expiry": "2027-01-23"
-  },
-  {
-   "identifier": "passkeyset.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "gtig-unc6671-passkey-2026-08",
-   "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/unc6671-targets-financial-services-and-enterprise-cloud-environments",
-   "date": "2026-08-06",
-   "expiry": "2027-01-23"
-  },
-  {
-   "identifier": "passkeystatus.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "gtig-unc6671-passkey-2026-08",
-   "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/unc6671-targets-financial-services-and-enterprise-cloud-environments",
-   "date": "2026-08-06",
-   "expiry": "2027-01-23"
-  },
-  {
-   "identifier": "passkeysupport.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "gtig-unc6671-passkey-2026-08",
-   "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/unc6671-targets-financial-services-and-enterprise-cloud-environments",
-   "date": "2026-08-06",
-   "expiry": "2027-01-23"
-  },
-  {
-   "identifier": "passkeyuser.com",
    "kind": "host",
    "category": "phishing",
    "source_id": "gtig-unc6671-passkey-2026-08",
@@ -5850,24 +3620,6 @@
    "expiry": "2027-05-14"
   },
   {
-   "identifier": "peacejewel.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "peacetongue.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
    "identifier": "perplecity.ai",
    "kind": "host",
    "category": "typosquat",
@@ -5904,15 +3656,6 @@
    "expiry": "2027-05-01"
   },
   {
-   "identifier": "petminister.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
    "identifier": "pictureporter.cfd",
    "kind": "host",
    "category": "fake-download",
@@ -5940,15 +3683,6 @@
    "expiry": "2027-05-14"
   },
   {
-   "identifier": "pizzasthread.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
    "identifier": "planer7.com",
    "kind": "host",
    "category": "phishing",
@@ -5958,45 +3692,9 @@
    "expiry": "2027-05-14"
   },
   {
-   "identifier": "planer7.online",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "groupib-madape-device-code-2026-11",
-   "source_url": "https://www.group-ib.com/blog/madape/",
-   "date": "2026-11-25",
-   "expiry": "2027-05-14"
-  },
-  {
-   "identifier": "play-gta6.top",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "netcraft-gta6-clickfix-2026-12",
-   "source_url": "https://www.netcraft.com/blog/fake-gta-vi-download-use-clickfix-to-deliver-hijackloader/",
-   "date": "2026-12-04",
-   "expiry": "2027-05-23"
-  },
-  {
-   "identifier": "pleasurewaves.info",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
    "identifier": "plexocade.com",
    "kind": "host",
    "category": "scam",
-   "source_id": "recordedfuture-prediction-market-traffers-2026-10",
-   "source_url": "https://www.recordedfuture.com/research/prediction-markets-traffer-teams",
-   "date": "2026-10-29",
-   "expiry": "2027-04-17"
-  },
-  {
-   "identifier": "plmrkt.com",
-   "kind": "host",
-   "category": "typosquat",
    "source_id": "recordedfuture-prediction-market-traffers-2026-10",
    "source_url": "https://www.recordedfuture.com/research/prediction-markets-traffer-teams",
    "date": "2026-10-29",
@@ -6015,24 +3713,6 @@
    "identifier": "polidex.cc",
    "kind": "host",
    "category": "scam",
-   "source_id": "recordedfuture-prediction-market-traffers-2026-10",
-   "source_url": "https://www.recordedfuture.com/research/prediction-markets-traffer-teams",
-   "date": "2026-10-29",
-   "expiry": "2027-04-17"
-  },
-  {
-   "identifier": "polix.cc",
-   "kind": "host",
-   "category": "scam",
-   "source_id": "recordedfuture-prediction-market-traffers-2026-10",
-   "source_url": "https://www.recordedfuture.com/research/prediction-markets-traffer-teams",
-   "date": "2026-10-29",
-   "expiry": "2027-04-17"
-  },
-  {
-   "identifier": "pollymarket.world",
-   "kind": "host",
-   "category": "typosquat",
    "source_id": "recordedfuture-prediction-market-traffers-2026-10",
    "source_url": "https://www.recordedfuture.com/research/prediction-markets-traffer-teams",
    "date": "2026-10-29",
@@ -6066,15 +3746,6 @@
    "expiry": "2027-04-17"
   },
   {
-   "identifier": "polycore.cc",
-   "kind": "host",
-   "category": "scam",
-   "source_id": "recordedfuture-prediction-market-traffers-2026-10",
-   "source_url": "https://www.recordedfuture.com/research/prediction-markets-traffer-teams",
-   "date": "2026-10-29",
-   "expiry": "2027-04-17"
-  },
-  {
    "identifier": "polycore.club",
    "kind": "host",
    "category": "scam",
@@ -6084,25 +3755,7 @@
    "expiry": "2027-04-17"
   },
   {
-   "identifier": "polydep.com",
-   "kind": "host",
-   "category": "scam",
-   "source_id": "recordedfuture-prediction-market-traffers-2026-10",
-   "source_url": "https://www.recordedfuture.com/research/prediction-markets-traffer-teams",
-   "date": "2026-10-29",
-   "expiry": "2027-04-17"
-  },
-  {
    "identifier": "polydexy.com",
-   "kind": "host",
-   "category": "scam",
-   "source_id": "recordedfuture-prediction-market-traffers-2026-10",
-   "source_url": "https://www.recordedfuture.com/research/prediction-markets-traffer-teams",
-   "date": "2026-10-29",
-   "expiry": "2027-04-17"
-  },
-  {
-   "identifier": "polyfucked.top",
    "kind": "host",
    "category": "scam",
    "source_id": "recordedfuture-prediction-market-traffers-2026-10",
@@ -6129,33 +3782,6 @@
    "expiry": "2027-04-17"
   },
   {
-   "identifier": "polymak.cc",
-   "kind": "host",
-   "category": "scam",
-   "source_id": "recordedfuture-prediction-market-traffers-2026-10",
-   "source_url": "https://www.recordedfuture.com/research/prediction-markets-traffer-teams",
-   "date": "2026-10-29",
-   "expiry": "2027-04-17"
-  },
-  {
-   "identifier": "polymarket-labs.click",
-   "kind": "host",
-   "category": "typosquat",
-   "source_id": "recordedfuture-prediction-market-traffers-2026-10",
-   "source_url": "https://www.recordedfuture.com/research/prediction-markets-traffer-teams",
-   "date": "2026-10-29",
-   "expiry": "2027-04-17"
-  },
-  {
-   "identifier": "polymarket.atlascore",
-   "kind": "host",
-   "category": "scam",
-   "source_id": "recordedfuture-prediction-market-traffers-2026-10",
-   "source_url": "https://www.recordedfuture.com/research/prediction-markets-traffer-teams",
-   "date": "2026-10-29",
-   "expiry": "2027-04-17"
-  },
-  {
    "identifier": "polymarket.casino",
    "kind": "host",
    "category": "typosquat",
@@ -6174,15 +3800,6 @@
    "expiry": "2027-04-17"
   },
   {
-   "identifier": "polymeet.cc",
-   "kind": "host",
-   "category": "scam",
-   "source_id": "recordedfuture-prediction-market-traffers-2026-10",
-   "source_url": "https://www.recordedfuture.com/research/prediction-markets-traffer-teams",
-   "date": "2026-10-29",
-   "expiry": "2027-04-17"
-  },
-  {
    "identifier": "polymrkt.cc",
    "kind": "host",
    "category": "typosquat",
@@ -6195,15 +3812,6 @@
    "identifier": "polymusk.net",
    "kind": "host",
    "category": "scam",
-   "source_id": "recordedfuture-prediction-market-traffers-2026-10",
-   "source_url": "https://www.recordedfuture.com/research/prediction-markets-traffer-teams",
-   "date": "2026-10-29",
-   "expiry": "2027-04-17"
-  },
-  {
-   "identifier": "polyrnarket.vip",
-   "kind": "host",
-   "category": "typosquat",
    "source_id": "recordedfuture-prediction-market-traffers-2026-10",
    "source_url": "https://www.recordedfuture.com/research/prediction-markets-traffer-teams",
    "date": "2026-10-29",
@@ -6237,15 +3845,6 @@
    "expiry": "2027-04-17"
   },
   {
-   "identifier": "polyweb.cc",
-   "kind": "host",
-   "category": "scam",
-   "source_id": "recordedfuture-prediction-market-traffers-2026-10",
-   "source_url": "https://www.recordedfuture.com/research/prediction-markets-traffer-teams",
-   "date": "2026-10-29",
-   "expiry": "2027-04-17"
-  },
-  {
    "identifier": "polyxchange.net",
    "kind": "host",
    "category": "scam",
@@ -6253,24 +3852,6 @@
    "source_url": "https://www.recordedfuture.com/research/prediction-markets-traffer-teams",
    "date": "2026-10-29",
    "expiry": "2027-04-17"
-  },
-  {
-   "identifier": "polyxmarket.com",
-   "kind": "host",
-   "category": "scam",
-   "source_id": "recordedfuture-prediction-market-traffers-2026-10",
-   "source_url": "https://www.recordedfuture.com/research/prediction-markets-traffer-teams",
-   "date": "2026-10-29",
-   "expiry": "2027-04-17"
-  },
-  {
-   "identifier": "popcornregret.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
   },
   {
    "identifier": "poppyplaytimeplay.ru",
@@ -6282,79 +3863,7 @@
    "expiry": "2027-02-15"
   },
   {
-   "identifier": "portalpasskey.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "gtig-unc6671-passkey-2026-08",
-   "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/unc6671-targets-financial-services-and-enterprise-cloud-environments",
-   "date": "2026-08-06",
-   "expiry": "2027-01-23"
-  },
-  {
-   "identifier": "portalsetuphub.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "gtig-unc6671-passkey-2026-08",
-   "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/unc6671-targets-financial-services-and-enterprise-cloud-environments",
-   "date": "2026-08-06",
-   "expiry": "2027-01-23"
-  },
-  {
-   "identifier": "porterdebt.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "powerbushes.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "powerlivings.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "groupib-madape-device-code-2026-11",
-   "source_url": "https://www.group-ib.com/blog/madape/",
-   "date": "2026-11-25",
-   "expiry": "2027-05-14"
-  },
-  {
    "identifier": "prdct.cc",
-   "kind": "host",
-   "category": "scam",
-   "source_id": "recordedfuture-prediction-market-traffers-2026-10",
-   "source_url": "https://www.recordedfuture.com/research/prediction-markets-traffer-teams",
-   "date": "2026-10-29",
-   "expiry": "2027-04-17"
-  },
-  {
-   "identifier": "prdect.lat",
-   "kind": "host",
-   "category": "scam",
-   "source_id": "recordedfuture-prediction-market-traffers-2026-10",
-   "source_url": "https://www.recordedfuture.com/research/prediction-markets-traffer-teams",
-   "date": "2026-10-29",
-   "expiry": "2027-04-17"
-  },
-  {
-   "identifier": "predicate.cc",
-   "kind": "host",
-   "category": "scam",
-   "source_id": "recordedfuture-prediction-market-traffers-2026-10",
-   "source_url": "https://www.recordedfuture.com/research/prediction-markets-traffer-teams",
-   "date": "2026-10-29",
-   "expiry": "2027-04-17"
-  },
-  {
-   "identifier": "predicate.club",
    "kind": "host",
    "category": "scam",
    "source_id": "recordedfuture-prediction-market-traffers-2026-10",
@@ -6435,24 +3944,6 @@
    "expiry": "2027-04-17"
   },
   {
-   "identifier": "predictum.app",
-   "kind": "host",
-   "category": "scam",
-   "source_id": "recordedfuture-prediction-market-traffers-2026-10",
-   "source_url": "https://www.recordedfuture.com/research/prediction-markets-traffer-teams",
-   "date": "2026-10-29",
-   "expiry": "2027-04-17"
-  },
-  {
-   "identifier": "predictum.cc",
-   "kind": "host",
-   "category": "scam",
-   "source_id": "recordedfuture-prediction-market-traffers-2026-10",
-   "source_url": "https://www.recordedfuture.com/research/prediction-markets-traffer-teams",
-   "date": "2026-10-29",
-   "expiry": "2027-04-17"
-  },
-  {
    "identifier": "predictum.pro",
    "kind": "host",
    "category": "scam",
@@ -6507,15 +3998,6 @@
    "expiry": "2027-05-01"
   },
   {
-   "identifier": "profitfact.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
    "identifier": "prognozland.com",
    "kind": "host",
    "category": "scam",
@@ -6532,15 +4014,6 @@
    "source_url": "https://www.group-ib.com/blog/madape/",
    "date": "2026-11-25",
    "expiry": "2027-05-14"
-  },
-  {
-   "identifier": "prosetoothbrush.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
   },
   {
    "identifier": "protectionwire.com",
@@ -6606,15 +4079,6 @@
    "expiry": "2027-03-20"
   },
   {
-   "identifier": "quincepage.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
    "identifier": "railroad-boot.com",
    "kind": "host",
    "category": "scam",
@@ -6622,24 +4086,6 @@
    "source_url": "https://guard.io/labs/cartjacked---one-in-195-online-shops-we-scanned-was-hijacked",
    "date": "2026-11-09",
    "expiry": "2027-04-28"
-  },
-  {
-   "identifier": "raintexture.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "rakepurpose.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
   },
   {
    "identifier": "rapid-craft567.com",
@@ -6669,51 +4115,6 @@
    "expiry": "2027-02-15"
   },
   {
-   "identifier": "readingscience.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "reasonachiever.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "recessgiraffe.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "recordhistory.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "redeemgiftcard.info",
-   "kind": "host",
-   "category": "scam",
-   "source_id": "fortinet-holiday-threats-2026-11",
-   "source_url": "https://www.fortinet.com/content/dam/fortinet/assets/threat-reports/threat-report-holiday-season-cyber-2026.pdf",
-   "date": "2026-11-24",
-   "expiry": "2027-05-13"
-  },
-  {
    "identifier": "redelivery-usps.com",
    "kind": "host",
    "category": "phishing",
@@ -6732,15 +4133,6 @@
    "expiry": "2027-04-24"
   },
   {
-   "identifier": "registerpasskey.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "gtig-unc6671-passkey-2026-08",
-   "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/unc6671-targets-financial-services-and-enterprise-cloud-environments",
-   "date": "2026-08-06",
-   "expiry": "2027-01-23"
-  },
-  {
    "identifier": "regorganize.ru",
    "kind": "host",
    "category": "fake-download",
@@ -6748,15 +4140,6 @@
    "source_url": "https://www.malwarebytes.com/blog/threat-intel/2026/08/41-deceptive-download-sites-show-a-real-link-then-send-you-somewhere-else",
    "date": "2026-08-19",
    "expiry": "2027-02-15"
-  },
-  {
-   "identifier": "regretsquirrel.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
   },
   {
    "identifier": "rehearsal-b.com",
@@ -6768,15 +4151,6 @@
    "expiry": "2027-04-28"
   },
   {
-   "identifier": "reserv-advanced67746202.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "netcraft-hospitality-phish-2026-11",
-   "source_url": "https://www.netcraft.com/blog/hospitality-phishing-cluster-uses-personalized-hotel-reservations-and-interactive-card-verification",
-   "date": "2026-11-06",
-   "expiry": "2027-04-25"
-  },
-  {
    "identifier": "resolve.bet",
    "kind": "host",
    "category": "scam",
@@ -6784,24 +4158,6 @@
    "source_url": "https://www.recordedfuture.com/research/prediction-markets-traffer-teams",
    "date": "2026-10-29",
    "expiry": "2027-04-17"
-  },
-  {
-   "identifier": "restbucket.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "revvo-online.website",
-   "kind": "host",
-   "category": "scam",
-   "source_id": "netcraft-branded-gambling-2026-07",
-   "source_url": "https://www.netcraft.com/blog/branded-gambling-campaigns-how-scammers-are-exploiting-trusted-brands",
-   "date": "2026-07-02",
-   "expiry": "2026-12-19"
   },
   {
    "identifier": "rewardsmonzo.website",
@@ -6813,15 +4169,6 @@
    "expiry": "2026-12-19"
   },
   {
-   "identifier": "ricestar.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
    "identifier": "ridereuphoric.shop",
    "kind": "host",
    "category": "scam",
@@ -6831,24 +4178,6 @@
    "expiry": "2026-12-19"
   },
   {
-   "identifier": "rifledog.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "ringsparcel.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
    "identifier": "rnacj.iceagelandforms.surf",
    "kind": "host",
    "category": "phishing",
@@ -6856,24 +4185,6 @@
    "source_url": "https://pushsecurity.com/blog/ai-themed-fake-event-campaign-analysis",
    "date": "2026-11-05",
    "expiry": "2027-04-24"
-  },
-  {
-   "identifier": "roadyear.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "robinhoodspacex.com",
-   "kind": "host",
-   "category": "scam",
-   "source_id": "netcraft-spacex-ipo-scam-2026-07",
-   "source_url": "https://www.netcraft.com/blog/fake-tax-forms-spacex-ipo-offer",
-   "date": "2026-07-15",
-   "expiry": "2027-01-01"
   },
   {
    "identifier": "roblox-play.ru",
@@ -6894,15 +4205,6 @@
    "expiry": "2027-02-26"
   },
   {
-   "identifier": "rockstargamesoficialbr.shop",
-   "kind": "host",
-   "category": "scam",
-   "source_id": "netcraft-gta6-lures-2026-11",
-   "source_url": "https://www.netcraft.com/blog/how-attackers-are-capitalizing-on-the-hype-around-the-grand-theft-auto-vi-release",
-   "date": "2026-11-03",
-   "expiry": "2027-04-22"
-  },
-  {
    "identifier": "rockstargamesprevenda.store",
    "kind": "host",
    "category": "scam",
@@ -6910,51 +4212,6 @@
    "source_url": "https://www.netcraft.com/blog/how-attackers-are-capitalizing-on-the-hype-around-the-grand-theft-auto-vi-release",
    "date": "2026-11-03",
    "expiry": "2027-04-22"
-  },
-  {
-   "identifier": "rollglass.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "roofbattle.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "roofreaction.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "rosegrip.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "routeletters.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
   },
   {
    "identifier": "rqwrujarser.icu",
@@ -6975,15 +4232,6 @@
    "expiry": "2027-04-24"
   },
   {
-   "identifier": "runhouses.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
    "identifier": "rust-play.ru",
    "kind": "host",
    "category": "fake-download",
@@ -6991,24 +4239,6 @@
    "source_url": "https://www.malwarebytes.com/blog/threat-intel/2026/08/41-deceptive-download-sites-show-a-real-link-then-send-you-somewhere-else",
    "date": "2026-08-19",
    "expiry": "2027-02-15"
-  },
-  {
-   "identifier": "scarecrowcare.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "scentrod.info",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
   },
   {
    "identifier": "schunk-usa.com",
@@ -7020,25 +4250,7 @@
    "expiry": "2027-05-14"
   },
   {
-   "identifier": "screwbirth.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
    "identifier": "seatlace.space",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "seaword.xyz",
    "kind": "host",
    "category": "fake-download",
    "source_id": "u42-ppi-seo-2026-09",
@@ -7056,15 +4268,6 @@
    "expiry": "2027-05-14"
   },
   {
-   "identifier": "secure-passkey.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "gtig-unc6671-passkey-2026-08",
-   "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/unc6671-targets-financial-services-and-enterprise-cloud-environments",
-   "date": "2026-08-06",
-   "expiry": "2027-01-23"
-  },
-  {
    "identifier": "secure.corporateworkforce.com",
    "kind": "host",
    "category": "phishing",
@@ -7072,51 +4275,6 @@
    "source_url": "https://www.okta.com/blog/threat-intelligence/phishing-campaigns-use-employee-benefits-lure-logins/",
    "date": "2026-07-15",
    "expiry": "2027-01-01"
-  },
-  {
-   "identifier": "secure.enterpriseworkforce.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "okta-benefits-sms-2026-07",
-   "source_url": "https://www.okta.com/blog/threat-intelligence/phishing-campaigns-use-employee-benefits-lure-logins/",
-   "date": "2026-07-15",
-   "expiry": "2027-01-01"
-  },
-  {
-   "identifier": "secure.myworkforceportal.io",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "okta-benefits-sms-2026-07",
-   "source_url": "https://www.okta.com/blog/threat-intelligence/phishing-campaigns-use-employee-benefits-lure-logins/",
-   "date": "2026-07-15",
-   "expiry": "2027-01-01"
-  },
-  {
-   "identifier": "secure.textly-hr.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "okta-benefits-sms-2026-07",
-   "source_url": "https://www.okta.com/blog/threat-intelligence/phishing-campaigns-use-employee-benefits-lure-logins/",
-   "date": "2026-07-15",
-   "expiry": "2027-01-01"
-  },
-  {
-   "identifier": "secureauthpasskey.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "gtig-unc6671-passkey-2026-08",
-   "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/unc6671-targets-financial-services-and-enterprise-cloud-environments",
-   "date": "2026-08-06",
-   "expiry": "2027-01-23"
-  },
-  {
-   "identifier": "securemailencryptit.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "groupib-madape-device-code-2026-11",
-   "source_url": "https://www.group-ib.com/blog/madape/",
-   "date": "2026-11-25",
-   "expiry": "2027-05-14"
   },
   {
    "identifier": "securemailencryptit.net",
@@ -7128,15 +4286,6 @@
    "expiry": "2027-05-14"
   },
   {
-   "identifier": "seekerlucis.shop",
-   "kind": "host",
-   "category": "scam",
-   "source_id": "netcraft-branded-gambling-2026-07",
-   "source_url": "https://www.netcraft.com/blog/branded-gambling-campaigns-how-scammers-are-exploiting-trusted-brands",
-   "date": "2026-07-02",
-   "expiry": "2026-12-19"
-  },
-  {
    "identifier": "sejda.hl.cn",
    "kind": "host",
    "category": "fake-download",
@@ -7146,15 +4295,6 @@
    "expiry": "2027-02-28"
   },
   {
-   "identifier": "servantadvice.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
    "identifier": "sessivesnet.us",
    "kind": "host",
    "category": "phishing",
@@ -7162,33 +4302,6 @@
    "source_url": "https://www.group-ib.com/blog/madape/",
    "date": "2026-11-25",
    "expiry": "2027-05-14"
-  },
-  {
-   "identifier": "setpasskey.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "gtig-unc6671-passkey-2026-08",
-   "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/unc6671-targets-financial-services-and-enterprise-cloud-environments",
-   "date": "2026-08-06",
-   "expiry": "2027-01-23"
-  },
-  {
-   "identifier": "setupsso.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "gtig-unc6671-passkey-2026-08",
-   "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/unc6671-targets-financial-services-and-enterprise-cloud-environments",
-   "date": "2026-08-06",
-   "expiry": "2027-01-23"
-  },
-  {
-   "identifier": "setupssopasskey.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "gtig-unc6671-passkey-2026-08",
-   "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/unc6671-targets-financial-services-and-enterprise-cloud-environments",
-   "date": "2026-08-06",
-   "expiry": "2027-01-23"
   },
   {
    "identifier": "sharedmsform.com",
@@ -7236,24 +4349,6 @@
    "expiry": "2027-02-26"
   },
   {
-   "identifier": "shirtexample.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "shoesearthquake.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
    "identifier": "signincomplete.offcevent-login.com",
    "kind": "host",
    "category": "phishing",
@@ -7261,33 +4356,6 @@
    "source_url": "https://pushsecurity.com/blog/ai-themed-fake-event-campaign-analysis",
    "date": "2026-11-05",
    "expiry": "2027-04-24"
-  },
-  {
-   "identifier": "sinkwash.space",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "skirtloss.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "slipvegetable.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
   },
   {
    "identifier": "smartsyncbox.com",
@@ -7299,34 +4367,7 @@
    "expiry": "2027-03-20"
   },
   {
-   "identifier": "smokecar.space",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "songtheory.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
    "identifier": "sonicweaversinc.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "groupib-madape-device-code-2026-11",
-   "source_url": "https://www.group-ib.com/blog/madape/",
-   "date": "2026-11-25",
-   "expiry": "2027-05-14"
-  },
-  {
-   "identifier": "sonicweaversinc.net",
    "kind": "host",
    "category": "phishing",
    "source_id": "groupib-madape-device-code-2026-11",
@@ -7353,15 +4394,6 @@
    "expiry": "2027-04-24"
   },
   {
-   "identifier": "spacexgrok.company-mission.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "push-goodguys-interview-phish-2026-11",
-   "source_url": "https://pushsecurity.com/blog/goodguys-phishing-campaign-teardown",
-   "date": "2026-11-20",
-   "expiry": "2027-05-09"
-  },
-  {
    "identifier": "spacexshares.xyz",
    "kind": "host",
    "category": "scam",
@@ -7369,33 +4401,6 @@
    "source_url": "https://www.netcraft.com/blog/fake-tax-forms-spacex-ipo-offer",
    "date": "2026-07-15",
    "expiry": "2027-01-01"
-  },
-  {
-   "identifier": "spadeleg.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "sparkrice.space",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "sparkrub.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
   },
   {
    "identifier": "speculor.net",
@@ -7461,42 +4466,6 @@
    "expiry": "2027-05-09"
   },
   {
-   "identifier": "spotify.research-interview.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "push-goodguys-interview-phish-2026-11",
-   "source_url": "https://pushsecurity.com/blog/goodguys-phishing-campaign-teardown",
-   "date": "2026-11-20",
-   "expiry": "2027-05-09"
-  },
-  {
-   "identifier": "springdogs.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "spybaseball.space",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "sqfepjvmrd.xyz",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "gtig-unc6671-passkey-2026-08",
-   "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/unc6671-targets-financial-services-and-enterprise-cloud-environments",
-   "date": "2026-08-06",
-   "expiry": "2027-01-23"
-  },
-  {
    "identifier": "sso.corporateworkforce.com",
    "kind": "host",
    "category": "phishing",
@@ -7504,33 +4473,6 @@
    "source_url": "https://www.okta.com/blog/threat-intelligence/phishing-campaigns-use-employee-benefits-lure-logins/",
    "date": "2026-07-15",
    "expiry": "2027-01-01"
-  },
-  {
-   "identifier": "sso.enterpriseworkforce.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "okta-benefits-sms-2026-07",
-   "source_url": "https://www.okta.com/blog/threat-intelligence/phishing-campaigns-use-employee-benefits-lure-logins/",
-   "date": "2026-07-15",
-   "expiry": "2027-01-01"
-  },
-  {
-   "identifier": "sso.myworkforceportal.io",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "okta-benefits-sms-2026-07",
-   "source_url": "https://www.okta.com/blog/threat-intelligence/phishing-campaigns-use-employee-benefits-lure-logins/",
-   "date": "2026-07-15",
-   "expiry": "2027-01-01"
-  },
-  {
-   "identifier": "ssopasskey.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "gtig-unc6671-passkey-2026-08",
-   "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/unc6671-targets-financial-services-and-enterprise-cloud-environments",
-   "date": "2026-08-06",
-   "expiry": "2027-01-23"
   },
   {
    "identifier": "stand-medal.com",
@@ -7543,42 +4485,6 @@
   },
   {
    "identifier": "startmonkey.cfd",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "startpasskey.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "gtig-unc6671-passkey-2026-08",
-   "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/unc6671-targets-financial-services-and-enterprise-cloud-environments",
-   "date": "2026-08-06",
-   "expiry": "2027-01-23"
-  },
-  {
-   "identifier": "startpasskeysetup.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "gtig-unc6671-passkey-2026-08",
-   "source_url": "https://cloud.google.com/blog/topics/threat-intelligence/unc6671-targets-financial-services-and-enterprise-cloud-environments",
-   "date": "2026-08-06",
-   "expiry": "2027-01-23"
-  },
-  {
-   "identifier": "statementservant.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "statementtouch.xyz",
    "kind": "host",
    "category": "fake-download",
    "source_id": "u42-ppi-seo-2026-09",
@@ -7605,15 +4511,6 @@
    "expiry": "2027-02-26"
   },
   {
-   "identifier": "stopzinc.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
    "identifier": "storage.ggclicker.com",
    "kind": "host",
    "category": "fake-download",
@@ -7630,15 +4527,6 @@
    "source_url": "https://www.malwarebytes.com/blog/threat-intel/2026/08/fake-popular-sites-offer-a-free-app-instead-take-over-pcs",
    "date": "2026-08-11",
    "expiry": "2027-01-28"
-  },
-  {
-   "identifier": "structurelinen.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
   },
   {
    "identifier": "sucdens.co",
@@ -7668,24 +4556,6 @@
    "expiry": "2027-05-14"
   },
   {
-   "identifier": "suggestioncemetery.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "suitsoap.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
    "identifier": "suitstraw.info",
    "kind": "host",
    "category": "fake-download",
@@ -7702,15 +4572,6 @@
    "source_url": "https://www.recordedfuture.com/research/prediction-markets-traffer-teams",
    "date": "2026-10-29",
    "expiry": "2027-04-17"
-  },
-  {
-   "identifier": "swimrest.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
   },
   {
    "identifier": "swisstowerant.co",
@@ -7740,15 +4601,6 @@
    "expiry": "2027-01-22"
   },
   {
-   "identifier": "synchvault.co",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "proofpoint-ta419-ai-policy-2026-10",
-   "source_url": "https://www.proofpoint.com/us/blog/threat-insight/hallucinating-credibility-china-aligned-ta419-impersonates-its-way-us-ai-policy",
-   "date": "2026-10-01",
-   "expiry": "2027-03-20"
-  },
-  {
    "identifier": "syncminer.xyz",
    "kind": "host",
    "category": "fake-download",
@@ -7759,15 +4611,6 @@
   },
   {
    "identifier": "szfeisi.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "groupib-madape-device-code-2026-11",
-   "source_url": "https://www.group-ib.com/blog/madape/",
-   "date": "2026-11-25",
-   "expiry": "2027-05-14"
-  },
-  {
-   "identifier": "szwhtl.com",
    "kind": "host",
    "category": "phishing",
    "source_id": "groupib-madape-device-code-2026-11",
@@ -7792,24 +4635,6 @@
    "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
    "date": "2026-09-09",
    "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "tailsilk.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "takayara-homs.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "netcraft-hospitality-phish-2026-11",
-   "source_url": "https://www.netcraft.com/blog/hospitality-phishing-cluster-uses-personalized-hotel-reservations-and-interactive-card-verification",
-   "date": "2026-11-06",
-   "expiry": "2027-04-25"
   },
   {
    "identifier": "tardgvhse.com",
@@ -7866,15 +4691,6 @@
    "expiry": "2027-05-14"
   },
   {
-   "identifier": "territorycaption.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
    "identifier": "tesscogames.com",
    "kind": "host",
    "category": "scam",
@@ -7882,24 +4698,6 @@
    "source_url": "https://www.netcraft.com/blog/branded-gambling-campaigns-how-scammers-are-exploiting-trusted-brands",
    "date": "2026-07-02",
    "expiry": "2026-12-19"
-  },
-  {
-   "identifier": "textly-hrs.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "okta-benefits-sms-2026-07",
-   "source_url": "https://www.okta.com/blog/threat-intelligence/phishing-campaigns-use-employee-benefits-lure-logins/",
-   "date": "2026-07-15",
-   "expiry": "2027-01-01"
-  },
-  {
-   "identifier": "texturebadge.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
   },
   {
    "identifier": "tf2play.ru",
@@ -7938,24 +4736,6 @@
    "expiry": "2027-02-15"
   },
   {
-   "identifier": "thrillducks.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "throneback.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
    "identifier": "tiamen-rooms.com",
    "kind": "host",
    "category": "phishing",
@@ -7963,24 +4743,6 @@
    "source_url": "https://www.netcraft.com/blog/hospitality-phishing-cluster-uses-personalized-hotel-reservations-and-interactive-card-verification",
    "date": "2026-11-06",
    "expiry": "2027-04-25"
-  },
-  {
-   "identifier": "tinsofa.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "toespiders.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
   },
   {
    "identifier": "tonchange.cc",
@@ -8001,24 +4763,6 @@
    "expiry": "2027-03-28"
   },
   {
-   "identifier": "toothpastesense.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "toothpastesun.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
    "identifier": "topstatus.site",
    "kind": "host",
    "category": "scam",
@@ -8028,33 +4772,6 @@
    "expiry": "2026-12-19"
   },
   {
-   "identifier": "townquiver.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "towntearse.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "netcraft-hospitality-phish-2026-11",
-   "source_url": "https://www.netcraft.com/blog/hospitality-phishing-cluster-uses-personalized-hotel-reservations-and-interactive-card-verification",
-   "date": "2026-11-06",
-   "expiry": "2027-04-25"
-  },
-  {
-   "identifier": "track-dhlparcel.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "fortinet-holiday-threats-2026-11",
-   "source_url": "https://www.fortinet.com/content/dam/fortinet/assets/threat-reports/threat-report-holiday-season-cyber-2026.pdf",
-   "date": "2026-11-24",
-   "expiry": "2027-05-13"
-  },
-  {
    "identifier": "tradingai.fun",
    "kind": "host",
    "category": "scam",
@@ -8062,15 +4779,6 @@
    "source_url": "https://www.recordedfuture.com/research/prediction-markets-traffer-teams",
    "date": "2026-10-29",
    "expiry": "2027-04-17"
-  },
-  {
-   "identifier": "trampdonkey.icu",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
   },
   {
    "identifier": "translate-youdao.hl.cn",
@@ -8100,15 +4808,6 @@
    "expiry": "2027-05-14"
   },
   {
-   "identifier": "treesboard.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
    "identifier": "truckpig.cfd",
    "kind": "host",
    "category": "fake-download",
@@ -8118,24 +4817,6 @@
    "expiry": "2027-02-26"
   },
   {
-   "identifier": "truckshat.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "trybet.cc",
-   "kind": "host",
-   "category": "scam",
-   "source_id": "recordedfuture-prediction-market-traffers-2026-10",
-   "source_url": "https://www.recordedfuture.com/research/prediction-markets-traffer-teams",
-   "date": "2026-10-29",
-   "expiry": "2027-04-17"
-  },
-  {
    "identifier": "turbowave45.com",
    "kind": "host",
    "category": "fake-download",
@@ -8143,15 +4824,6 @@
    "source_url": "https://pushsecurity.com/blog/adception-malvertising-another-search-engines-search-results",
    "date": "2026-10-09",
    "expiry": "2027-03-28"
-  },
-  {
-   "identifier": "turnclass.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
   },
   {
    "identifier": "tw-koryu.org",
@@ -8179,15 +4851,6 @@
    "source_url": "https://www.group-ib.com/blog/madape/",
    "date": "2026-11-25",
    "expiry": "2027-05-14"
-  },
-  {
-   "identifier": "umbrellavessel.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
   },
   {
    "identifier": "uninstalltooll.ru",
@@ -8253,15 +4916,6 @@
    "expiry": "2027-02-15"
   },
   {
-   "identifier": "uppulse.xyz",
-   "kind": "host",
-   "category": "scam",
-   "source_id": "recordedfuture-prediction-market-traffers-2026-10",
-   "source_url": "https://www.recordedfuture.com/research/prediction-markets-traffer-teams",
-   "date": "2026-10-29",
-   "expiry": "2027-04-17"
-  },
-  {
    "identifier": "us956web-zoom.us",
    "kind": "host",
    "category": "phishing",
@@ -8271,34 +4925,7 @@
    "expiry": "2027-04-24"
   },
   {
-   "identifier": "us968web-zoom.us",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "push-ai-fake-event-2026-11",
-   "source_url": "https://pushsecurity.com/blog/ai-themed-fake-event-campaign-analysis",
-   "date": "2026-11-05",
-   "expiry": "2027-04-24"
-  },
-  {
-   "identifier": "userportal.wellfargoss.com",
-   "kind": "host",
-   "category": "typosquat",
-   "source_id": "netcraft-ai-summaries-2026-08",
-   "source_url": "https://www.netcraft.com/blog/threat-actors-are-finding-their-way-into-your-ai-summaries",
-   "date": "2026-08-03",
-   "expiry": "2027-01-20"
-  },
-  {
    "identifier": "uy.basesfiles.com",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "vacationengine.xyz",
    "kind": "host",
    "category": "fake-download",
    "source_id": "u42-ppi-seo-2026-09",
@@ -8316,15 +4943,6 @@
    "expiry": "2027-04-17"
   },
   {
-   "identifier": "venrx.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
    "identifier": "verify-cloud-domain.cfd",
    "kind": "host",
    "category": "fake-update",
@@ -8332,33 +4950,6 @@
    "source_url": "https://www.netcraft.com/blog/fake-gta-vi-download-use-clickfix-to-deliver-hijackloader/",
    "date": "2026-12-04",
    "expiry": "2027-05-23"
-  },
-  {
-   "identifier": "verify-cloud-domain.click",
-   "kind": "host",
-   "category": "fake-update",
-   "source_id": "netcraft-gta6-clickfix-2026-12",
-   "source_url": "https://www.netcraft.com/blog/fake-gta-vi-download-use-clickfix-to-deliver-hijackloader/",
-   "date": "2026-12-04",
-   "expiry": "2027-05-23"
-  },
-  {
-   "identifier": "verify-cloud-domain.top",
-   "kind": "host",
-   "category": "fake-update",
-   "source_id": "netcraft-gta6-clickfix-2026-12",
-   "source_url": "https://www.netcraft.com/blog/fake-gta-vi-download-use-clickfix-to-deliver-hijackloader/",
-   "date": "2026-12-04",
-   "expiry": "2027-05-23"
-  },
-  {
-   "identifier": "vesselsystem.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
   },
   {
    "identifier": "vestthings.cfd",
@@ -8397,15 +4988,6 @@
    "expiry": "2027-05-01"
   },
   {
-   "identifier": "viraltruewealth.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "groupib-madape-device-code-2026-11",
-   "source_url": "https://www.group-ib.com/blog/madape/",
-   "date": "2026-11-25",
-   "expiry": "2027-05-14"
-  },
-  {
    "identifier": "virtual.cloud-webinar.com",
    "kind": "host",
    "category": "phishing",
@@ -8424,15 +5006,6 @@
    "expiry": "2027-02-15"
   },
   {
-   "identifier": "vnite.pro",
-   "kind": "host",
-   "category": "scam",
-   "source_id": "recordedfuture-prediction-market-traffers-2026-10",
-   "source_url": "https://www.recordedfuture.com/research/prediction-markets-traffer-teams",
-   "date": "2026-10-29",
-   "expiry": "2027-04-17"
-  },
-  {
    "identifier": "vocie.ai",
    "kind": "host",
    "category": "typosquat",
@@ -8442,15 +5015,6 @@
    "expiry": "2027-05-01"
   },
   {
-   "identifier": "volcanopin.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
    "identifier": "voyagemist.space",
    "kind": "host",
    "category": "fake-download",
@@ -8458,15 +5022,6 @@
    "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
    "date": "2026-09-09",
    "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "vuefax.com",
-   "kind": "host",
-   "category": "scam",
-   "source_id": "recordedfuture-prediction-market-traffers-2026-10",
-   "source_url": "https://www.recordedfuture.com/research/prediction-markets-traffer-teams",
-   "date": "2026-10-29",
-   "expiry": "2027-04-17"
   },
   {
    "identifier": "vyxnaro.vu",
@@ -8523,43 +5078,7 @@
    "expiry": "2027-05-13"
   },
   {
-   "identifier": "wastereading.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "wasteturkey.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "wastewine.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
    "identifier": "watchadvance.com",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "wavepan.xyz",
    "kind": "host",
    "category": "fake-download",
    "source_id": "u42-ppi-seo-2026-09",
@@ -8586,15 +5105,6 @@
    "expiry": "2027-04-24"
   },
   {
-   "identifier": "werexo.com",
-   "kind": "host",
-   "category": "scam",
-   "source_id": "recordedfuture-prediction-market-traffers-2026-10",
-   "source_url": "https://www.recordedfuture.com/research/prediction-markets-traffer-teams",
-   "date": "2026-10-29",
-   "expiry": "2027-04-17"
-  },
-  {
    "identifier": "wettora.com",
    "kind": "host",
    "category": "scam",
@@ -8605,15 +5115,6 @@
   },
   {
    "identifier": "whistlebook.cfd",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "whistlesong.xyz",
    "kind": "host",
    "category": "fake-download",
    "source_id": "u42-ppi-seo-2026-09",
@@ -8658,60 +5159,6 @@
    "expiry": "2027-04-17"
   },
   {
-   "identifier": "wln.ink",
-   "kind": "host",
-   "category": "fake-update",
-   "source_id": "microsoft-clickfix-crypto-agent-2026-12",
-   "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
-   "date": "2026-12-08",
-   "expiry": "2027-05-27"
-  },
-  {
-   "identifier": "workportalsso.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "push-ai-fake-event-2026-11",
-   "source_url": "https://pushsecurity.com/blog/ai-themed-fake-event-campaign-analysis",
-   "date": "2026-11-05",
-   "expiry": "2027-04-24"
-  },
-  {
-   "identifier": "wormspark.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "woundsecretary.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "wrenobservation.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "x-predict.cc",
-   "kind": "host",
-   "category": "scam",
-   "source_id": "recordedfuture-prediction-market-traffers-2026-10",
-   "source_url": "https://www.recordedfuture.com/research/prediction-markets-traffer-teams",
-   "date": "2026-10-29",
-   "expiry": "2027-04-17"
-  },
-  {
    "identifier": "xml.securetrackingnode.com",
    "kind": "host",
    "category": "fake-update",
@@ -8719,15 +5166,6 @@
    "source_url": "https://www.island.io/blog/typoprompting-from-ai-typos-to-malware",
    "date": "2026-11-12",
    "expiry": "2027-05-11"
-  },
-  {
-   "identifier": "yamsmell.xyz",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "u42-ppi-seo-2026-09",
-   "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
-   "date": "2026-09-09",
-   "expiry": "2027-02-26"
   },
   {
    "identifier": "yandereplay.ru",
@@ -8854,24 +5292,6 @@
    "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
    "date": "2026-09-09",
    "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "zoomconnect.ssomeetingportal.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "push-ai-fake-event-2026-11",
-   "source_url": "https://pushsecurity.com/blog/ai-themed-fake-event-campaign-analysis",
-   "date": "2026-11-05",
-   "expiry": "2027-04-24"
-  },
-  {
-   "identifier": "zoomconnect.workportalsso.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "push-ai-fake-event-2026-11",
-   "source_url": "https://pushsecurity.com/blog/ai-themed-fake-event-campaign-analysis",
-   "date": "2026-11-05",
-   "expiry": "2027-04-24"
   },
   {
    "identifier": "zynaris.io",
