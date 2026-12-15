@@ -22,6 +22,9 @@ FIREFOX_RE = re.compile(r"^firefox:(\{[0-9a-f-]{36}\}|[A-Za-z0-9._+-]+@[A-Za-z0-
 CATEGORY_RE = re.compile(r"^[a-z][a-z0-9-]{1,31}$")
 HOST_MAX_DAYS = 180
 EXT_MAX_DAYS = 365
+# The IANA root zone list, kept in the repo so the check makes no network call.
+TLDS = {l.strip() for l in (ROOT / "tools" / "tlds.txt").read_text(encoding="utf-8").splitlines()
+        if l.strip() and not l.startswith("#")}
 
 
 def read_tsv(path, header):
@@ -50,6 +53,8 @@ def check_rows(path, kind, sources, today, seen):
             bad.append("%s kind %r, want %r" % (where, rkind, kind))
         if kind == "host" and (not HOST_RE.match(ident) or IP_RE.match(ident)):
             bad.append("%s %r is not a lowercase host name" % (where, ident))
+        elif kind == "host" and ident.rsplit(".", 1)[-1] not in TLDS:
+            bad.append("%s %r does not end in a top-level domain" % (where, ident))
         if kind == "ext-id" and not (CHROMIUM_RE.match(ident) or FIREFOX_RE.match(ident)):
             bad.append("%s %r is not a chromium: or firefox: extension id" % (where, ident))
         if not CATEGORY_RE.match(cat):

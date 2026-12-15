@@ -21,6 +21,7 @@ jobs:
           python-version: "3.12"
       # Expired rows leave first; check.py refuses them. On a pull request this
       # only changes the runner's copy, so a PR is judged against today's list.
+      - run: python3 -I -B -m unittest discover -s tools -p 'test_*.py'
       - run: python3 -I -B tools/expire.py
       - run: python3 -I -B tools/check.py
       - run: python3 -I -B tools/build.py
