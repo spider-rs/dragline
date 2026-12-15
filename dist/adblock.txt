@@ -4,7 +4,7 @@
 ! License: CC0-1.0
 ! Expires: 1 day
 ! Version: 2026-12-15
-! Entries: 538
+! Entries: 542
 ||467jtzbkqcfl22t9hxh.live^
 ||4kvideodownloader.ru^
 ||4pred.cc^
@@ -156,6 +156,7 @@
 ||enervscler.net^
 ||etranferts.com^
 ||eventrsvp.app^
+||exchange.webmail-eac.com^
 ||exchangezone.xyz^
 ||experts-interview.com^
 ||fablegrid.cc^
@@ -164,6 +165,7 @@
 ||farcryplay.ru^
 ||faststoneportal.ru^
 ||faxtronics.com^
+||federation.aegeneair.com^
 ||filecopperbasket.sbs^
 ||filemarblegarden.sbs^
 ||fileoceanhammer.sbs^
@@ -345,6 +347,7 @@
 ||orangesmartfile.com^
 ||osnenfae.xyz^
 ||outagefixed.sbs^
+||owa.webmail-eac.com^
 ||paintdotnet.ru^
 ||pallas-records.com^
 ||palwii.com^
@@ -521,6 +524,7 @@
 ||watchadvance.com^
 ||wbconnecticut.net^
 ||wbdssologin.app^
+||webmail.cabelenet.com^
 ||wettora.com^
 ||whistlebook.cfd^
 ||windowsmp.ru^

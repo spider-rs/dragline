@@ -474,6 +474,14 @@
    "published": "2026-11-20",
    "read": "2026-12-15",
    "licence": "public report, facts cited with a link"
+  },
+  {
+   "source_id": "checkpoint-2026-11-8c4868",
+   "url": "https://research.checkpoint.com/2026/volant-manticore-flying-under-the-radar/",
+   "publisher": "Check Point Research",
+   "published": "2026-11-24",
+   "read": "2026-12-15",
+   "licence": "public report, facts cited with a link"
   }
  ],
  "hosts": [
@@ -1837,6 +1845,15 @@
    "expiry": "2027-04-24"
   },
   {
+   "identifier": "exchange.webmail-eac.com",
+   "kind": "host",
+   "category": "phishing",
+   "source_id": "checkpoint-2026-11-8c4868",
+   "source_url": "https://research.checkpoint.com/2026/volant-manticore-flying-under-the-radar/",
+   "date": "2026-11-24",
+   "expiry": "2027-05-13"
+  },
+  {
    "identifier": "exchangezone.xyz",
    "kind": "host",
    "category": "scam",
@@ -1907,6 +1924,15 @@
    "source_url": "https://www.group-ib.com/blog/madape/",
    "date": "2026-11-25",
    "expiry": "2027-05-14"
+  },
+  {
+   "identifier": "federation.aegeneair.com",
+   "kind": "host",
+   "category": "phishing",
+   "source_id": "checkpoint-2026-11-8c4868",
+   "source_url": "https://research.checkpoint.com/2026/volant-manticore-flying-under-the-radar/",
+   "date": "2026-11-24",
+   "expiry": "2027-05-13"
   },
   {
    "identifier": "filecopperbasket.sbs",
@@ -3538,6 +3564,15 @@
    "expiry": "2027-05-05"
   },
   {
+   "identifier": "owa.webmail-eac.com",
+   "kind": "host",
+   "category": "phishing",
+   "source_id": "checkpoint-2026-11-8c4868",
+   "source_url": "https://research.checkpoint.com/2026/volant-manticore-flying-under-the-radar/",
+   "date": "2026-11-24",
+   "expiry": "2027-05-13"
+  },
+  {
    "identifier": "paintdotnet.ru",
    "kind": "host",
    "category": "fake-download",
@@ -5120,6 +5155,15 @@
    "source_url": "https://pushsecurity.com/blog/ai-themed-fake-event-campaign-analysis",
    "date": "2026-11-05",
    "expiry": "2027-04-24"
+  },
+  {
+   "identifier": "webmail.cabelenet.com",
+   "kind": "host",
+   "category": "phishing",
+   "source_id": "checkpoint-2026-11-8c4868",
+   "source_url": "https://research.checkpoint.com/2026/volant-manticore-flying-under-the-radar/",
+   "date": "2026-11-24",
+   "expiry": "2027-05-13"
   },
   {
    "identifier": "wettora.com",

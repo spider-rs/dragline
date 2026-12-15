@@ -304,6 +304,8 @@ etranferts.com CNAME .
 *.etranferts.com CNAME .
 eventrsvp.app CNAME .
 *.eventrsvp.app CNAME .
+exchange.webmail-eac.com CNAME .
+*.exchange.webmail-eac.com CNAME .
 exchangezone.xyz CNAME .
 *.exchangezone.xyz CNAME .
 experts-interview.com CNAME .
@@ -320,6 +322,8 @@ faststoneportal.ru CNAME .
 *.faststoneportal.ru CNAME .
 faxtronics.com CNAME .
 *.faxtronics.com CNAME .
+federation.aegeneair.com CNAME .
+*.federation.aegeneair.com CNAME .
 filecopperbasket.sbs CNAME .
 *.filecopperbasket.sbs CNAME .
 filemarblegarden.sbs CNAME .
@@ -682,6 +686,8 @@ osnenfae.xyz CNAME .
 *.osnenfae.xyz CNAME .
 outagefixed.sbs CNAME .
 *.outagefixed.sbs CNAME .
+owa.webmail-eac.com CNAME .
+*.owa.webmail-eac.com CNAME .
 paintdotnet.ru CNAME .
 *.paintdotnet.ru CNAME .
 pallas-records.com CNAME .
@@ -1034,6 +1040,8 @@ wbconnecticut.net CNAME .
 *.wbconnecticut.net CNAME .
 wbdssologin.app CNAME .
 *.wbdssologin.app CNAME .
+webmail.cabelenet.com CNAME .
+*.webmail.cabelenet.com CNAME .
 wettora.com CNAME .
 *.wettora.com CNAME .
 whistlebook.cfd CNAME .

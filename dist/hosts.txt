@@ -150,6 +150,7 @@
 0.0.0.0 enervscler.net
 0.0.0.0 etranferts.com
 0.0.0.0 eventrsvp.app
+0.0.0.0 exchange.webmail-eac.com
 0.0.0.0 exchangezone.xyz
 0.0.0.0 experts-interview.com
 0.0.0.0 fablegrid.cc
@@ -158,6 +159,7 @@
 0.0.0.0 farcryplay.ru
 0.0.0.0 faststoneportal.ru
 0.0.0.0 faxtronics.com
+0.0.0.0 federation.aegeneair.com
 0.0.0.0 filecopperbasket.sbs
 0.0.0.0 filemarblegarden.sbs
 0.0.0.0 fileoceanhammer.sbs
@@ -339,6 +341,7 @@
 0.0.0.0 orangesmartfile.com
 0.0.0.0 osnenfae.xyz
 0.0.0.0 outagefixed.sbs
+0.0.0.0 owa.webmail-eac.com
 0.0.0.0 paintdotnet.ru
 0.0.0.0 pallas-records.com
 0.0.0.0 palwii.com
@@ -515,6 +518,7 @@
 0.0.0.0 watchadvance.com
 0.0.0.0 wbconnecticut.net
 0.0.0.0 wbdssologin.app
+0.0.0.0 webmail.cabelenet.com
 0.0.0.0 wettora.com
 0.0.0.0 whistlebook.cfd
 0.0.0.0 windowsmp.ru
