@@ -4,7 +4,7 @@
 ! License: CC0-1.0
 ! Expires: 1 day
 ! Version: 2026-12-15
-! Entries: 551
+! Entries: 552
 ||467jtzbkqcfl22t9hxh.live^
 ||4kvideodownloader.ru^
 ||4kwallpapers.top^
@@ -111,6 +111,7 @@
 ||crossbook.xyz^
 ||crystaldisk24.ru^
 ||csgodownload.ru^
+||cumminslogistic.kemalradio.com^
 ||cupheadplay.ru^
 ||cyberleek.cfd^
 ||cyberleek.click^

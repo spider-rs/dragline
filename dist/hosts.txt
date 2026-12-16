@@ -105,6 +105,7 @@
 0.0.0.0 crossbook.xyz
 0.0.0.0 crystaldisk24.ru
 0.0.0.0 csgodownload.ru
+0.0.0.0 cumminslogistic.kemalradio.com
 0.0.0.0 cupheadplay.ru
 0.0.0.0 cyberleek.cfd
 0.0.0.0 cyberleek.click

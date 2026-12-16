@@ -214,6 +214,8 @@ crystaldisk24.ru CNAME .
 *.crystaldisk24.ru CNAME .
 csgodownload.ru CNAME .
 *.csgodownload.ru CNAME .
+cumminslogistic.kemalradio.com CNAME .
+*.cumminslogistic.kemalradio.com CNAME .
 cupheadplay.ru CNAME .
 *.cupheadplay.ru CNAME .
 cyberleek.cfd CNAME .

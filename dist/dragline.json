@@ -498,6 +498,14 @@
    "published": "2026-11-20",
    "read": "2026-12-15",
    "licence": "public report, facts cited with a link"
+  },
+  {
+   "source_id": "groupib-2026-11-c5996c",
+   "url": "https://www.group-ib.com/blog/madape-microsoft-device-code-phishing-kit/",
+   "publisher": "Group-IB",
+   "published": "2026-11-25",
+   "read": "2026-12-15",
+   "licence": "public report, facts cited with a link"
   }
  ],
  "hosts": [
@@ -1454,6 +1462,15 @@
    "source_url": "https://www.malwarebytes.com/blog/threat-intel/2026/08/41-deceptive-download-sites-show-a-real-link-then-send-you-somewhere-else",
    "date": "2026-08-19",
    "expiry": "2027-02-15"
+  },
+  {
+   "identifier": "cumminslogistic.kemalradio.com",
+   "kind": "host",
+   "category": "phishing",
+   "source_id": "groupib-2026-11-c5996c",
+   "source_url": "https://www.group-ib.com/blog/madape-microsoft-device-code-phishing-kit/",
+   "date": "2026-11-25",
+   "expiry": "2027-05-14"
   },
   {
    "identifier": "cupheadplay.ru",
