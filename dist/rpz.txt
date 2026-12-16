@@ -326,6 +326,8 @@ faxtronics.com CNAME .
 *.faxtronics.com CNAME .
 federation.aegeneair.com CNAME .
 *.federation.aegeneair.com CNAME .
+feedback-study.com CNAME .
+*.feedback-study.com CNAME .
 filecopperbasket.sbs CNAME .
 *.filecopperbasket.sbs CNAME .
 filemarblegarden.sbs CNAME .
@@ -526,6 +528,8 @@ interseq.at CNAME .
 *.interseq.at CNAME .
 interview-expert-portal.com CNAME .
 *.interview-expert-portal.com CNAME .
+interview-experts.com CNAME .
+*.interview-experts.com CNAME .
 intumedia.com CNAME .
 *.intumedia.com CNAME .
 intumedias.com CNAME .
@@ -832,6 +836,8 @@ regorganize.ru CNAME .
 *.regorganize.ru CNAME .
 rehearsal-b.com CNAME .
 *.rehearsal-b.com CNAME .
+researchparticipation.com CNAME .
+*.researchparticipation.com CNAME .
 resolve.bet CNAME .
 *.resolve.bet CNAME .
 rewardsmonzo.website CNAME .
@@ -902,6 +908,8 @@ spotify.interview-experts.com CNAME .
 *.spotify.interview-experts.com CNAME .
 spotify.paidexpert-interviewsso.com CNAME .
 *.spotify.paidexpert-interviewsso.com CNAME .
+sso-interview.com CNAME .
+*.sso-interview.com CNAME .
 sso.corporateworkforce.com CNAME .
 *.sso.corporateworkforce.com CNAME .
 stand-medal.com CNAME .

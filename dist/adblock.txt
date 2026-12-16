@@ -4,7 +4,7 @@
 ! License: CC0-1.0
 ! Expires: 1 day
 ! Version: 2026-12-15
-! Entries: 547
+! Entries: 551
 ||467jtzbkqcfl22t9hxh.live^
 ||4kvideodownloader.ru^
 ||4kwallpapers.top^
@@ -167,6 +167,7 @@
 ||faststoneportal.ru^
 ||faxtronics.com^
 ||federation.aegeneair.com^
+||feedback-study.com^
 ||filecopperbasket.sbs^
 ||filemarblegarden.sbs^
 ||fileoceanhammer.sbs^
@@ -267,6 +268,7 @@
 ||innovizeltd.com^
 ||interseq.at^
 ||interview-expert-portal.com^
+||interview-experts.com^
 ||intumedia.com^
 ||intumedias.com^
 ||ircjunx.net^
@@ -420,6 +422,7 @@
 ||register.rsvpconnect-events.com^
 ||regorganize.ru^
 ||rehearsal-b.com^
+||researchparticipation.com^
 ||resolve.bet^
 ||rewardsmonzo.website^
 ||ridereuphoric.shop^
@@ -455,6 +458,7 @@
 ||spotify.interview-expert-portal.com^
 ||spotify.interview-experts.com^
 ||spotify.paidexpert-interviewsso.com^
+||sso-interview.com^
 ||sso.corporateworkforce.com^
 ||stand-medal.com^
 ||startmonkey.cfd^

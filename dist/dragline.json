@@ -490,6 +490,14 @@
    "published": "2026-11-26",
    "read": "2026-12-15",
    "licence": "public report, facts cited with a link"
+  },
+  {
+   "source_id": "pushsecurity-2026-11-d667d2",
+   "url": "https://pushsecurity.com/blog/goodguys-phishing-campaign-teardown",
+   "publisher": "Push Security",
+   "published": "2026-11-20",
+   "read": "2026-12-15",
+   "licence": "public report, facts cited with a link"
   }
  ],
  "hosts": [
@@ -1952,6 +1960,15 @@
    "expiry": "2027-05-13"
   },
   {
+   "identifier": "feedback-study.com",
+   "kind": "host",
+   "category": "typosquat",
+   "source_id": "pushsecurity-2026-11-d667d2",
+   "source_url": "https://pushsecurity.com/blog/goodguys-phishing-campaign-teardown",
+   "date": "2026-11-20",
+   "expiry": "2027-05-09"
+  },
+  {
    "identifier": "filecopperbasket.sbs",
    "kind": "host",
    "category": "fake-download",
@@ -2847,6 +2864,15 @@
    "kind": "host",
    "category": "phishing",
    "source_id": "push-goodguys-interview-phish-2026-11",
+   "source_url": "https://pushsecurity.com/blog/goodguys-phishing-campaign-teardown",
+   "date": "2026-11-20",
+   "expiry": "2027-05-09"
+  },
+  {
+   "identifier": "interview-experts.com",
+   "kind": "host",
+   "category": "typosquat",
+   "source_id": "pushsecurity-2026-11-d667d2",
    "source_url": "https://pushsecurity.com/blog/goodguys-phishing-campaign-teardown",
    "date": "2026-11-20",
    "expiry": "2027-05-09"
@@ -4229,6 +4255,15 @@
    "expiry": "2027-04-28"
   },
   {
+   "identifier": "researchparticipation.com",
+   "kind": "host",
+   "category": "typosquat",
+   "source_id": "pushsecurity-2026-11-d667d2",
+   "source_url": "https://pushsecurity.com/blog/goodguys-phishing-campaign-teardown",
+   "date": "2026-11-20",
+   "expiry": "2027-05-09"
+  },
+  {
    "identifier": "resolve.bet",
    "kind": "host",
    "category": "scam",
@@ -4539,6 +4574,15 @@
    "kind": "host",
    "category": "phishing",
    "source_id": "push-goodguys-interview-phish-2026-11",
+   "source_url": "https://pushsecurity.com/blog/goodguys-phishing-campaign-teardown",
+   "date": "2026-11-20",
+   "expiry": "2027-05-09"
+  },
+  {
+   "identifier": "sso-interview.com",
+   "kind": "host",
+   "category": "typosquat",
+   "source_id": "pushsecurity-2026-11-d667d2",
    "source_url": "https://pushsecurity.com/blog/goodguys-phishing-campaign-teardown",
    "date": "2026-11-20",
    "expiry": "2027-05-09"
