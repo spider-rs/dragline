@@ -541,3 +541,8 @@ owa.webmail-eac.com	host	phishing	checkpoint-2026-11-8c4868	https://research.che
 exchange.webmail-eac.com	host	phishing	checkpoint-2026-11-8c4868	https://research.checkpoint.com/2026/volant-manticore-flying-under-the-radar/	2026-11-24	2027-05-13
 webmail.cabelenet.com	host	phishing	checkpoint-2026-11-8c4868	https://research.checkpoint.com/2026/volant-manticore-flying-under-the-radar/	2026-11-24	2027-05-13
 federation.aegeneair.com	host	phishing	checkpoint-2026-11-8c4868	https://research.checkpoint.com/2026/volant-manticore-flying-under-the-radar/	2026-11-24	2027-05-13
+wallpapersengine.com	host	fake-download	bitdefender-2026-11-54c7c8	https://www.bitdefender.com/en-us/blog/labs/sys010-reloaded-malvertising-campaign-targeting-meta-business-accounts	2026-11-26	2027-05-15
+wallpapers.top	host	fake-download	bitdefender-2026-11-54c7c8	https://www.bitdefender.com/en-us/blog/labs/sys010-reloaded-malvertising-campaign-targeting-meta-business-accounts	2026-11-26	2027-05-15
+4kwallpapers.top	host	fake-download	bitdefender-2026-11-54c7c8	https://www.bitdefender.com/en-us/blog/labs/sys010-reloaded-malvertising-campaign-targeting-meta-business-accounts	2026-11-26	2027-05-15
+wallpaper-engine.pro	host	fake-download	bitdefender-2026-11-54c7c8	https://www.bitdefender.com/en-us/blog/labs/sys010-reloaded-malvertising-campaign-targeting-meta-business-accounts	2026-11-26	2027-05-15
+pcsofts.site	host	fake-download	bitdefender-2026-11-54c7c8	https://www.bitdefender.com/en-us/blog/labs/sys010-reloaded-malvertising-campaign-targeting-meta-business-accounts	2026-11-26	2027-05-15
