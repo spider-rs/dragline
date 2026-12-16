@@ -482,6 +482,14 @@
    "published": "2026-11-24",
    "read": "2026-12-15",
    "licence": "public report, facts cited with a link"
+  },
+  {
+   "source_id": "bitdefender-2026-11-54c7c8",
+   "url": "https://www.bitdefender.com/en-us/blog/labs/sys010-reloaded-malvertising-campaign-targeting-meta-business-accounts",
+   "publisher": "Bitdefender Labs",
+   "published": "2026-11-26",
+   "read": "2026-12-15",
+   "licence": "public report, facts cited with a link"
   }
  ],
  "hosts": [
@@ -502,6 +510,15 @@
    "source_url": "https://www.malwarebytes.com/blog/threat-intel/2026/08/41-deceptive-download-sites-show-a-real-link-then-send-you-somewhere-else",
    "date": "2026-08-19",
    "expiry": "2027-02-15"
+  },
+  {
+   "identifier": "4kwallpapers.top",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "bitdefender-2026-11-54c7c8",
+   "source_url": "https://www.bitdefender.com/en-us/blog/labs/sys010-reloaded-malvertising-campaign-targeting-meta-business-accounts",
+   "date": "2026-11-26",
+   "expiry": "2027-05-15"
   },
   {
    "identifier": "4pred.cc",
@@ -3654,6 +3671,15 @@
    "expiry": "2027-02-28"
   },
   {
+   "identifier": "pcsofts.site",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "bitdefender-2026-11-54c7c8",
+   "source_url": "https://www.bitdefender.com/en-us/blog/labs/sys010-reloaded-malvertising-campaign-targeting-meta-business-accounts",
+   "date": "2026-11-26",
+   "expiry": "2027-05-15"
+  },
+  {
    "identifier": "pdfxchange.ru",
    "kind": "host",
    "category": "fake-download",
@@ -5101,6 +5127,33 @@
    "source_url": "https://www.group-ib.com/blog/madape/",
    "date": "2026-11-25",
    "expiry": "2027-05-14"
+  },
+  {
+   "identifier": "wallpaper-engine.pro",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "bitdefender-2026-11-54c7c8",
+   "source_url": "https://www.bitdefender.com/en-us/blog/labs/sys010-reloaded-malvertising-campaign-targeting-meta-business-accounts",
+   "date": "2026-11-26",
+   "expiry": "2027-05-15"
+  },
+  {
+   "identifier": "wallpapers.top",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "bitdefender-2026-11-54c7c8",
+   "source_url": "https://www.bitdefender.com/en-us/blog/labs/sys010-reloaded-malvertising-campaign-targeting-meta-business-accounts",
+   "date": "2026-11-26",
+   "expiry": "2027-05-15"
+  },
+  {
+   "identifier": "wallpapersengine.com",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "bitdefender-2026-11-54c7c8",
+   "source_url": "https://www.bitdefender.com/en-us/blog/labs/sys010-reloaded-malvertising-campaign-targeting-meta-business-accounts",
+   "date": "2026-11-26",
+   "expiry": "2027-05-15"
   },
   {
    "identifier": "walmart-giftscard.com",
@@ -9183,6 +9236,17 @@
    "name": ""
   },
   {
+   "identifier": "chromium:ikpkhjechdnnfjedponpfmigmgcjgabi",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "bitdefender-2026-11-54c7c8",
+   "source_url": "https://www.bitdefender.com/en-us/blog/labs/sys010-reloaded-malvertising-campaign-targeting-meta-business-accounts",
+   "date": "2026-11-26",
+   "expiry": "2027-11-30",
+   "versions": "",
+   "name": ""
+  },
+  {
    "identifier": "chromium:ileojfedpkdbkcchpnghhaebfoimamop",
    "kind": "ext-id",
    "category": "bad-extension",
@@ -12072,6 +12136,17 @@
    "source_url": "https://annex.security/blog/searching-for-something-unknow",
    "date": "2025-04-10",
    "expiry": "2027-12-01",
+   "versions": "",
+   "name": ""
+  },
+  {
+   "identifier": "chromium:pmhmgkohdaacioooendcjcibkefifjja",
+   "kind": "ext-id",
+   "category": "bad-extension",
+   "source_id": "bitdefender-2026-11-54c7c8",
+   "source_url": "https://www.bitdefender.com/en-us/blog/labs/sys010-reloaded-malvertising-campaign-targeting-meta-business-accounts",
+   "date": "2026-11-26",
+   "expiry": "2027-11-30",
    "versions": "",
    "name": ""
   },

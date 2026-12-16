@@ -1,6 +1,7 @@
 # Dragline: https://github.com/spider-rs/dragline (CC0-1.0). Every row is cited; see dragline.json.
 0.0.0.0 467jtzbkqcfl22t9hxh.live
 0.0.0.0 4kvideodownloader.ru
+0.0.0.0 4kwallpapers.top
 0.0.0.0 4pred.cc
 0.0.0.0 62zr4vcasl.shifts.icu
 0.0.0.0 651c4138-94f4e-90784-9167-81s7528d91b4-67lc6hj.com
@@ -351,6 +352,7 @@
 0.0.0.0 passkeyadd.com
 0.0.0.0 patousducourtaou.com
 0.0.0.0 pc-razerzone.com.cn
+0.0.0.0 pcsofts.site
 0.0.0.0 pdfxchange.ru
 0.0.0.0 pdfxcloud.com
 0.0.0.0 perplecity.ai
@@ -512,6 +514,9 @@
 0.0.0.0 vyxnaro.vu
 0.0.0.0 waitesguide.co
 0.0.0.0 waitesguide.com
+0.0.0.0 wallpaper-engine.pro
+0.0.0.0 wallpapers.top
+0.0.0.0 wallpapersengine.com
 0.0.0.0 walmart-giftscard.com
 0.0.0.0 walmart-reward.com
 0.0.0.0 walmartrollbackdeals.com

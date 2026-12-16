@@ -6,6 +6,8 @@ $TTL 300
 *.467jtzbkqcfl22t9hxh.live CNAME .
 4kvideodownloader.ru CNAME .
 *.4kvideodownloader.ru CNAME .
+4kwallpapers.top CNAME .
+*.4kwallpapers.top CNAME .
 4pred.cc CNAME .
 *.4pred.cc CNAME .
 62zr4vcasl.shifts.icu CNAME .
@@ -706,6 +708,8 @@ patousducourtaou.com CNAME .
 *.patousducourtaou.com CNAME .
 pc-razerzone.com.cn CNAME .
 *.pc-razerzone.com.cn CNAME .
+pcsofts.site CNAME .
+*.pcsofts.site CNAME .
 pdfxchange.ru CNAME .
 *.pdfxchange.ru CNAME .
 pdfxcloud.com CNAME .
@@ -1028,6 +1032,12 @@ waitesguide.co CNAME .
 *.waitesguide.co CNAME .
 waitesguide.com CNAME .
 *.waitesguide.com CNAME .
+wallpaper-engine.pro CNAME .
+*.wallpaper-engine.pro CNAME .
+wallpapers.top CNAME .
+*.wallpapers.top CNAME .
+wallpapersengine.com CNAME .
+*.wallpapersengine.com CNAME .
 walmart-giftscard.com CNAME .
 *.walmart-giftscard.com CNAME .
 walmart-reward.com CNAME .
