@@ -3,8 +3,8 @@
 ! Homepage: https://github.com/spider-rs/dragline
 ! License: CC0-1.0
 ! Expires: 1 day
-! Version: 2026-12-15
-! Entries: 552
+! Version: 2026-12-17
+! Entries: 561
 ||467jtzbkqcfl22t9hxh.live^
 ||4kvideodownloader.ru^
 ||4kwallpapers.top^
@@ -62,6 +62,8 @@
 ||basic-junior.com^
 ||bigflaredefence.com^
 ||bikesdonkey.info^
+||bitrefill.com-gift-cards-busd.com^
+||bitreflll.com-gift-cards-ape2.com^
 ||blackfridaydeals.online^
 ||blockchainfuturedev.buzz^
 ||boltonmassachusetts.us^
@@ -103,6 +105,12 @@
 ||cocacola-company.insightparticipation.com^
 ||cocacola-company.interviewscompany.com^
 ||cold-pyramid.com^
+||com-google-axv2.com^
+||com-google-fag2.com^
+||com-google-kixf.com^
+||com-google-qpyd.com^
+||com-google1-ja86.com^
+||com-google1-yf6s.com^
 ||copiot.com^
 ||correspondabb.com^
 ||crediteducation.cfd^
@@ -372,6 +380,7 @@
 ||pieplant.space^
 ||pilschip.com^
 ||planer7.com^
+||play-google-poznajmy.com^
 ||plexocade.com^
 ||plymouthdentist.co^
 ||polidex.cc^

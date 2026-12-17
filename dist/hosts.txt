@@ -56,6 +56,8 @@
 0.0.0.0 basic-junior.com
 0.0.0.0 bigflaredefence.com
 0.0.0.0 bikesdonkey.info
+0.0.0.0 bitrefill.com-gift-cards-busd.com
+0.0.0.0 bitreflll.com-gift-cards-ape2.com
 0.0.0.0 blackfridaydeals.online
 0.0.0.0 blockchainfuturedev.buzz
 0.0.0.0 boltonmassachusetts.us
@@ -97,6 +99,12 @@
 0.0.0.0 cocacola-company.insightparticipation.com
 0.0.0.0 cocacola-company.interviewscompany.com
 0.0.0.0 cold-pyramid.com
+0.0.0.0 com-google-axv2.com
+0.0.0.0 com-google-fag2.com
+0.0.0.0 com-google-kixf.com
+0.0.0.0 com-google-qpyd.com
+0.0.0.0 com-google1-ja86.com
+0.0.0.0 com-google1-yf6s.com
 0.0.0.0 copiot.com
 0.0.0.0 correspondabb.com
 0.0.0.0 crediteducation.cfd
@@ -366,6 +374,7 @@
 0.0.0.0 pieplant.space
 0.0.0.0 pilschip.com
 0.0.0.0 planer7.com
+0.0.0.0 play-google-poznajmy.com
 0.0.0.0 plexocade.com
 0.0.0.0 plymouthdentist.co
 0.0.0.0 polidex.cc

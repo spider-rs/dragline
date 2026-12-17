@@ -506,6 +506,14 @@
    "published": "2026-11-25",
    "read": "2026-12-15",
    "licence": "public report, facts cited with a link"
+  },
+  {
+   "source_id": "silentpush-2026-12-06c45f",
+   "url": "https://www.silentpush.com/blog/google-impersonation-domains-iofa/",
+   "publisher": "Silent Push",
+   "published": "2026-12-14",
+   "read": "2026-12-17",
+   "licence": "public report, facts cited with a link"
   }
  ],
  "hosts": [
@@ -1023,6 +1031,24 @@
    "expiry": "2027-02-26"
   },
   {
+   "identifier": "bitrefill.com-gift-cards-busd.com",
+   "kind": "host",
+   "category": "typosquat",
+   "source_id": "silentpush-2026-12-06c45f",
+   "source_url": "https://www.silentpush.com/blog/google-impersonation-domains-iofa/",
+   "date": "2026-12-14",
+   "expiry": "2027-06-02"
+  },
+  {
+   "identifier": "bitreflll.com-gift-cards-ape2.com",
+   "kind": "host",
+   "category": "typosquat",
+   "source_id": "silentpush-2026-12-06c45f",
+   "source_url": "https://www.silentpush.com/blog/google-impersonation-domains-iofa/",
+   "date": "2026-12-14",
+   "expiry": "2027-06-02"
+  },
+  {
    "identifier": "blackfridaydeals.online",
    "kind": "host",
    "category": "scam",
@@ -1390,6 +1416,60 @@
    "source_url": "https://guard.io/labs/cartjacked---one-in-195-online-shops-we-scanned-was-hijacked",
    "date": "2026-11-09",
    "expiry": "2027-04-28"
+  },
+  {
+   "identifier": "com-google-axv2.com",
+   "kind": "host",
+   "category": "typosquat",
+   "source_id": "silentpush-2026-12-06c45f",
+   "source_url": "https://www.silentpush.com/blog/google-impersonation-domains-iofa/",
+   "date": "2026-12-14",
+   "expiry": "2027-06-02"
+  },
+  {
+   "identifier": "com-google-fag2.com",
+   "kind": "host",
+   "category": "typosquat",
+   "source_id": "silentpush-2026-12-06c45f",
+   "source_url": "https://www.silentpush.com/blog/google-impersonation-domains-iofa/",
+   "date": "2026-12-14",
+   "expiry": "2027-06-02"
+  },
+  {
+   "identifier": "com-google-kixf.com",
+   "kind": "host",
+   "category": "typosquat",
+   "source_id": "silentpush-2026-12-06c45f",
+   "source_url": "https://www.silentpush.com/blog/google-impersonation-domains-iofa/",
+   "date": "2026-12-14",
+   "expiry": "2027-06-02"
+  },
+  {
+   "identifier": "com-google-qpyd.com",
+   "kind": "host",
+   "category": "typosquat",
+   "source_id": "silentpush-2026-12-06c45f",
+   "source_url": "https://www.silentpush.com/blog/google-impersonation-domains-iofa/",
+   "date": "2026-12-14",
+   "expiry": "2027-06-02"
+  },
+  {
+   "identifier": "com-google1-ja86.com",
+   "kind": "host",
+   "category": "typosquat",
+   "source_id": "silentpush-2026-12-06c45f",
+   "source_url": "https://www.silentpush.com/blog/google-impersonation-domains-iofa/",
+   "date": "2026-12-14",
+   "expiry": "2027-06-02"
+  },
+  {
+   "identifier": "com-google1-yf6s.com",
+   "kind": "host",
+   "category": "typosquat",
+   "source_id": "silentpush-2026-12-06c45f",
+   "source_url": "https://www.silentpush.com/blog/google-impersonation-domains-iofa/",
+   "date": "2026-12-14",
+   "expiry": "2027-06-02"
   },
   {
    "identifier": "copiot.com",
@@ -3811,6 +3891,15 @@
    "source_url": "https://www.group-ib.com/blog/madape/",
    "date": "2026-11-25",
    "expiry": "2027-05-14"
+  },
+  {
+   "identifier": "play-google-poznajmy.com",
+   "kind": "host",
+   "category": "typosquat",
+   "source_id": "silentpush-2026-12-06c45f",
+   "source_url": "https://www.silentpush.com/blog/google-impersonation-domains-iofa/",
+   "date": "2026-12-14",
+   "expiry": "2027-06-02"
   },
   {
    "identifier": "plexocade.com",
