@@ -98,6 +98,7 @@
 0.0.0.0 cncsinks.com
 0.0.0.0 cocacola-company.insightparticipation.com
 0.0.0.0 cocacola-company.interviewscompany.com
+0.0.0.0 codexcli.net
 0.0.0.0 cold-pyramid.com
 0.0.0.0 com-google-axv2.com
 0.0.0.0 com-google-fag2.com
@@ -115,6 +116,7 @@
 0.0.0.0 csgodownload.ru
 0.0.0.0 cumminslogistic.kemalradio.com
 0.0.0.0 cupheadplay.ru
+0.0.0.0 cyberduck.info
 0.0.0.0 cyberleek.cfd
 0.0.0.0 cyberleek.click
 0.0.0.0 cyberleek.my
@@ -152,6 +154,7 @@
 0.0.0.0 dw.xrsdownload.com
 0.0.0.0 ebertsoft.com
 0.0.0.0 egov-x.com
+0.0.0.0 electrum-app.com
 0.0.0.0 elevenlebs.io
 0.0.0.0 encashyourgiftcard.com
 0.0.0.0 encryptedfolder.com
@@ -252,6 +255,7 @@
 0.0.0.0 hblnife.com
 0.0.0.0 healthy39.com
 0.0.0.0 heritiages.org
+0.0.0.0 hermesagent-labs.com
 0.0.0.0 highlight-pyramid.com
 0.0.0.0 holymarket.guru
 0.0.0.0 homecub.cfd
@@ -269,6 +273,7 @@
 0.0.0.0 inetcities.com
 0.0.0.0 inetcities.net
 0.0.0.0 innovizeltd.com
+0.0.0.0 install-opencode.com
 0.0.0.0 interseq.at
 0.0.0.0 interview-expert-portal.com
 0.0.0.0 interview-experts.com
@@ -343,6 +348,7 @@
 0.0.0.0 offcevent-login.com
 0.0.0.0 office.com-access-sharepoint.com
 0.0.0.0 ogqw9cpz7t7et3j1rur.live
+0.0.0.0 ollama-setup.com
 0.0.0.0 onecloudfilesync.com
 0.0.0.0 onlineblackfridayshoppingdeals.com
 0.0.0.0 openai.eventrsvp.app
@@ -444,6 +450,7 @@
 0.0.0.0 securemailencryptit.net
 0.0.0.0 sejda.hl.cn
 0.0.0.0 sessivesnet.us
+0.0.0.0 setup-hermes.com
 0.0.0.0 sharedmsform.com
 0.0.0.0 sharehub.space
 0.0.0.0 shinjirou.info
@@ -513,7 +520,9 @@
 0.0.0.0 uouso.net
 0.0.0.0 update-crowdstrike.com
 0.0.0.0 update-sentinelone.com
+0.0.0.0 us-electrum.com
 0.0.0.0 us956web-zoom.us
+0.0.0.0 use-gemini.com
 0.0.0.0 uy.basesfiles.com
 0.0.0.0 valorewards.shop
 0.0.0.0 verify-cloud-domain.cfd

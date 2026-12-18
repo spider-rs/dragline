@@ -3,8 +3,8 @@
 ! Homepage: https://github.com/spider-rs/dragline
 ! License: CC0-1.0
 ! Expires: 1 day
-! Version: 2026-12-17
-! Entries: 561
+! Version: 2026-12-18
+! Entries: 570
 ||467jtzbkqcfl22t9hxh.live^
 ||4kvideodownloader.ru^
 ||4kwallpapers.top^
@@ -104,6 +104,7 @@
 ||cncsinks.com^
 ||cocacola-company.insightparticipation.com^
 ||cocacola-company.interviewscompany.com^
+||codexcli.net^
 ||cold-pyramid.com^
 ||com-google-axv2.com^
 ||com-google-fag2.com^
@@ -121,6 +122,7 @@
 ||csgodownload.ru^
 ||cumminslogistic.kemalradio.com^
 ||cupheadplay.ru^
+||cyberduck.info^
 ||cyberleek.cfd^
 ||cyberleek.click^
 ||cyberleek.my^
@@ -158,6 +160,7 @@
 ||dw.xrsdownload.com^
 ||ebertsoft.com^
 ||egov-x.com^
+||electrum-app.com^
 ||elevenlebs.io^
 ||encashyourgiftcard.com^
 ||encryptedfolder.com^
@@ -258,6 +261,7 @@
 ||hblnife.com^
 ||healthy39.com^
 ||heritiages.org^
+||hermesagent-labs.com^
 ||highlight-pyramid.com^
 ||holymarket.guru^
 ||homecub.cfd^
@@ -275,6 +279,7 @@
 ||inetcities.com^
 ||inetcities.net^
 ||innovizeltd.com^
+||install-opencode.com^
 ||interseq.at^
 ||interview-expert-portal.com^
 ||interview-experts.com^
@@ -349,6 +354,7 @@
 ||offcevent-login.com^
 ||office.com-access-sharepoint.com^
 ||ogqw9cpz7t7et3j1rur.live^
+||ollama-setup.com^
 ||onecloudfilesync.com^
 ||onlineblackfridayshoppingdeals.com^
 ||openai.eventrsvp.app^
@@ -450,6 +456,7 @@
 ||securemailencryptit.net^
 ||sejda.hl.cn^
 ||sessivesnet.us^
+||setup-hermes.com^
 ||sharedmsform.com^
 ||sharehub.space^
 ||shinjirou.info^
@@ -519,7 +526,9 @@
 ||uouso.net^
 ||update-crowdstrike.com^
 ||update-sentinelone.com^
+||us-electrum.com^
 ||us956web-zoom.us^
+||use-gemini.com^
 ||uy.basesfiles.com^
 ||valorewards.shop^
 ||verify-cloud-domain.cfd^

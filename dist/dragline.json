@@ -514,6 +514,14 @@
    "published": "2026-12-14",
    "read": "2026-12-17",
    "licence": "public report, facts cited with a link"
+  },
+  {
+   "source_id": "pushsecurity-2026-12-4b0aa3",
+   "url": "https://pushsecurity.com/blog/installfix-campaign-teardown-fake-install-pages-bing-seo-poisoning",
+   "publisher": "Push Security",
+   "published": "2026-12-18",
+   "read": "2026-12-18",
+   "licence": "public report, facts cited with a link"
   }
  ],
  "hosts": [
@@ -1409,6 +1417,15 @@
    "expiry": "2027-05-09"
   },
   {
+   "identifier": "codexcli.net",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "pushsecurity-2026-12-4b0aa3",
+   "source_url": "https://pushsecurity.com/blog/installfix-campaign-teardown-fake-install-pages-bing-seo-poisoning",
+   "date": "2026-12-18",
+   "expiry": "2027-06-06"
+  },
+  {
    "identifier": "cold-pyramid.com",
    "kind": "host",
    "category": "scam",
@@ -1560,6 +1577,15 @@
    "source_url": "https://www.malwarebytes.com/blog/threat-intel/2026/08/41-deceptive-download-sites-show-a-real-link-then-send-you-somewhere-else",
    "date": "2026-08-19",
    "expiry": "2027-02-15"
+  },
+  {
+   "identifier": "cyberduck.info",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "pushsecurity-2026-12-4b0aa3",
+   "source_url": "https://pushsecurity.com/blog/installfix-campaign-teardown-fake-install-pages-bing-seo-poisoning",
+   "date": "2026-12-18",
+   "expiry": "2027-06-06"
   },
   {
    "identifier": "cyberleek.cfd",
@@ -1893,6 +1919,15 @@
    "source_url": "https://www.recordedfuture.com/research/prediction-markets-traffer-teams",
    "date": "2026-10-29",
    "expiry": "2027-04-17"
+  },
+  {
+   "identifier": "electrum-app.com",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "pushsecurity-2026-12-4b0aa3",
+   "source_url": "https://pushsecurity.com/blog/installfix-campaign-teardown-fake-install-pages-bing-seo-poisoning",
+   "date": "2026-12-18",
+   "expiry": "2027-06-06"
   },
   {
    "identifier": "elevenlebs.io",
@@ -2795,6 +2830,15 @@
    "expiry": "2027-03-20"
   },
   {
+   "identifier": "hermesagent-labs.com",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "pushsecurity-2026-12-4b0aa3",
+   "source_url": "https://pushsecurity.com/blog/installfix-campaign-teardown-fake-install-pages-bing-seo-poisoning",
+   "date": "2026-12-18",
+   "expiry": "2027-06-06"
+  },
+  {
    "identifier": "highlight-pyramid.com",
    "kind": "host",
    "category": "scam",
@@ -2946,6 +2990,15 @@
    "source_url": "https://www.group-ib.com/blog/madape/",
    "date": "2026-11-25",
    "expiry": "2027-05-14"
+  },
+  {
+   "identifier": "install-opencode.com",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "pushsecurity-2026-12-4b0aa3",
+   "source_url": "https://pushsecurity.com/blog/installfix-campaign-teardown-fake-install-pages-bing-seo-poisoning",
+   "date": "2026-12-18",
+   "expiry": "2027-06-06"
   },
   {
    "identifier": "interseq.at",
@@ -3612,6 +3665,15 @@
    "source_url": "https://www.netcraft.com/blog/fake-tax-forms-spacex-ipo-offer",
    "date": "2026-07-15",
    "expiry": "2027-01-01"
+  },
+  {
+   "identifier": "ollama-setup.com",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "pushsecurity-2026-12-4b0aa3",
+   "source_url": "https://pushsecurity.com/blog/installfix-campaign-teardown-fake-install-pages-bing-seo-poisoning",
+   "date": "2026-12-18",
+   "expiry": "2027-06-06"
   },
   {
    "identifier": "onecloudfilesync.com",
@@ -4523,6 +4585,15 @@
    "expiry": "2027-05-14"
   },
   {
+   "identifier": "setup-hermes.com",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "pushsecurity-2026-12-4b0aa3",
+   "source_url": "https://pushsecurity.com/blog/installfix-campaign-teardown-fake-install-pages-bing-seo-poisoning",
+   "date": "2026-12-18",
+   "expiry": "2027-06-06"
+  },
+  {
    "identifier": "sharedmsform.com",
    "kind": "host",
    "category": "phishing",
@@ -5144,6 +5215,15 @@
    "expiry": "2027-02-15"
   },
   {
+   "identifier": "us-electrum.com",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "pushsecurity-2026-12-4b0aa3",
+   "source_url": "https://pushsecurity.com/blog/installfix-campaign-teardown-fake-install-pages-bing-seo-poisoning",
+   "date": "2026-12-18",
+   "expiry": "2027-06-06"
+  },
+  {
    "identifier": "us956web-zoom.us",
    "kind": "host",
    "category": "phishing",
@@ -5151,6 +5231,15 @@
    "source_url": "https://pushsecurity.com/blog/ai-themed-fake-event-campaign-analysis",
    "date": "2026-11-05",
    "expiry": "2027-04-24"
+  },
+  {
+   "identifier": "use-gemini.com",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "pushsecurity-2026-12-4b0aa3",
+   "source_url": "https://pushsecurity.com/blog/installfix-campaign-teardown-fake-install-pages-bing-seo-poisoning",
+   "date": "2026-12-18",
+   "expiry": "2027-06-06"
   },
   {
    "identifier": "uy.basesfiles.com",

@@ -200,6 +200,8 @@ cocacola-company.insightparticipation.com CNAME .
 *.cocacola-company.insightparticipation.com CNAME .
 cocacola-company.interviewscompany.com CNAME .
 *.cocacola-company.interviewscompany.com CNAME .
+codexcli.net CNAME .
+*.codexcli.net CNAME .
 cold-pyramid.com CNAME .
 *.cold-pyramid.com CNAME .
 com-google-axv2.com CNAME .
@@ -234,6 +236,8 @@ cumminslogistic.kemalradio.com CNAME .
 *.cumminslogistic.kemalradio.com CNAME .
 cupheadplay.ru CNAME .
 *.cupheadplay.ru CNAME .
+cyberduck.info CNAME .
+*.cyberduck.info CNAME .
 cyberleek.cfd CNAME .
 *.cyberleek.cfd CNAME .
 cyberleek.click CNAME .
@@ -308,6 +312,8 @@ ebertsoft.com CNAME .
 *.ebertsoft.com CNAME .
 egov-x.com CNAME .
 *.egov-x.com CNAME .
+electrum-app.com CNAME .
+*.electrum-app.com CNAME .
 elevenlebs.io CNAME .
 *.elevenlebs.io CNAME .
 encashyourgiftcard.com CNAME .
@@ -508,6 +514,8 @@ healthy39.com CNAME .
 *.healthy39.com CNAME .
 heritiages.org CNAME .
 *.heritiages.org CNAME .
+hermesagent-labs.com CNAME .
+*.hermesagent-labs.com CNAME .
 highlight-pyramid.com CNAME .
 *.highlight-pyramid.com CNAME .
 holymarket.guru CNAME .
@@ -542,6 +550,8 @@ inetcities.net CNAME .
 *.inetcities.net CNAME .
 innovizeltd.com CNAME .
 *.innovizeltd.com CNAME .
+install-opencode.com CNAME .
+*.install-opencode.com CNAME .
 interseq.at CNAME .
 *.interseq.at CNAME .
 interview-expert-portal.com CNAME .
@@ -690,6 +700,8 @@ office.com-access-sharepoint.com CNAME .
 *.office.com-access-sharepoint.com CNAME .
 ogqw9cpz7t7et3j1rur.live CNAME .
 *.ogqw9cpz7t7et3j1rur.live CNAME .
+ollama-setup.com CNAME .
+*.ollama-setup.com CNAME .
 onecloudfilesync.com CNAME .
 *.onecloudfilesync.com CNAME .
 onlineblackfridayshoppingdeals.com CNAME .
@@ -892,6 +904,8 @@ sejda.hl.cn CNAME .
 *.sejda.hl.cn CNAME .
 sessivesnet.us CNAME .
 *.sessivesnet.us CNAME .
+setup-hermes.com CNAME .
+*.setup-hermes.com CNAME .
 sharedmsform.com CNAME .
 *.sharedmsform.com CNAME .
 sharehub.space CNAME .
@@ -1030,8 +1044,12 @@ update-crowdstrike.com CNAME .
 *.update-crowdstrike.com CNAME .
 update-sentinelone.com CNAME .
 *.update-sentinelone.com CNAME .
+us-electrum.com CNAME .
+*.us-electrum.com CNAME .
 us956web-zoom.us CNAME .
 *.us956web-zoom.us CNAME .
+use-gemini.com CNAME .
+*.use-gemini.com CNAME .
 uy.basesfiles.com CNAME .
 *.uy.basesfiles.com CNAME .
 valorewards.shop CNAME .
