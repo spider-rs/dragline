@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-19, expired
+
+- 5 host rows reached their expiry date and left the list. The one source no longer cited left with them.
+
 ## 2026-12-14, removed
 
 - 396 hosts no longer in DNS (NXDOMAIN twice on a public DNS-over-HTTPS resolver, in the weekly check). Most such names are suspended by their registrar or registry. A row for a name that resolves nowhere blocks nothing. 2 sources no longer cited left with them.

@@ -404,14 +404,6 @@
    "licence": "public report, facts cited with a link"
   },
   {
-   "source_id": "netcraft-branded-gambling-2026-07",
-   "url": "https://www.netcraft.com/blog/branded-gambling-campaigns-how-scammers-are-exploiting-trusted-brands",
-   "publisher": "Netcraft",
-   "published": "2026-07-02",
-   "read": "2026-12-14",
-   "licence": "public report, facts cited with a link"
-  },
-  {
    "source_id": "netcraft-secure-document-lures-2026-09",
    "url": "https://www.netcraft.com/blog/secure-document-lures-hosted-on-legitimate-platforms",
    "publisher": "Netcraft",
@@ -3721,15 +3713,6 @@
    "expiry": "2027-05-14"
   },
   {
-   "identifier": "optimismphantasm.shop",
-   "kind": "host",
-   "category": "scam",
-   "source_id": "netcraft-branded-gambling-2026-07",
-   "source_url": "https://www.netcraft.com/blog/branded-gambling-campaigns-how-scammers-are-exploiting-trusted-brands",
-   "date": "2026-07-02",
-   "expiry": "2026-12-19"
-  },
-  {
    "identifier": "oraculus.bet",
    "kind": "host",
    "category": "scam",
@@ -4441,24 +4424,6 @@
    "expiry": "2027-04-17"
   },
   {
-   "identifier": "rewardsmonzo.website",
-   "kind": "host",
-   "category": "scam",
-   "source_id": "netcraft-branded-gambling-2026-07",
-   "source_url": "https://www.netcraft.com/blog/branded-gambling-campaigns-how-scammers-are-exploiting-trusted-brands",
-   "date": "2026-07-02",
-   "expiry": "2026-12-19"
-  },
-  {
-   "identifier": "ridereuphoric.shop",
-   "kind": "host",
-   "category": "scam",
-   "source_id": "netcraft-branded-gambling-2026-07",
-   "source_url": "https://www.netcraft.com/blog/branded-gambling-campaigns-how-scammers-are-exploiting-trusted-brands",
-   "date": "2026-07-02",
-   "expiry": "2026-12-19"
-  },
-  {
    "identifier": "rnacj.iceagelandforms.surf",
    "kind": "host",
    "category": "phishing",
@@ -4990,15 +4955,6 @@
    "expiry": "2027-05-14"
   },
   {
-   "identifier": "tesscogames.com",
-   "kind": "host",
-   "category": "scam",
-   "source_id": "netcraft-branded-gambling-2026-07",
-   "source_url": "https://www.netcraft.com/blog/branded-gambling-campaigns-how-scammers-are-exploiting-trusted-brands",
-   "date": "2026-07-02",
-   "expiry": "2026-12-19"
-  },
-  {
    "identifier": "tf2play.ru",
    "kind": "host",
    "category": "fake-download",
@@ -5060,15 +5016,6 @@
    "source_url": "https://pushsecurity.com/blog/adception-malvertising-another-search-engines-search-results",
    "date": "2026-10-09",
    "expiry": "2027-03-28"
-  },
-  {
-   "identifier": "topstatus.site",
-   "kind": "host",
-   "category": "scam",
-   "source_id": "netcraft-branded-gambling-2026-07",
-   "source_url": "https://www.netcraft.com/blog/branded-gambling-campaigns-how-scammers-are-exploiting-trusted-brands",
-   "date": "2026-07-02",
-   "expiry": "2026-12-19"
   },
   {
    "identifier": "tradingai.fun",

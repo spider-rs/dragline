@@ -712,8 +712,6 @@ opencnwl.com.cn CNAME .
 *.opencnwl.com.cn CNAME .
 opticaberl.com CNAME .
 *.opticaberl.com CNAME .
-optimismphantasm.shop CNAME .
-*.optimismphantasm.shop CNAME .
 oraculus.bet CNAME .
 *.oraculus.bet CNAME .
 orangesmartfile.com CNAME .
@@ -872,10 +870,6 @@ researchparticipation.com CNAME .
 *.researchparticipation.com CNAME .
 resolve.bet CNAME .
 *.resolve.bet CNAME .
-rewardsmonzo.website CNAME .
-*.rewardsmonzo.website CNAME .
-ridereuphoric.shop CNAME .
-*.ridereuphoric.shop CNAME .
 rnacj.iceagelandforms.surf CNAME .
 *.rnacj.iceagelandforms.surf CNAME .
 roblox-play.ru CNAME .
@@ -994,8 +988,6 @@ tcommander.ru CNAME .
 *.tcommander.ru CNAME .
 telesismgmt.com CNAME .
 *.telesismgmt.com CNAME .
-tesscogames.com CNAME .
-*.tesscogames.com CNAME .
 tf2play.ru CNAME .
 *.tf2play.ru CNAME .
 theaxisrpo.com CNAME .
@@ -1010,8 +1002,6 @@ tonchange.cc CNAME .
 *.tonchange.cc CNAME .
 too.clawddddd.com CNAME .
 *.too.clawddddd.com CNAME .
-topstatus.site CNAME .
-*.topstatus.site CNAME .
 tradingai.fun CNAME .
 *.tradingai.fun CNAME .
 translate-youdao.hl.cn CNAME .
