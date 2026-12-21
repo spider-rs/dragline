@@ -2,7 +2,6 @@ identifier	kind	category	source_id	source_url	date	expiry
 cloude.ai	host	typosquat	island-typoprompting-2026-11	https://www.island.io/blog/typoprompting-from-ai-typos-to-malware	2026-11-12	2027-05-01
 clsude.ai	host	typosquat	island-typoprompting-2026-11	https://www.island.io/blog/typoprompting-from-ai-typos-to-malware	2026-11-12	2027-05-01
 caude.ai	host	typosquat	island-typoprompting-2026-11	https://www.island.io/blog/typoprompting-from-ai-typos-to-malware	2026-11-12	2027-05-01
-cluade.ai	host	typosquat	island-typoprompting-2026-11	https://www.island.io/blog/typoprompting-from-ai-typos-to-malware	2026-11-12	2027-05-01
 claudie.ai	host	typosquat	island-typoprompting-2026-11	https://www.island.io/blog/typoprompting-from-ai-typos-to-malware	2026-11-12	2027-05-01
 ckaude.ai	host	typosquat	island-typoprompting-2026-11	https://www.island.io/blog/typoprompting-from-ai-typos-to-malware	2026-11-12	2027-05-01
 deepceek.com	host	typosquat	island-typoprompting-2026-11	https://www.island.io/blog/typoprompting-from-ai-typos-to-malware	2026-11-12	2027-05-01
@@ -13,7 +12,6 @@ perplixity.ai	host	typosquat	island-typoprompting-2026-11	https://www.island.io/
 perplexty.ai	host	typosquat	island-typoprompting-2026-11	https://www.island.io/blog/typoprompting-from-ai-typos-to-malware	2026-11-12	2027-05-01
 perplecity.ai	host	typosquat	island-typoprompting-2026-11	https://www.island.io/blog/typoprompting-from-ai-typos-to-malware	2026-11-12	2027-05-01
 hailou.ai	host	typosquat	island-typoprompting-2026-11	https://www.island.io/blog/typoprompting-from-ai-typos-to-malware	2026-11-12	2027-05-01
-haiulo.ai	host	typosquat	island-typoprompting-2026-11	https://www.island.io/blog/typoprompting-from-ai-typos-to-malware	2026-11-12	2027-05-01
 hygen.ai	host	typosquat	island-typoprompting-2026-11	https://www.island.io/blog/typoprompting-from-ai-typos-to-malware	2026-11-12	2027-05-01
 viggie.ai	host	typosquat	island-typoprompting-2026-11	https://www.island.io/blog/typoprompting-from-ai-typos-to-malware	2026-11-12	2027-05-01
 kiling.ai	host	typosquat	island-typoprompting-2026-11	https://www.island.io/blog/typoprompting-from-ai-typos-to-malware	2026-11-12	2027-05-01
@@ -115,7 +113,6 @@ update-sentinelone.com	host	fake-update	sophos-fake-ai-2026-08	https://www.sopho
 deepaichats.com	host	scam	sophos-fake-ai-2026-08	https://www.sophos.com/en-us/blog/fake-ai-real-malware-attackers-impersonating-ai-brands	2026-08-19	2027-02-15
 chatsaigpt.com	host	scam	sophos-fake-ai-2026-08	https://www.sophos.com/en-us/blog/fake-ai-real-malware-attackers-impersonating-ai-brands	2026-08-19	2027-02-15
 chataigpt.pro	host	scam	sophos-fake-ai-2026-08	https://www.sophos.com/en-us/blog/fake-ai-real-malware-attackers-impersonating-ai-brands	2026-08-19	2027-02-15
-chatgptsidebar.pro	host	scam	sophos-fake-ai-2026-08	https://www.sophos.com/en-us/blog/fake-ai-real-malware-attackers-impersonating-ai-brands	2026-08-19	2027-02-15
 chatgptbuddy.com	host	scam	sophos-fake-ai-2026-08	https://www.sophos.com/en-us/blog/fake-ai-real-malware-attackers-impersonating-ai-brands	2026-08-19	2027-02-15
 applefilevault.com	host	fake-download	microsoft-macos-clickfix-2026-08	https://www.microsoft.com/en-us/security/blog/2026/08/05/macos-clickfix-campaign-learned-hide/	2026-08-05	2027-01-22
 apricotfilepoint.com	host	fake-download	microsoft-macos-clickfix-2026-08	https://www.microsoft.com/en-us/security/blog/2026/08/05/macos-clickfix-campaign-learned-hide/	2026-08-05	2027-01-22
@@ -393,7 +390,6 @@ gta6world.live	host	scam	netcraft-gta6-lures-2026-11	https://www.netcraft.com/bl
 mygta6.icu	host	scam	netcraft-gta6-lures-2026-11	https://www.netcraft.com/blog/how-attackers-are-capitalizing-on-the-hype-around-the-grand-theft-auto-vi-release	2026-11-03	2027-04-22
 gta6keycodes.com	host	scam	netcraft-gta6-lures-2026-11	https://www.netcraft.com/blog/how-attackers-are-capitalizing-on-the-hype-around-the-grand-theft-auto-vi-release	2026-11-03	2027-04-22
 gta6bonuses.com	host	scam	netcraft-gta6-lures-2026-11	https://www.netcraft.com/blog/how-attackers-are-capitalizing-on-the-hype-around-the-grand-theft-auto-vi-release	2026-11-03	2027-04-22
-vicecity6.click	host	fake-download	netcraft-gta6-clickfix-2026-12	https://www.netcraft.com/blog/fake-gta-vi-download-use-clickfix-to-deliver-hijackloader/	2026-12-04	2027-05-23
 gta6world.world	host	fake-download	netcraft-gta6-clickfix-2026-12	https://www.netcraft.com/blog/fake-gta-vi-download-use-clickfix-to-deliver-hijackloader/	2026-12-04	2027-05-23
 verify-cloud-domain.cfd	host	fake-update	netcraft-gta6-clickfix-2026-12	https://www.netcraft.com/blog/fake-gta-vi-download-use-clickfix-to-deliver-hijackloader/	2026-12-04	2027-05-23
 staysuites-homebay.com	host	phishing	netcraft-hospitality-phish-2026-11	https://www.netcraft.com/blog/hospitality-phishing-cluster-uses-personalized-hotel-reservations-and-interactive-card-verification	2026-11-06	2027-04-25
@@ -492,7 +488,6 @@ polidex.cc	host	scam	recordedfuture-prediction-market-traffers-2026-10	https://w
 polora.top	host	scam	recordedfuture-prediction-market-traffers-2026-10	https://www.recordedfuture.com/research/prediction-markets-traffer-teams	2026-10-29	2027-04-17
 poly-market.top	host	typosquat	recordedfuture-prediction-market-traffers-2026-10	https://www.recordedfuture.com/research/prediction-markets-traffer-teams	2026-10-29	2027-04-17
 polyblink.com	host	scam	recordedfuture-prediction-market-traffers-2026-10	https://www.recordedfuture.com/research/prediction-markets-traffer-teams	2026-10-29	2027-04-17
-polycore.club	host	scam	recordedfuture-prediction-market-traffers-2026-10	https://www.recordedfuture.com/research/prediction-markets-traffer-teams	2026-10-29	2027-04-17
 polydexy.com	host	scam	recordedfuture-prediction-market-traffers-2026-10	https://www.recordedfuture.com/research/prediction-markets-traffer-teams	2026-10-29	2027-04-17
 polylook.cc	host	scam	recordedfuture-prediction-market-traffers-2026-10	https://www.recordedfuture.com/research/prediction-markets-traffer-teams	2026-10-29	2027-04-17
 polym.cc	host	scam	recordedfuture-prediction-market-traffers-2026-10	https://www.recordedfuture.com/research/prediction-markets-traffer-teams	2026-10-29	2027-04-17
@@ -534,8 +529,6 @@ zevrix.pro	host	scam	recordedfuture-prediction-market-traffers-2026-10	https://w
 gta6cloud.nexus	host	fake-download	bitdefender-2026-11-1d5d71	https://www.bitdefender.com/en-us/blog/labs/fake-gta-vi-pc-client-malware-clickfix	2026-11-20	2027-05-09
 owa.webmail-eac.com	host	phishing	checkpoint-2026-11-8c4868	https://research.checkpoint.com/2026/volant-manticore-flying-under-the-radar/	2026-11-24	2027-05-13
 exchange.webmail-eac.com	host	phishing	checkpoint-2026-11-8c4868	https://research.checkpoint.com/2026/volant-manticore-flying-under-the-radar/	2026-11-24	2027-05-13
-webmail.cabelenet.com	host	phishing	checkpoint-2026-11-8c4868	https://research.checkpoint.com/2026/volant-manticore-flying-under-the-radar/	2026-11-24	2027-05-13
-federation.aegeneair.com	host	phishing	checkpoint-2026-11-8c4868	https://research.checkpoint.com/2026/volant-manticore-flying-under-the-radar/	2026-11-24	2027-05-13
 wallpapersengine.com	host	fake-download	bitdefender-2026-11-54c7c8	https://www.bitdefender.com/en-us/blog/labs/sys010-reloaded-malvertising-campaign-targeting-meta-business-accounts	2026-11-26	2027-05-15
 wallpapers.top	host	fake-download	bitdefender-2026-11-54c7c8	https://www.bitdefender.com/en-us/blog/labs/sys010-reloaded-malvertising-campaign-targeting-meta-business-accounts	2026-11-26	2027-05-15
 4kwallpapers.top	host	fake-download	bitdefender-2026-11-54c7c8	https://www.bitdefender.com/en-us/blog/labs/sys010-reloaded-malvertising-campaign-targeting-meta-business-accounts	2026-11-26	2027-05-15
