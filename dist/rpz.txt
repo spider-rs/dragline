@@ -150,8 +150,6 @@ chataigpt.pro CNAME .
 *.chataigpt.pro CNAME .
 chatgptbuddy.com CNAME .
 *.chatgptbuddy.com CNAME .
-chatgptsidebar.pro CNAME .
-*.chatgptsidebar.pro CNAME .
 chatsaigpt.com CNAME .
 *.chatsaigpt.com CNAME .
 cherriestruck.space CNAME .
@@ -190,8 +188,6 @@ clqzwd4jqw.emptytownmoon.de CNAME .
 *.clqzwd4jqw.emptytownmoon.de CNAME .
 clsude.ai CNAME .
 *.clsude.ai CNAME .
-cluade.ai CNAME .
-*.cluade.ai CNAME .
 cn-drawio.com.cn CNAME .
 *.cn-drawio.com.cn CNAME .
 cncsinks.com CNAME .
@@ -348,8 +344,6 @@ faststoneportal.ru CNAME .
 *.faststoneportal.ru CNAME .
 faxtronics.com CNAME .
 *.faxtronics.com CNAME .
-federation.aegeneair.com CNAME .
-*.federation.aegeneair.com CNAME .
 feedback-study.com CNAME .
 *.feedback-study.com CNAME .
 filecopperbasket.sbs CNAME .
@@ -498,8 +492,6 @@ gustrwes-inforcheck.com CNAME .
 *.gustrwes-inforcheck.com CNAME .
 hailou.ai CNAME .
 *.hailou.ai CNAME .
-haiulo.ai CNAME .
-*.haiulo.ai CNAME .
 halflife-play.ru CNAME .
 *.halflife-play.ru CNAME .
 haoekang.net CNAME .
@@ -776,8 +768,6 @@ poly-market.top CNAME .
 *.poly-market.top CNAME .
 polyblink.com CNAME .
 *.polyblink.com CNAME .
-polycore.club CNAME .
-*.polycore.club CNAME .
 polydexy.com CNAME .
 *.polydexy.com CNAME .
 polylook.cc CNAME .
@@ -1048,8 +1038,6 @@ verify-cloud-domain.cfd CNAME .
 *.verify-cloud-domain.cfd CNAME .
 vestthings.cfd CNAME .
 *.vestthings.cfd CNAME .
-vicecity6.click CNAME .
-*.vicecity6.click CNAME .
 viewinvoicepdf.com CNAME .
 *.viewinvoicepdf.com CNAME .
 viggie.ai CNAME .
@@ -1086,8 +1074,6 @@ wbconnecticut.net CNAME .
 *.wbconnecticut.net CNAME .
 wbdssologin.app CNAME .
 *.wbdssologin.app CNAME .
-webmail.cabelenet.com CNAME .
-*.webmail.cabelenet.com CNAME .
 wettora.com CNAME .
 *.wettora.com CNAME .
 whistlebook.cfd CNAME .

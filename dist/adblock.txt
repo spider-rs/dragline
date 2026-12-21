@@ -4,7 +4,7 @@
 ! License: CC0-1.0
 ! Expires: 1 day
 ! Version: 2026-12-18
-! Entries: 565
+! Entries: 558
 ||467jtzbkqcfl22t9hxh.live^
 ||4kvideodownloader.ru^
 ||4kwallpapers.top^
@@ -79,7 +79,6 @@
 ||cfhlsmgs.net^
 ||chataigpt.pro^
 ||chatgptbuddy.com^
-||chatgptsidebar.pro^
 ||chatsaigpt.com^
 ||cherriestruck.space^
 ||chickensmine.space^
@@ -99,7 +98,6 @@
 ||cloudsendhub.com^
 ||clqzwd4jqw.emptytownmoon.de^
 ||clsude.ai^
-||cluade.ai^
 ||cn-drawio.com.cn^
 ||cncsinks.com^
 ||cocacola-company.insightparticipation.com^
@@ -178,7 +176,6 @@
 ||farcryplay.ru^
 ||faststoneportal.ru^
 ||faxtronics.com^
-||federation.aegeneair.com^
 ||feedback-study.com^
 ||filecopperbasket.sbs^
 ||filemarblegarden.sbs^
@@ -253,7 +250,6 @@
 ||gurades-homs.com^
 ||gustrwes-inforcheck.com^
 ||hailou.ai^
-||haiulo.ai^
 ||halflife-play.ru^
 ||haoekang.net^
 ||haxen.sbs^
@@ -392,7 +388,6 @@
 ||polora.top^
 ||poly-market.top^
 ||polyblink.com^
-||polycore.club^
 ||polydexy.com^
 ||polylook.cc^
 ||polym.cc^
@@ -528,7 +523,6 @@
 ||valorewards.shop^
 ||verify-cloud-domain.cfd^
 ||vestthings.cfd^
-||vicecity6.click^
 ||viewinvoicepdf.com^
 ||viggie.ai^
 ||virtual.cloud-webinar.com^
@@ -547,7 +541,6 @@
 ||watchadvance.com^
 ||wbconnecticut.net^
 ||wbdssologin.app^
-||webmail.cabelenet.com^
 ||wettora.com^
 ||whistlebook.cfd^
 ||windowsmp.ru^

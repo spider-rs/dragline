@@ -1184,15 +1184,6 @@
    "expiry": "2027-02-15"
   },
   {
-   "identifier": "chatgptsidebar.pro",
-   "kind": "host",
-   "category": "scam",
-   "source_id": "sophos-fake-ai-2026-08",
-   "source_url": "https://www.sophos.com/en-us/blog/fake-ai-real-malware-attackers-impersonating-ai-brands",
-   "date": "2026-08-19",
-   "expiry": "2027-02-15"
-  },
-  {
    "identifier": "chatsaigpt.com",
    "kind": "host",
    "category": "scam",
@@ -1356,15 +1347,6 @@
   },
   {
    "identifier": "clsude.ai",
-   "kind": "host",
-   "category": "typosquat",
-   "source_id": "island-typoprompting-2026-11",
-   "source_url": "https://www.island.io/blog/typoprompting-from-ai-typos-to-malware",
-   "date": "2026-11-12",
-   "expiry": "2027-05-01"
-  },
-  {
-   "identifier": "cluade.ai",
    "kind": "host",
    "category": "typosquat",
    "source_id": "island-typoprompting-2026-11",
@@ -2075,15 +2057,6 @@
    "expiry": "2027-05-14"
   },
   {
-   "identifier": "federation.aegeneair.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "checkpoint-2026-11-8c4868",
-   "source_url": "https://research.checkpoint.com/2026/volant-manticore-flying-under-the-radar/",
-   "date": "2026-11-24",
-   "expiry": "2027-05-13"
-  },
-  {
    "identifier": "feedback-study.com",
    "kind": "host",
    "category": "typosquat",
@@ -2742,15 +2715,6 @@
   },
   {
    "identifier": "hailou.ai",
-   "kind": "host",
-   "category": "typosquat",
-   "source_id": "island-typoprompting-2026-11",
-   "source_url": "https://www.island.io/blog/typoprompting-from-ai-typos-to-malware",
-   "date": "2026-11-12",
-   "expiry": "2027-05-01"
-  },
-  {
-   "identifier": "haiulo.ai",
    "kind": "host",
    "category": "typosquat",
    "source_id": "island-typoprompting-2026-11",
@@ -4001,15 +3965,6 @@
    "expiry": "2027-04-17"
   },
   {
-   "identifier": "polycore.club",
-   "kind": "host",
-   "category": "scam",
-   "source_id": "recordedfuture-prediction-market-traffers-2026-10",
-   "source_url": "https://www.recordedfuture.com/research/prediction-markets-traffer-teams",
-   "date": "2026-10-29",
-   "expiry": "2027-04-17"
-  },
-  {
    "identifier": "polydexy.com",
    "kind": "host",
    "category": "scam",
@@ -5225,15 +5180,6 @@
    "expiry": "2027-02-26"
   },
   {
-   "identifier": "vicecity6.click",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "netcraft-gta6-clickfix-2026-12",
-   "source_url": "https://www.netcraft.com/blog/fake-gta-vi-download-use-clickfix-to-deliver-hijackloader/",
-   "date": "2026-12-04",
-   "expiry": "2027-05-23"
-  },
-  {
    "identifier": "viewinvoicepdf.com",
    "kind": "host",
    "category": "phishing",
@@ -5394,15 +5340,6 @@
    "source_url": "https://pushsecurity.com/blog/ai-themed-fake-event-campaign-analysis",
    "date": "2026-11-05",
    "expiry": "2027-04-24"
-  },
-  {
-   "identifier": "webmail.cabelenet.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "checkpoint-2026-11-8c4868",
-   "source_url": "https://research.checkpoint.com/2026/volant-manticore-flying-under-the-radar/",
-   "date": "2026-11-24",
-   "expiry": "2027-05-13"
   },
   {
    "identifier": "wettora.com",

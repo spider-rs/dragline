@@ -73,7 +73,6 @@
 0.0.0.0 cfhlsmgs.net
 0.0.0.0 chataigpt.pro
 0.0.0.0 chatgptbuddy.com
-0.0.0.0 chatgptsidebar.pro
 0.0.0.0 chatsaigpt.com
 0.0.0.0 cherriestruck.space
 0.0.0.0 chickensmine.space
@@ -93,7 +92,6 @@
 0.0.0.0 cloudsendhub.com
 0.0.0.0 clqzwd4jqw.emptytownmoon.de
 0.0.0.0 clsude.ai
-0.0.0.0 cluade.ai
 0.0.0.0 cn-drawio.com.cn
 0.0.0.0 cncsinks.com
 0.0.0.0 cocacola-company.insightparticipation.com
@@ -172,7 +170,6 @@
 0.0.0.0 farcryplay.ru
 0.0.0.0 faststoneportal.ru
 0.0.0.0 faxtronics.com
-0.0.0.0 federation.aegeneair.com
 0.0.0.0 feedback-study.com
 0.0.0.0 filecopperbasket.sbs
 0.0.0.0 filemarblegarden.sbs
@@ -247,7 +244,6 @@
 0.0.0.0 gurades-homs.com
 0.0.0.0 gustrwes-inforcheck.com
 0.0.0.0 hailou.ai
-0.0.0.0 haiulo.ai
 0.0.0.0 halflife-play.ru
 0.0.0.0 haoekang.net
 0.0.0.0 haxen.sbs
@@ -386,7 +382,6 @@
 0.0.0.0 polora.top
 0.0.0.0 poly-market.top
 0.0.0.0 polyblink.com
-0.0.0.0 polycore.club
 0.0.0.0 polydexy.com
 0.0.0.0 polylook.cc
 0.0.0.0 polym.cc
@@ -522,7 +517,6 @@
 0.0.0.0 valorewards.shop
 0.0.0.0 verify-cloud-domain.cfd
 0.0.0.0 vestthings.cfd
-0.0.0.0 vicecity6.click
 0.0.0.0 viewinvoicepdf.com
 0.0.0.0 viggie.ai
 0.0.0.0 virtual.cloud-webinar.com
@@ -541,7 +535,6 @@
 0.0.0.0 watchadvance.com
 0.0.0.0 wbconnecticut.net
 0.0.0.0 wbdssologin.app
-0.0.0.0 webmail.cabelenet.com
 0.0.0.0 wettora.com
 0.0.0.0 whistlebook.cfd
 0.0.0.0 windowsmp.ru
