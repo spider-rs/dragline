@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-24, removed
+
+- `xml.securetrackingnode.com`. The report names it as a redirect feed, not a lure. It is a shared ad redirect under a widely used domain, so a block can stop unrelated links.
+
 ## 2026-12-21, removed
 
 - 7 hosts no longer in DNS (NXDOMAIN twice on a public DNS-over-HTTPS resolver, in the weekly check). Most such names are suspended by their registrar or registry. A row for a name that resolves nowhere blocks nothing.
