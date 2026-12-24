@@ -1086,8 +1086,6 @@ winzo.cc CNAME .
 *.winzo.cc CNAME .
 winzo.live CNAME .
 *.winzo.live CNAME .
-xml.securetrackingnode.com CNAME .
-*.xml.securetrackingnode.com CNAME .
 yandereplay.ru CNAME .
 *.yandereplay.ru CNAME .
 yardvalue.cfd CNAME .

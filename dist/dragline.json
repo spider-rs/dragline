@@ -5396,15 +5396,6 @@
    "expiry": "2027-04-17"
   },
   {
-   "identifier": "xml.securetrackingnode.com",
-   "kind": "host",
-   "category": "fake-update",
-   "source_id": "island-typoprompting-2026-11",
-   "source_url": "https://www.island.io/blog/typoprompting-from-ai-typos-to-malware",
-   "date": "2026-11-12",
-   "expiry": "2027-05-11"
-  },
-  {
    "identifier": "yandereplay.ru",
    "kind": "host",
    "category": "fake-download",
