@@ -76,14 +76,6 @@
    "licence": "public report, facts cited with a link"
   },
   {
-   "source_id": "microsoft-ai-search-extension-2026-06",
-   "url": "https://www.microsoft.com/en-us/security/blog/2026/06/29/chromium-extension-uses-airelated-branding-redirect-browser-search/",
-   "publisher": "Microsoft Threat Intelligence",
-   "published": "2026-06-29",
-   "read": "2026-12-14",
-   "licence": "public report, facts cited with a link"
-  },
-  {
    "source_id": "domaintools-silverfox-part5-2026-08",
    "url": "https://dti.domaintools.com/research/chinese-malware-delivery-domains-part-v",
    "publisher": "DomainTools Investigations",
@@ -3837,15 +3829,6 @@
    "source_url": "https://www.island.io/blog/typoprompting-from-ai-typos-to-malware",
    "date": "2026-11-12",
    "expiry": "2027-05-01"
-  },
-  {
-   "identifier": "perplexity-ai.online",
-   "kind": "host",
-   "category": "typosquat",
-   "source_id": "microsoft-ai-search-extension-2026-06",
-   "source_url": "https://www.microsoft.com/en-us/security/blog/2026/06/29/chromium-extension-uses-airelated-branding-redirect-browser-search/",
-   "date": "2026-06-29",
-   "expiry": "2026-12-26"
   },
   {
    "identifier": "perplexty.ai",

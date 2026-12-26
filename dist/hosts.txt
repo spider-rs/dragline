@@ -368,7 +368,6 @@
 0.0.0.0 pdfxchange.ru
 0.0.0.0 pdfxcloud.com
 0.0.0.0 perplecity.ai
-0.0.0.0 perplexity-ai.online
 0.0.0.0 perplexty.ai
 0.0.0.0 perplixity.ai
 0.0.0.0 pictureporter.cfd

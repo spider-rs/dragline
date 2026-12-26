@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-26, expired
+
+- 1 host rows reached their expiry date and left the list. The one source no longer cited left with them.
+
 ## 2026-12-24, removed
 
 - `xml.securetrackingnode.com`. The report names it as a redirect feed, not a lure. It is a shared ad redirect under a widely used domain, so a block can stop unrelated links.

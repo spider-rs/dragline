@@ -740,8 +740,6 @@ pdfxcloud.com CNAME .
 *.pdfxcloud.com CNAME .
 perplecity.ai CNAME .
 *.perplecity.ai CNAME .
-perplexity-ai.online CNAME .
-*.perplexity-ai.online CNAME .
 perplexty.ai CNAME .
 *.perplexty.ai CNAME .
 perplixity.ai CNAME .
