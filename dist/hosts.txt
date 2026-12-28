@@ -107,6 +107,7 @@
 0.0.0.0 crimesupport.cfd
 0.0.0.0 cristalixmine.ru
 0.0.0.0 crossbook.xyz
+0.0.0.0 crystal-diskinfo.net
 0.0.0.0 crystaldisk24.ru
 0.0.0.0 csgodownload.ru
 0.0.0.0 cumminslogistic.kemalradio.com
@@ -504,6 +505,7 @@
 0.0.0.0 uouso.net
 0.0.0.0 update-crowdstrike.com
 0.0.0.0 update-sentinelone.com
+0.0.0.0 updateblocker.org
 0.0.0.0 us-electrum.com
 0.0.0.0 us956web-zoom.us
 0.0.0.0 use-gemini.com

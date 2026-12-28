@@ -506,6 +506,14 @@
    "published": "2026-12-18",
    "read": "2026-12-18",
    "licence": "public report, facts cited with a link"
+  },
+  {
+   "source_id": "unit42-2026-12-d3fdbe",
+   "url": "https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/",
+   "publisher": "Palo Alto Unit 42",
+   "published": "2026-12-28",
+   "read": "2026-12-28",
+   "licence": "public report, facts cited with a link"
   }
  ],
  "hosts": [
@@ -1480,6 +1488,15 @@
    "source_url": "https://www.recordedfuture.com/research/prediction-markets-traffer-teams",
    "date": "2026-10-29",
    "expiry": "2027-04-17"
+  },
+  {
+   "identifier": "crystal-diskinfo.net",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "unit42-2026-12-d3fdbe",
+   "source_url": "https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/",
+   "date": "2026-12-28",
+   "expiry": "2027-06-16"
   },
   {
    "identifier": "crystaldisk24.ru",
@@ -5053,6 +5070,15 @@
    "source_url": "https://www.sophos.com/en-us/blog/fake-ai-real-malware-attackers-impersonating-ai-brands",
    "date": "2026-08-19",
    "expiry": "2027-02-15"
+  },
+  {
+   "identifier": "updateblocker.org",
+   "kind": "host",
+   "category": "fake-download",
+   "source_id": "unit42-2026-12-d3fdbe",
+   "source_url": "https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/",
+   "date": "2026-12-28",
+   "expiry": "2027-06-16"
   },
   {
    "identifier": "us-electrum.com",

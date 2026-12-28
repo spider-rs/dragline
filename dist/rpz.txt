@@ -218,6 +218,8 @@ cristalixmine.ru CNAME .
 *.cristalixmine.ru CNAME .
 crossbook.xyz CNAME .
 *.crossbook.xyz CNAME .
+crystal-diskinfo.net CNAME .
+*.crystal-diskinfo.net CNAME .
 crystaldisk24.ru CNAME .
 *.crystaldisk24.ru CNAME .
 csgodownload.ru CNAME .
@@ -1012,6 +1014,8 @@ update-crowdstrike.com CNAME .
 *.update-crowdstrike.com CNAME .
 update-sentinelone.com CNAME .
 *.update-sentinelone.com CNAME .
+updateblocker.org CNAME .
+*.updateblocker.org CNAME .
 us-electrum.com CNAME .
 *.us-electrum.com CNAME .
 us956web-zoom.us CNAME .
