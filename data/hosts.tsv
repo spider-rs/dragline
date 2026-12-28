@@ -366,7 +366,6 @@ spotify.interview-expert-portal.com	host	phishing	push-goodguys-interview-phish-
 experts-interview.com	host	phishing	push-goodguys-interview-phish-2026-11	https://pushsecurity.com/blog/goodguys-phishing-campaign-teardown	2026-11-20	2027-05-09
 spotify.experts-interview.com	host	phishing	push-goodguys-interview-phish-2026-11	https://pushsecurity.com/blog/goodguys-phishing-campaign-teardown	2026-11-20	2027-05-09
 outagefixed.sbs	host	phishing	microsoft-m365-outage-phish-2026-11	https://www.microsoft.com/en-us/security/blog/2026/11/16/high-volume-phishing-campaign-uses-microsoft-365-outage-lures-target-multiple-industry-sectors-2/	2026-11-16	2027-05-05
-canada-post11.com	host	phishing	silentpush-fastflux-phish-2026-09	https://www.silentpush.com/blog/fast-flux-phishing/	2026-09-15	2027-03-04
 etranferts.com	host	phishing	silentpush-fastflux-phish-2026-09	https://www.silentpush.com/blog/fast-flux-phishing/	2026-09-15	2027-03-04
 joinmatchy.com	host	phishing	eset-youtube-brand-deal-2026-10	https://www.welivesecurity.com/en/social-media/brand-deal-scam-targeting-youtube-creators/	2026-10-07	2027-03-26
 matchyjoin.com	host	phishing	eset-youtube-brand-deal-2026-10	https://www.welivesecurity.com/en/social-media/brand-deal-scam-targeting-youtube-creators/	2026-10-07	2027-03-26
@@ -441,8 +440,6 @@ giftcardmallmygift.site	host	scam	fortinet-holiday-threats-2026-11	https://www.f
 amazingholidaycoupons.com	host	scam	fortinet-holiday-threats-2026-11	https://www.fortinet.com/content/dam/fortinet/assets/threat-reports/threat-report-holiday-season-cyber-2026.pdf	2026-11-24	2027-05-13
 onlineblackfridayshoppingdeals.com	host	scam	fortinet-holiday-threats-2026-11	https://www.fortinet.com/content/dam/fortinet/assets/threat-reports/threat-report-holiday-season-cyber-2026.pdf	2026-11-24	2027-05-13
 blackfridaydeals.online	host	scam	fortinet-holiday-threats-2026-11	https://www.fortinet.com/content/dam/fortinet/assets/threat-reports/threat-report-holiday-season-cyber-2026.pdf	2026-11-24	2027-05-13
-christmassurprisecheckouts.sbs	host	scam	fortinet-holiday-threats-2026-11	https://www.fortinet.com/content/dam/fortinet/assets/threat-reports/threat-report-holiday-season-cyber-2026.pdf	2026-11-24	2027-05-13
-christmassurprisecheckouts.xyz	host	scam	fortinet-holiday-threats-2026-11	https://www.fortinet.com/content/dam/fortinet/assets/threat-reports/threat-report-holiday-season-cyber-2026.pdf	2026-11-24	2027-05-13
 driftshare.co	host	phishing	proofpoint-ta419-ai-policy-2026-10	https://www.proofpoint.com/us/blog/threat-insight/hallucinating-credibility-china-aligned-ta419-impersonates-its-way-us-ai-policy	2026-10-01	2027-03-20
 globalfileshareplatform.com	host	phishing	proofpoint-ta419-ai-policy-2026-10	https://www.proofpoint.com/us/blog/threat-insight/hallucinating-credibility-china-aligned-ta419-impersonates-its-way-us-ai-policy	2026-10-01	2027-03-20
 quickfly.online	host	phishing	proofpoint-ta419-ai-policy-2026-10	https://www.proofpoint.com/us/blog/threat-insight/hallucinating-credibility-china-aligned-ta419-impersonates-its-way-us-ai-policy	2026-10-01	2027-03-20
@@ -515,7 +512,6 @@ prognozland.com	host	scam	recordedfuture-prediction-market-traffers-2026-10	http
 resolve.bet	host	scam	recordedfuture-prediction-market-traffers-2026-10	https://www.recordedfuture.com/research/prediction-markets-traffer-teams	2026-10-29	2027-04-17
 rqwrujarser.icu	host	scam	recordedfuture-prediction-market-traffers-2026-10	https://www.recordedfuture.com/research/prediction-markets-traffer-teams	2026-10-29	2027-04-17
 speculor.net	host	scam	recordedfuture-prediction-market-traffers-2026-10	https://www.recordedfuture.com/research/prediction-markets-traffer-teams	2026-10-29	2027-04-17
-swapnux.com	host	scam	recordedfuture-prediction-market-traffers-2026-10	https://www.recordedfuture.com/research/prediction-markets-traffer-teams	2026-10-29	2027-04-17
 tonchange.cc	host	scam	recordedfuture-prediction-market-traffers-2026-10	https://www.recordedfuture.com/research/prediction-markets-traffer-teams	2026-10-29	2027-04-17
 tradingai.fun	host	scam	recordedfuture-prediction-market-traffers-2026-10	https://www.recordedfuture.com/research/prediction-markets-traffer-teams	2026-10-29	2027-04-17
 valorewards.shop	host	scam	recordedfuture-prediction-market-traffers-2026-10	https://www.recordedfuture.com/research/prediction-markets-traffer-teams	2026-10-29	2027-04-17
@@ -553,5 +549,4 @@ use-gemini.com	host	fake-download	pushsecurity-2026-12-4b0aa3	https://pushsecuri
 install-opencode.com	host	fake-download	pushsecurity-2026-12-4b0aa3	https://pushsecurity.com/blog/installfix-campaign-teardown-fake-install-pages-bing-seo-poisoning	2026-12-18	2027-06-06
 ollama-setup.com	host	fake-download	pushsecurity-2026-12-4b0aa3	https://pushsecurity.com/blog/installfix-campaign-teardown-fake-install-pages-bing-seo-poisoning	2026-12-18	2027-06-06
 cyberduck.info	host	fake-download	pushsecurity-2026-12-4b0aa3	https://pushsecurity.com/blog/installfix-campaign-teardown-fake-install-pages-bing-seo-poisoning	2026-12-18	2027-06-06
-electrum-app.com	host	fake-download	pushsecurity-2026-12-4b0aa3	https://pushsecurity.com/blog/installfix-campaign-teardown-fake-install-pages-bing-seo-poisoning	2026-12-18	2027-06-06
 us-electrum.com	host	fake-download	pushsecurity-2026-12-4b0aa3	https://pushsecurity.com/blog/installfix-campaign-teardown-fake-install-pages-bing-seo-poisoning	2026-12-18	2027-06-06
