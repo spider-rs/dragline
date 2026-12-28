@@ -64,7 +64,6 @@
 0.0.0.0 bravioar.com
 0.0.0.0 c2slogistics.online
 0.0.0.0 calibre-ebook.com.cn
-0.0.0.0 canada-post11.com
 0.0.0.0 caude.ai
 0.0.0.0 cc8ttkv35b.com
 0.0.0.0 cd7yt860whhm7g7ylj8.live
@@ -78,8 +77,6 @@
 0.0.0.0 chickensmine.space
 0.0.0.0 choclatey.org
 0.0.0.0 chordapple.com
-0.0.0.0 christmassurprisecheckouts.sbs
-0.0.0.0 christmassurprisecheckouts.xyz
 0.0.0.0 cirrushare.co
 0.0.0.0 ckaude.ai
 0.0.0.0 claude-desk-code.com
@@ -152,7 +149,6 @@
 0.0.0.0 dw.xrsdownload.com
 0.0.0.0 ebertsoft.com
 0.0.0.0 egov-x.com
-0.0.0.0 electrum-app.com
 0.0.0.0 elevenlebs.io
 0.0.0.0 encashyourgiftcard.com
 0.0.0.0 encryptedfolder.com
@@ -472,7 +468,6 @@
 0.0.0.0 sucdens.com
 0.0.0.0 sucosos.com
 0.0.0.0 suitstraw.info
-0.0.0.0 swapnux.com
 0.0.0.0 swisstowerant.co
 0.0.0.0 swisstowerant.com
 0.0.0.0 syncdatavault.com

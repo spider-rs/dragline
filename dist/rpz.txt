@@ -132,8 +132,6 @@ c2slogistics.online CNAME .
 *.c2slogistics.online CNAME .
 calibre-ebook.com.cn CNAME .
 *.calibre-ebook.com.cn CNAME .
-canada-post11.com CNAME .
-*.canada-post11.com CNAME .
 caude.ai CNAME .
 *.caude.ai CNAME .
 cc8ttkv35b.com CNAME .
@@ -160,10 +158,6 @@ choclatey.org CNAME .
 *.choclatey.org CNAME .
 chordapple.com CNAME .
 *.chordapple.com CNAME .
-christmassurprisecheckouts.sbs CNAME .
-*.christmassurprisecheckouts.sbs CNAME .
-christmassurprisecheckouts.xyz CNAME .
-*.christmassurprisecheckouts.xyz CNAME .
 cirrushare.co CNAME .
 *.cirrushare.co CNAME .
 ckaude.ai CNAME .
@@ -308,8 +302,6 @@ ebertsoft.com CNAME .
 *.ebertsoft.com CNAME .
 egov-x.com CNAME .
 *.egov-x.com CNAME .
-electrum-app.com CNAME .
-*.electrum-app.com CNAME .
 elevenlebs.io CNAME .
 *.elevenlebs.io CNAME .
 encashyourgiftcard.com CNAME .
@@ -948,8 +940,6 @@ sucosos.com CNAME .
 *.sucosos.com CNAME .
 suitstraw.info CNAME .
 *.suitstraw.info CNAME .
-swapnux.com CNAME .
-*.swapnux.com CNAME .
 swisstowerant.co CNAME .
 *.swisstowerant.co CNAME .
 swisstowerant.com CNAME .

@@ -1095,15 +1095,6 @@
    "expiry": "2027-02-28"
   },
   {
-   "identifier": "canada-post11.com",
-   "kind": "host",
-   "category": "phishing",
-   "source_id": "silentpush-fastflux-phish-2026-09",
-   "source_url": "https://www.silentpush.com/blog/fast-flux-phishing/",
-   "date": "2026-09-15",
-   "expiry": "2027-03-04"
-  },
-  {
    "identifier": "caude.ai",
    "kind": "host",
    "category": "typosquat",
@@ -1219,24 +1210,6 @@
    "source_url": "https://guard.io/labs/cartjacked---one-in-195-online-shops-we-scanned-was-hijacked",
    "date": "2026-11-09",
    "expiry": "2027-04-28"
-  },
-  {
-   "identifier": "christmassurprisecheckouts.sbs",
-   "kind": "host",
-   "category": "scam",
-   "source_id": "fortinet-holiday-threats-2026-11",
-   "source_url": "https://www.fortinet.com/content/dam/fortinet/assets/threat-reports/threat-report-holiday-season-cyber-2026.pdf",
-   "date": "2026-11-24",
-   "expiry": "2027-05-13"
-  },
-  {
-   "identifier": "christmassurprisecheckouts.xyz",
-   "kind": "host",
-   "category": "scam",
-   "source_id": "fortinet-holiday-threats-2026-11",
-   "source_url": "https://www.fortinet.com/content/dam/fortinet/assets/threat-reports/threat-report-holiday-season-cyber-2026.pdf",
-   "date": "2026-11-24",
-   "expiry": "2027-05-13"
   },
   {
    "identifier": "cirrushare.co",
@@ -1885,15 +1858,6 @@
    "source_url": "https://www.recordedfuture.com/research/prediction-markets-traffer-teams",
    "date": "2026-10-29",
    "expiry": "2027-04-17"
-  },
-  {
-   "identifier": "electrum-app.com",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "pushsecurity-2026-12-4b0aa3",
-   "source_url": "https://pushsecurity.com/blog/installfix-campaign-teardown-fake-install-pages-bing-seo-poisoning",
-   "date": "2026-12-18",
-   "expiry": "2027-06-06"
   },
   {
    "identifier": "elevenlebs.io",
@@ -4765,15 +4729,6 @@
    "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
    "date": "2026-09-09",
    "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "swapnux.com",
-   "kind": "host",
-   "category": "scam",
-   "source_id": "recordedfuture-prediction-market-traffers-2026-10",
-   "source_url": "https://www.recordedfuture.com/research/prediction-markets-traffer-teams",
-   "date": "2026-10-29",
-   "expiry": "2027-04-17"
   },
   {
    "identifier": "swisstowerant.co",
