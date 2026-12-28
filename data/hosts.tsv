@@ -550,3 +550,5 @@ install-opencode.com	host	fake-download	pushsecurity-2026-12-4b0aa3	https://push
 ollama-setup.com	host	fake-download	pushsecurity-2026-12-4b0aa3	https://pushsecurity.com/blog/installfix-campaign-teardown-fake-install-pages-bing-seo-poisoning	2026-12-18	2027-06-06
 cyberduck.info	host	fake-download	pushsecurity-2026-12-4b0aa3	https://pushsecurity.com/blog/installfix-campaign-teardown-fake-install-pages-bing-seo-poisoning	2026-12-18	2027-06-06
 us-electrum.com	host	fake-download	pushsecurity-2026-12-4b0aa3	https://pushsecurity.com/blog/installfix-campaign-teardown-fake-install-pages-bing-seo-poisoning	2026-12-18	2027-06-06
+updateblocker.org	host	fake-download	unit42-2026-12-d3fdbe	https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/	2026-12-28	2027-06-16
+crystal-diskinfo.net	host	fake-download	unit42-2026-12-d3fdbe	https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/	2026-12-28	2027-06-16
