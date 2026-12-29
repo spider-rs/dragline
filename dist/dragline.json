@@ -44,14 +44,6 @@
    "licence": "public report, facts cited with a link"
   },
   {
-   "source_id": "malwarebytes-clickfix-verification-2026-07",
-   "url": "https://www.malwarebytes.com/blog/threat-intel/2026/07/fake-google-and-cloudflare-verification-pages-spread-multiple-malware-families",
-   "publisher": "Malwarebytes",
-   "published": "2026-07-02",
-   "read": "2026-12-14",
-   "licence": "public report, facts cited with a link"
-  },
-  {
    "source_id": "zscaler-armorsteal-2026-10",
    "url": "https://www.zscaler.com/blogs/security-research/seo-poisoning-campaign-delivers-new-armorsteal-malware",
    "publisher": "Zscaler ThreatLabz",
@@ -1013,15 +1005,6 @@
    "expiry": "2027-04-28"
   },
   {
-   "identifier": "bigflaredefence.com",
-   "kind": "host",
-   "category": "fake-update",
-   "source_id": "malwarebytes-clickfix-verification-2026-07",
-   "source_url": "https://www.malwarebytes.com/blog/threat-intel/2026/07/fake-google-and-cloudflare-verification-pages-spread-multiple-malware-families",
-   "date": "2026-07-02",
-   "expiry": "2026-12-29"
-  },
-  {
    "identifier": "bikesdonkey.info",
    "kind": "host",
    "category": "fake-download",
@@ -1598,15 +1581,6 @@
    "expiry": "2027-05-14"
   },
   {
-   "identifier": "dasdasdikasjdas.click",
-   "kind": "host",
-   "category": "fake-update",
-   "source_id": "malwarebytes-clickfix-verification-2026-07",
-   "source_url": "https://www.malwarebytes.com/blog/threat-intel/2026/07/fake-google-and-cloudflare-verification-pages-spread-multiple-malware-families",
-   "date": "2026-07-02",
-   "expiry": "2026-12-29"
-  },
-  {
    "identifier": "dayeenterprises.co",
    "kind": "host",
    "category": "phishing",
@@ -1794,15 +1768,6 @@
    "source_url": "https://www.proofpoint.com/us/blog/threat-insight/hallucinating-credibility-china-aligned-ta419-impersonates-its-way-us-ai-policy",
    "date": "2026-10-01",
    "expiry": "2027-03-20"
-  },
-  {
-   "identifier": "dropboxi.com",
-   "kind": "host",
-   "category": "fake-update",
-   "source_id": "malwarebytes-clickfix-verification-2026-07",
-   "source_url": "https://www.malwarebytes.com/blog/threat-intel/2026/07/fake-google-and-cloudflare-verification-pages-spread-multiple-malware-families",
-   "date": "2026-07-02",
-   "expiry": "2026-12-29"
   },
   {
    "identifier": "drstoller.co",
@@ -5025,15 +4990,6 @@
    "source_url": "https://www.group-ib.com/blog/madape/",
    "date": "2026-11-25",
    "expiry": "2027-05-14"
-  },
-  {
-   "identifier": "unitedstateverif.com",
-   "kind": "host",
-   "category": "fake-update",
-   "source_id": "malwarebytes-clickfix-verification-2026-07",
-   "source_url": "https://www.malwarebytes.com/blog/threat-intel/2026/07/fake-google-and-cloudflare-verification-pages-spread-multiple-malware-families",
-   "date": "2026-07-02",
-   "expiry": "2026-12-29"
   },
   {
    "identifier": "uouso.com",

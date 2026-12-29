@@ -112,8 +112,6 @@ basesfile.com CNAME .
 *.basesfile.com CNAME .
 basic-junior.com CNAME .
 *.basic-junior.com CNAME .
-bigflaredefence.com CNAME .
-*.bigflaredefence.com CNAME .
 bikesdonkey.info CNAME .
 *.bikesdonkey.info CNAME .
 bitrefill.com-gift-cards-busd.com CNAME .
@@ -242,8 +240,6 @@ czpathos.com CNAME .
 *.czpathos.com CNAME .
 czpathos.org CNAME .
 *.czpathos.org CNAME .
-dasdasdikasjdas.click CNAME .
-*.dasdasdikasjdas.click CNAME .
 dayeenterprises.co CNAME .
 *.dayeenterprises.co CNAME .
 ddgaoylh4h420fvm7o5.live CNAME .
@@ -286,8 +282,6 @@ download.active-version.com CNAME .
 *.download.active-version.com CNAME .
 driftshare.co CNAME .
 *.driftshare.co CNAME .
-dropboxi.com CNAME .
-*.dropboxi.com CNAME .
 drstoller.co CNAME .
 *.drstoller.co CNAME .
 drstoller.com CNAME .
@@ -1004,8 +998,6 @@ uninstalltooll.ru CNAME .
 *.uninstalltooll.ru CNAME .
 unitedkrew.com CNAME .
 *.unitedkrew.com CNAME .
-unitedstateverif.com CNAME .
-*.unitedstateverif.com CNAME .
 uouso.com CNAME .
 *.uouso.com CNAME .
 uouso.net CNAME .

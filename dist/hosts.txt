@@ -54,7 +54,6 @@
 0.0.0.0 bananafastfile.com
 0.0.0.0 basesfile.com
 0.0.0.0 basic-junior.com
-0.0.0.0 bigflaredefence.com
 0.0.0.0 bikesdonkey.info
 0.0.0.0 bitrefill.com-gift-cards-busd.com
 0.0.0.0 bitreflll.com-gift-cards-ape2.com
@@ -119,7 +118,6 @@
 0.0.0.0 cyberleek.world
 0.0.0.0 czpathos.com
 0.0.0.0 czpathos.org
-0.0.0.0 dasdasdikasjdas.click
 0.0.0.0 dayeenterprises.co
 0.0.0.0 ddgaoylh4h420fvm7o5.live
 0.0.0.0 deathrock.xyz
@@ -141,7 +139,6 @@
 0.0.0.0 download-version.2-1-9.com
 0.0.0.0 download.active-version.com
 0.0.0.0 driftshare.co
-0.0.0.0 dropboxi.com
 0.0.0.0 drstoller.co
 0.0.0.0 drstoller.com
 0.0.0.0 durakdisplay.com
@@ -500,7 +497,6 @@
 0.0.0.0 uggsbootsoutletonlines.us
 0.0.0.0 uninstalltooll.ru
 0.0.0.0 unitedkrew.com
-0.0.0.0 unitedstateverif.com
 0.0.0.0 uouso.com
 0.0.0.0 uouso.net
 0.0.0.0 update-crowdstrike.com
