@@ -2,8 +2,6 @@ $TTL 300
 @ SOA localhost. root.localhost. 1 3600 600 86400 300
   NS localhost.
 ; Dragline: https://github.com/spider-rs/dragline (CC0-1.0). Every row is cited; see dragline.json.
-467jtzbkqcfl22t9hxh.live CNAME .
-*.467jtzbkqcfl22t9hxh.live CNAME .
 4kvideodownloader.ru CNAME .
 *.4kvideodownloader.ru CNAME .
 4kwallpapers.top CNAME .
@@ -14,8 +12,6 @@ $TTL 300
 *.62zr4vcasl.shifts.icu CNAME .
 651c4138-94f4e-90784-9167-81s7528d91b4-67lc6hj.com CNAME .
 *.651c4138-94f4e-90784-9167-81s7528d91b4-67lc6hj.com CNAME .
-8fv4dxp7lx035f8ylk7.live CNAME .
-*.8fv4dxp7lx035f8ylk7.live CNAME .
 a11.click CNAME .
 *.a11.click CNAME .
 accenture.applicants-interviewpro.com CNAME .
@@ -38,8 +34,6 @@ accounts.logins-offcevents.icu CNAME .
 *.accounts.logins-offcevents.icu CNAME .
 acronisportal.ru CNAME .
 *.acronisportal.ru CNAME .
-adanispacex.com CNAME .
-*.adanispacex.com CNAME .
 addmypasskey.com CNAME .
 *.addmypasskey.com CNAME .
 afkarperfumes.com CNAME .
@@ -134,8 +128,6 @@ caude.ai CNAME .
 *.caude.ai CNAME .
 cc8ttkv35b.com CNAME .
 *.cc8ttkv35b.com CNAME .
-cd7yt860whhm7g7ylj8.live CNAME .
-*.cd7yt860whhm7g7ylj8.live CNAME .
 centralhabitatge.com CNAME .
 *.centralhabitatge.com CNAME .
 cepoffices.co CNAME .
@@ -242,8 +234,6 @@ czpathos.org CNAME .
 *.czpathos.org CNAME .
 dayeenterprises.co CNAME .
 *.dayeenterprises.co CNAME .
-ddgaoylh4h420fvm7o5.live CNAME .
-*.ddgaoylh4h420fvm7o5.live CNAME .
 deathrock.xyz CNAME .
 *.deathrock.xyz CNAME .
 deepaichats.com CNAME .
@@ -512,8 +502,6 @@ householdwares.com CNAME .
 *.householdwares.com CNAME .
 huesos.shop CNAME .
 *.huesos.shop CNAME .
-hy0zu0fuf7rc2ou5aje.live CNAME .
-*.hy0zu0fuf7rc2ou5aje.live CNAME .
 hygen.ai CNAME .
 *.hygen.ai CNAME .
 idleminer.pro CNAME .
@@ -556,8 +544,6 @@ joinmatchy.com CNAME .
 *.joinmatchy.com CNAME .
 jr.kejhkj.com CNAME .
 *.jr.kejhkj.com CNAME .
-k1rg2oz4zpzw91pdx90.live CNAME .
-*.k1rg2oz4zpzw91pdx90.live CNAME .
 kaspersky-lab.hl.cn CNAME .
 *.kaspersky-lab.hl.cn CNAME .
 kecifang.com CNAME .
@@ -678,8 +664,6 @@ offcevent-login.com CNAME .
 *.offcevent-login.com CNAME .
 office.com-access-sharepoint.com CNAME .
 *.office.com-access-sharepoint.com CNAME .
-ogqw9cpz7t7et3j1rur.live CNAME .
-*.ogqw9cpz7t7et3j1rur.live CNAME .
 ollama-setup.com CNAME .
 *.ollama-setup.com CNAME .
 onecloudfilesync.com CNAME .
@@ -866,8 +850,6 @@ seatlace.space CNAME .
 *.seatlace.space CNAME .
 secure-file-portal.com CNAME .
 *.secure-file-portal.com CNAME .
-secure.corporateworkforce.com CNAME .
-*.secure.corporateworkforce.com CNAME .
 securemailencryptit.net CNAME .
 *.securemailencryptit.net CNAME .
 sejda.hl.cn CNAME .
@@ -896,8 +878,6 @@ sorviro.vu CNAME .
 *.sorviro.vu CNAME .
 spacex.eventrsvp.app CNAME .
 *.spacex.eventrsvp.app CNAME .
-spacexshares.xyz CNAME .
-*.spacexshares.xyz CNAME .
 speculor.net CNAME .
 *.speculor.net CNAME .
 spoonducks.cfd CNAME .
@@ -914,8 +894,6 @@ spotify.paidexpert-interviewsso.com CNAME .
 *.spotify.paidexpert-interviewsso.com CNAME .
 sso-interview.com CNAME .
 *.sso-interview.com CNAME .
-sso.corporateworkforce.com CNAME .
-*.sso.corporateworkforce.com CNAME .
 stand-medal.com CNAME .
 *.stand-medal.com CNAME .
 startmonkey.cfd CNAME .
@@ -990,8 +968,6 @@ turbowave45.com CNAME .
 *.turbowave45.com CNAME .
 tw-koryu.org CNAME .
 *.tw-koryu.org CNAME .
-u7aq3ocwrexd70ulpdj.live CNAME .
-*.u7aq3ocwrexd70ulpdj.live CNAME .
 uggsbootsoutletonlines.us CNAME .
 *.uggsbootsoutletonlines.us CNAME .
 uninstalltooll.ru CNAME .
@@ -1084,8 +1060,6 @@ zakosta.info CNAME .
 *.zakosta.info CNAME .
 zarama.xyz CNAME .
 *.zarama.xyz CNAME .
-zavpejjyz432d577l2e.live CNAME .
-*.zavpejjyz432d577l2e.live CNAME .
 zbxyom.com CNAME .
 *.zbxyom.com CNAME .
 zephyrhall.cfd CNAME .

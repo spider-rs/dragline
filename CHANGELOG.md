@@ -1,5 +1,9 @@
 # Changelog
 
+## 2027-01-01, expired
+
+- 13 host rows reached their expiry date and left the list. 2 sources no longer cited left with them.
+
 ## 2026-12-29, expired
 
 - 4 host rows reached their expiry date and left the list. The one source no longer cited left with them.

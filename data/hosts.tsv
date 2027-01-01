@@ -310,8 +310,6 @@ avast-premium.shop	host	fake-download	malwarebytes-free-app-lookalikes-2026-08	h
 stremiotv.online	host	fake-download	malwarebytes-free-app-lookalikes-2026-08	https://www.malwarebytes.com/blog/threat-intel/2026/08/fake-popular-sites-offer-a-free-app-instead-take-over-pcs	2026-08-11	2027-01-28
 syncminer.xyz	host	fake-download	malwarebytes-free-app-lookalikes-2026-08	https://www.malwarebytes.com/blog/threat-intel/2026/08/fake-popular-sites-offer-a-free-app-instead-take-over-pcs	2026-08-11	2027-01-28
 idleminer.pro	host	fake-download	malwarebytes-free-app-lookalikes-2026-08	https://www.malwarebytes.com/blog/threat-intel/2026/08/fake-popular-sites-offer-a-free-app-instead-take-over-pcs	2026-08-11	2027-01-28
-sso.corporateworkforce.com	host	phishing	okta-benefits-sms-2026-07	https://www.okta.com/blog/threat-intelligence/phishing-campaigns-use-employee-benefits-lure-logins/	2026-07-15	2027-01-01
-secure.corporateworkforce.com	host	phishing	okta-benefits-sms-2026-07	https://www.okta.com/blog/threat-intelligence/phishing-campaigns-use-employee-benefits-lure-logins/	2026-07-15	2027-01-01
 eventrsvp.app	host	phishing	push-ai-fake-event-2026-11	https://pushsecurity.com/blog/ai-themed-fake-event-campaign-analysis	2026-11-05	2027-04-24
 openai.eventrsvp.app	host	phishing	push-ai-fake-event-2026-11	https://pushsecurity.com/blog/ai-themed-fake-event-campaign-analysis	2026-11-05	2027-04-24
 spacex.eventrsvp.app	host	phishing	push-ai-fake-event-2026-11	https://pushsecurity.com/blog/ai-themed-fake-event-campaign-analysis	2026-11-05	2027-04-24
@@ -391,17 +389,6 @@ tiamen-rooms.com	host	phishing	netcraft-hospitality-phish-2026-11	https://www.ne
 gurades-homs.com	host	phishing	netcraft-hospitality-phish-2026-11	https://www.netcraft.com/blog/hospitality-phishing-cluster-uses-personalized-hotel-reservations-and-interactive-card-verification	2026-11-06	2027-04-25
 homeresbooks.com	host	phishing	netcraft-hospitality-phish-2026-11	https://www.netcraft.com/blog/hospitality-phishing-cluster-uses-personalized-hotel-reservations-and-interactive-card-verification	2026-11-06	2027-04-25
 hotelchecckrsrv-krwo.world	host	phishing	netcraft-hospitality-phish-2026-11	https://www.netcraft.com/blog/hospitality-phishing-cluster-uses-personalized-hotel-reservations-and-interactive-card-verification	2026-11-06	2027-04-25
-467jtzbkqcfl22t9hxh.live	host	scam	netcraft-spacex-ipo-scam-2026-07	https://www.netcraft.com/blog/fake-tax-forms-spacex-ipo-offer	2026-07-15	2027-01-01
-ddgaoylh4h420fvm7o5.live	host	scam	netcraft-spacex-ipo-scam-2026-07	https://www.netcraft.com/blog/fake-tax-forms-spacex-ipo-offer	2026-07-15	2027-01-01
-u7aq3ocwrexd70ulpdj.live	host	scam	netcraft-spacex-ipo-scam-2026-07	https://www.netcraft.com/blog/fake-tax-forms-spacex-ipo-offer	2026-07-15	2027-01-01
-zavpejjyz432d577l2e.live	host	scam	netcraft-spacex-ipo-scam-2026-07	https://www.netcraft.com/blog/fake-tax-forms-spacex-ipo-offer	2026-07-15	2027-01-01
-8fv4dxp7lx035f8ylk7.live	host	scam	netcraft-spacex-ipo-scam-2026-07	https://www.netcraft.com/blog/fake-tax-forms-spacex-ipo-offer	2026-07-15	2027-01-01
-cd7yt860whhm7g7ylj8.live	host	scam	netcraft-spacex-ipo-scam-2026-07	https://www.netcraft.com/blog/fake-tax-forms-spacex-ipo-offer	2026-07-15	2027-01-01
-hy0zu0fuf7rc2ou5aje.live	host	scam	netcraft-spacex-ipo-scam-2026-07	https://www.netcraft.com/blog/fake-tax-forms-spacex-ipo-offer	2026-07-15	2027-01-01
-k1rg2oz4zpzw91pdx90.live	host	scam	netcraft-spacex-ipo-scam-2026-07	https://www.netcraft.com/blog/fake-tax-forms-spacex-ipo-offer	2026-07-15	2027-01-01
-ogqw9cpz7t7et3j1rur.live	host	scam	netcraft-spacex-ipo-scam-2026-07	https://www.netcraft.com/blog/fake-tax-forms-spacex-ipo-offer	2026-07-15	2027-01-01
-spacexshares.xyz	host	scam	netcraft-spacex-ipo-scam-2026-07	https://www.netcraft.com/blog/fake-tax-forms-spacex-ipo-offer	2026-07-15	2027-01-01
-adanispacex.com	host	scam	netcraft-spacex-ipo-scam-2026-07	https://www.netcraft.com/blog/fake-tax-forms-spacex-ipo-offer	2026-07-15	2027-01-01
 jr.kejhkj.com	host	fake-download	netcraft-secure-document-lures-2026-09	https://www.netcraft.com/blog/secure-document-lures-hosted-on-legitimate-platforms	2026-09-17	2027-03-06
 kjhg.lol	host	fake-update	guardio-cartjacked-2026-11	https://guard.io/labs/cartjacked---one-in-195-online-shops-we-scanned-was-hijacked	2026-11-09	2027-04-28
 ath.pleh.org	host	fake-update	guardio-cartjacked-2026-11	https://guard.io/labs/cartjacked---one-in-195-online-shops-we-scanned-was-hijacked	2026-11-09	2027-04-28

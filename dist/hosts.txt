@@ -1,11 +1,9 @@
 # Dragline: https://github.com/spider-rs/dragline (CC0-1.0). Every row is cited; see dragline.json.
-0.0.0.0 467jtzbkqcfl22t9hxh.live
 0.0.0.0 4kvideodownloader.ru
 0.0.0.0 4kwallpapers.top
 0.0.0.0 4pred.cc
 0.0.0.0 62zr4vcasl.shifts.icu
 0.0.0.0 651c4138-94f4e-90784-9167-81s7528d91b4-67lc6hj.com
-0.0.0.0 8fv4dxp7lx035f8ylk7.live
 0.0.0.0 a11.click
 0.0.0.0 accenture.applicants-interviewpro.com
 0.0.0.0 accenture.international-interviews.com
@@ -17,7 +15,6 @@
 0.0.0.0 accounts.gfmzrsj.icu
 0.0.0.0 accounts.logins-offcevents.icu
 0.0.0.0 acronisportal.ru
-0.0.0.0 adanispacex.com
 0.0.0.0 addmypasskey.com
 0.0.0.0 afkarperfumes.com
 0.0.0.0 agreementjuice.space
@@ -65,7 +62,6 @@
 0.0.0.0 calibre-ebook.com.cn
 0.0.0.0 caude.ai
 0.0.0.0 cc8ttkv35b.com
-0.0.0.0 cd7yt860whhm7g7ylj8.live
 0.0.0.0 centralhabitatge.com
 0.0.0.0 cepoffices.co
 0.0.0.0 cfhlsmgs.net
@@ -119,7 +115,6 @@
 0.0.0.0 czpathos.com
 0.0.0.0 czpathos.org
 0.0.0.0 dayeenterprises.co
-0.0.0.0 ddgaoylh4h420fvm7o5.live
 0.0.0.0 deathrock.xyz
 0.0.0.0 deepaichats.com
 0.0.0.0 deepceek.com
@@ -254,7 +249,6 @@
 0.0.0.0 householdwares.co
 0.0.0.0 householdwares.com
 0.0.0.0 huesos.shop
-0.0.0.0 hy0zu0fuf7rc2ou5aje.live
 0.0.0.0 hygen.ai
 0.0.0.0 idleminer.pro
 0.0.0.0 igk.filexspace.com
@@ -276,7 +270,6 @@
 0.0.0.0 jobscouthq.net
 0.0.0.0 joinmatchy.com
 0.0.0.0 jr.kejhkj.com
-0.0.0.0 k1rg2oz4zpzw91pdx90.live
 0.0.0.0 kaspersky-lab.hl.cn
 0.0.0.0 kecifang.com
 0.0.0.0 kemalradio.com
@@ -337,7 +330,6 @@
 0.0.0.0 nxinet.com
 0.0.0.0 offcevent-login.com
 0.0.0.0 office.com-access-sharepoint.com
-0.0.0.0 ogqw9cpz7t7et3j1rur.live
 0.0.0.0 ollama-setup.com
 0.0.0.0 onecloudfilesync.com
 0.0.0.0 onlineblackfridayshoppingdeals.com
@@ -431,7 +423,6 @@
 0.0.0.0 schunk-usa.com
 0.0.0.0 seatlace.space
 0.0.0.0 secure-file-portal.com
-0.0.0.0 secure.corporateworkforce.com
 0.0.0.0 securemailencryptit.net
 0.0.0.0 sejda.hl.cn
 0.0.0.0 sessivesnet.us
@@ -446,7 +437,6 @@
 0.0.0.0 sonicweaversinc.com
 0.0.0.0 sorviro.vu
 0.0.0.0 spacex.eventrsvp.app
-0.0.0.0 spacexshares.xyz
 0.0.0.0 speculor.net
 0.0.0.0 spoonducks.cfd
 0.0.0.0 spotify.experts-interview.com
@@ -455,7 +445,6 @@
 0.0.0.0 spotify.interview-experts.com
 0.0.0.0 spotify.paidexpert-interviewsso.com
 0.0.0.0 sso-interview.com
-0.0.0.0 sso.corporateworkforce.com
 0.0.0.0 stand-medal.com
 0.0.0.0 startmonkey.cfd
 0.0.0.0 staysuites-homebay.com
@@ -493,7 +482,6 @@
 0.0.0.0 truckpig.cfd
 0.0.0.0 turbowave45.com
 0.0.0.0 tw-koryu.org
-0.0.0.0 u7aq3ocwrexd70ulpdj.live
 0.0.0.0 uggsbootsoutletonlines.us
 0.0.0.0 uninstalltooll.ru
 0.0.0.0 unitedkrew.com
@@ -540,7 +528,6 @@
 0.0.0.0 yzhrope.com
 0.0.0.0 zakosta.info
 0.0.0.0 zarama.xyz
-0.0.0.0 zavpejjyz432d577l2e.live
 0.0.0.0 zbxyom.com
 0.0.0.0 zephyrhall.cfd
 0.0.0.0 zevrix.pro
