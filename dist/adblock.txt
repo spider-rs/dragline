@@ -4,7 +4,7 @@
 ! License: CC0-1.0
 ! Expires: 1 day
 ! Version: 2026-12-28
-! Entries: 536
+! Entries: 535
 ||4kvideodownloader.ru^
 ||4kwallpapers.top^
 ||4pred.cc^
@@ -540,4 +540,3 @@
 ||zh-diskgenius.com.cn^
 ||zhifabiao.com^
 ||zippyfiles.net^
-||zynaris.io^

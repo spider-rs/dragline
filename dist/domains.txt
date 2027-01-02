@@ -534,4 +534,3 @@ zevrix.pro
 zh-diskgenius.com.cn
 zhifabiao.com
 zippyfiles.net
-zynaris.io

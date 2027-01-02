@@ -396,14 +396,6 @@
    "licence": "public report, facts cited with a link"
   },
   {
-   "source_id": "talos-uat11795-fake-installers-2026-07",
-   "url": "https://blog.talosintelligence.com/uat-11795-deploys-novel-starland-rat-and-bespoke-wldr-c2-implant-in-financially-motivated-campaign/",
-   "publisher": "Cisco Talos",
-   "published": "2026-07-16",
-   "read": "2026-12-14",
-   "licence": "public report, facts cited with a link"
-  },
-  {
    "source_id": "fortinet-holiday-threats-2026-11",
    "url": "https://www.fortinet.com/content/dam/fortinet/assets/threat-reports/threat-report-holiday-season-cyber-2026.pdf",
    "publisher": "Fortinet FortiGuard Labs",
@@ -5307,15 +5299,6 @@
    "source_url": "https://unit42.paloaltonetworks.com/ppi-network-malware-campaign-analysis/",
    "date": "2026-09-09",
    "expiry": "2027-02-26"
-  },
-  {
-   "identifier": "zynaris.io",
-   "kind": "host",
-   "category": "fake-download",
-   "source_id": "talos-uat11795-fake-installers-2026-07",
-   "source_url": "https://blog.talosintelligence.com/uat-11795-deploys-novel-starland-rat-and-bespoke-wldr-c2-implant-in-financially-motivated-campaign/",
-   "date": "2026-07-16",
-   "expiry": "2027-01-02"
   }
  ],
  "extensions": [

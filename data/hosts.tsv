@@ -410,7 +410,6 @@ chordapple.com	host	scam	guardio-cartjacked-2026-11	https://guard.io/labs/cartja
 mailgoogle.app	host	phishing	fortinet-nvalt-complaints-2026-12	https://www.fortinet.com/blog/threat-research/malicious-customer-complaints-deliver-a-new-rmm-tool-and-purehvnc-rat	2026-12-10	2027-05-29
 mailgoogle.net	host	phishing	fortinet-nvalt-complaints-2026-12	https://www.fortinet.com/blog/threat-research/malicious-customer-complaints-deliver-a-new-rmm-tool-and-purehvnc-rat	2026-12-10	2027-05-29
 viewinvoicepdf.com	host	phishing	fortinet-nvalt-complaints-2026-12	https://www.fortinet.com/blog/threat-research/malicious-customer-complaints-deliver-a-new-rmm-tool-and-purehvnc-rat	2026-12-10	2027-05-29
-zynaris.io	host	fake-download	talos-uat11795-fake-installers-2026-07	https://blog.talosintelligence.com/uat-11795-deploys-novel-starland-rat-and-bespoke-wldr-c2-implant-in-financially-motivated-campaign/	2026-07-16	2027-01-02
 redelivery-usps.com	host	phishing	fortinet-holiday-threats-2026-11	https://www.fortinet.com/content/dam/fortinet/assets/threat-reports/threat-report-holiday-season-cyber-2026.pdf	2026-11-24	2027-05-13
 shipmentid-fedex.com	host	phishing	fortinet-holiday-threats-2026-11	https://www.fortinet.com/content/dam/fortinet/assets/threat-reports/threat-report-holiday-season-cyber-2026.pdf	2026-11-24	2027-05-13
 walmart-giftscard.com	host	typosquat	fortinet-holiday-threats-2026-11	https://www.fortinet.com/content/dam/fortinet/assets/threat-reports/threat-report-holiday-season-cyber-2026.pdf	2026-11-24	2027-05-13

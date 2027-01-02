@@ -534,4 +534,3 @@
 0.0.0.0 zh-diskgenius.com.cn
 0.0.0.0 zhifabiao.com
 0.0.0.0 zippyfiles.net
-0.0.0.0 zynaris.io
